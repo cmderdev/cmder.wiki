@@ -1,3 +1,11 @@
+To add an entry in the Windows Explorer context menu to open Cmder
+in a specific directory, paste this into a `OpenCmderHere.reg` file
+and double-click to install it.
+
+Then press they Windows + Pause keys to open the System Settings,
+got to Advanced Settings and add the Environment variable
+`CMDER_INSTALL_DIR` to point to the path of your 
+
 Open at a specified directory
 =======
 
