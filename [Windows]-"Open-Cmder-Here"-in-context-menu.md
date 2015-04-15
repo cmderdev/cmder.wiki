@@ -2,31 +2,19 @@ To add an entry in the Windows Explorer context menu to open Cmder
 in a specific directory, paste this into a `OpenCmderHere.reg` file
 and double-click to install it.
 
+    Windows Registry Editor Version 5.00
+
+    [HKEY_CLASSES_ROOT\Directory\Background\shell\Cmder]
+    @="Open Cmder Here"
+
+    [HKEY_CLASSES_ROOT\Directory\Background\shell\Cmder\command]
+    @=hex(2):25,00,43,00,4d,00,44,00,45,00,52,00,5f,00,49,00,4e,00,\
+      53,00,54,00,41,00,4c,00,4c,00,5f,00,44,00,49,00,52,00,25,00,5c,00,43,00,6d,\
+      00,64,00,65,00,72,00,2e,00,65,00,78,00,65,00,20,00,2f,00,53,00,54,00,41,00,\
+      52,00,54,00,20,00,22,00,25,00,76,00,22,00,00,00
+
 Then press they Windows + Pause keys to open the System Settings,
 got to Advanced Settings and add the Environment variable
-`CMDER_INSTALL_DIR` to point to the path of your 
+`CMDER_INSTALL_DIR` to point to the path of your installation.
 
-Open at a specified directory
-=======
-
-Small tip for *Windows* guys who wants to get this kind of thing : 
-
-![Cmder Here](http://i.imgur.com/j4hx9ml.png)
-
-Open the registry by typing `regedit` in the Windows start menu searchbar 
-
-Navigate to `HKEY_CLASSES_ROOT\Directory\Background\shell`, then right click on `shell` directory and create a new key that you will name `Cmder` :
-
-![New key](http://i.imgur.com/UsiELJR.png)
-
-This key should have a value which will be the text displayed in the context menu :
-
-![Contextual text](http://i.imgur.com/lpdY1lE.png)
-
-Now right click on the `Cmder` key you've just created and create a new key named `command` (mandatory) in it, then set it's value to the path of Cmder bin : 
-
-![Path to Cmder](http://i.imgur.com/kIsb1IL.png)
-
-Don't forget to add the `/START "%v"` option after the `.exe` so Cmder will open at the right path.
-
-That's it. Hope that helps 
+![System Settings Environment Variable](http://i.imgur.com/LiLfv3E.png)
