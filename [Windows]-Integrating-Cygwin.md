@@ -1,6 +1,7 @@
 1. Install Cygwin
     * https://cygwin.com/install.html
     * **Recommended** Install apt-cyg: https://github.com/transcode-open/apt-cyg
+2. Install the 'chere' package in Cygwin (e.g. by running 'apt-cyg install chere' inside Cygwin console). 
 2. Create a new task by clicking the `+` button in Startup > Tasks
 3. Edit the name to something more recognisable (Cygwin)
 5. Figure out the install directory of Cygwin and replace `<cygwin_dir>` with it in the following instructions
