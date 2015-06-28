@@ -6,7 +6,7 @@
 3. Edit the name to something more recognisable (Cygwin)
 5. Figure out the install directory of Cygwin and replace `<cygwin_dir>` with it in the following instructions
 4. Change Task parameters to `/icon <cygwin_dir>\Cygwin-Terminal.ico`
-5. Change Commands to `<cygwin_dir> -c "/bin/xhere /bin/bash.exe '%V'"`
+5. Change Commands to `<cygwin_dir>/cygwin.bat -c "/bin/xhere /bin/bash.exe '%V'"`
 6. (Optional) Set a Hotkey like `LShift + Alt + 3` to open Cygwin in Cmder
 
 ![](http://i.imgur.com/3jvp5g0.png)
