@@ -11,7 +11,7 @@
 
 This is what it should look like when you are done:
 
-http://i.imgur.com/JChNV7E.png
+![Cmder task screenshot](http://i.imgur.com/JChNV7E.png)
 
 You're now ready to use Babun in CMDER ! :)
 
