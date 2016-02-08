@@ -1,11 +1,17 @@
 ### Integrate your local Babun installation with 3 steps:
 
 1. Add new task in CMDER settings
+    - `Win + Alt + P` to open settings, then go to `Startup > Tasks`.
+    - Then hit the `+` symbol on the bottom to create a new task
 2. Rename task by {B1. abun}
 3. add this command in Task Parameters:
     - `/icon "%userprofile%\.babun\cygwin\bin\mintty.exe" /dir "%userprofile%"`
 4. add this command in Commands:
     - `%userprofile%\.babun\cygwin\bin\mintty.exe /bin/env CHERE_INVOKING=1 /bin/zsh.exe`
+
+This is what it should look like when you are done:
+
+http://i.imgur.com/JChNV7E.png
 
 You're now ready to use Babun in CMDER ! :)
 
