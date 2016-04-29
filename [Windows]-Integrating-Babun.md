@@ -7,7 +7,7 @@
 3. Add this command in Task Parameters:
     - `/icon "%userprofile%\.babun\cygwin\bin\mintty.exe" /dir "%userprofile%"`
 4. Add this command in Commands:
-    - `%userprofile%\.babun\cygwin\bin\mintty.exe /bin/env CHERE_INVOKING=1 /bin/zsh.exe`
+    - `%userprofile%\.babun\cygwin\bin\mintty.exe -o Transparency=0 /bin/env CHERE_INVOKING=1 /bin/zsh.exe`
 
 This is what it should look like when you are done:
 
