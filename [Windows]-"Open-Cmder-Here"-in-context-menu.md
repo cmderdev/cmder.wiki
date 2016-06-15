@@ -13,8 +13,8 @@ and double-click to install it.
       00,64,00,65,00,72,00,2e,00,65,00,78,00,65,00,20,00,2f,00,53,00,54,00,41,00,\
       52,00,54,00,20,00,22,00,25,00,76,00,22,00,00,00
 
-Then press they Windows + Pause keys to open the System Settings,
-got to Advanced Settings and add the Environment variable
+Then press the Windows + Pause keys to open the System Settings,
+go to Advanced Settings and add the Environment variable
 `CMDER_INSTALL_DIR` to point to the path of your installation.
 
 ![System Settings Environment Variable](http://i.imgur.com/LiLfv3E.png)
