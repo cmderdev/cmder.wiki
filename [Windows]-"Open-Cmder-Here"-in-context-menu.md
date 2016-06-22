@@ -18,3 +18,4 @@ go to Advanced Settings and add the Environment variable
 `CMDER_INSTALL_DIR` to point to the path of your installation.
 
 ![System Settings Environment Variable](http://i.imgur.com/LiLfv3E.png)
+![English](http://i.imgur.com/OI9vcdI.png?1)
