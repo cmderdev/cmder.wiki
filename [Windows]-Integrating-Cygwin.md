@@ -9,4 +9,4 @@
 5. Change Commands to `<cygwin_dir>/cygwin.bat -c "/bin/xhere /bin/bash.exe '%V'"`
 6. (Optional) Set a Hotkey like `LShift + Alt + 3` to open Cygwin in Cmder
 
-![](http://i.imgur.com/3jvp5g0.png)
+![](http://imgur.com/CEIXZyK)
