@@ -19,3 +19,5 @@ go to Advanced Settings and add the Environment variable
 
 ![System Settings Environment Variable](http://i.imgur.com/LiLfv3E.png)
 ![English](http://i.imgur.com/OI9vcdI.png?1)
+
+**After adding this, a restart of the PC/OS is required to make it work**
