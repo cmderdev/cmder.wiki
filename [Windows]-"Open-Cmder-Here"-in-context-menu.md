@@ -1,3 +1,5 @@
+> **Note!** If you wish to avoid manually fiddling with your registry, use the instructions in the README to setup a [Shortcut to open Cmder in a chosen folder](https://github.com/cmderdev/cmder#shortcut-to-open-cmder-in-a-chosen-folder).
+
 To add an entry in the Windows Explorer context menu to open Cmder
 in a specific directory, paste this into a `OpenCmderHere.reg` file
 and double-click to install it.
