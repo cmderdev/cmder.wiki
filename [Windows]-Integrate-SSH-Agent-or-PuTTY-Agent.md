@@ -17,7 +17,7 @@ call "%GIT_INSTALL_ROOT%/cmd/start-ssh-agent.cmd"
 Please note that this configuration takes for granted that PuTTY Agent is executed prior opening Cmder (e.g. at Session Logon) and that it already has the desired keys loaded. To enable **PuTTY Agent** edit `config/user-profile.cmd` adding these lines:
 
 ```bash
-# Setting up SSH to PuTTY Pageant
+:: Setting up SSH to PuTTY Pageant
 set SSH_AUTH_SOCK=%USERPROFILE%\ssh-pageant.socket
-ssh-pageant -r -a %SSH_AUTH_SOCK%
+ssh-pageant -r -a %SSH_AUTH_SOCK% > NUL
 ```
