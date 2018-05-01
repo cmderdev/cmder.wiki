@@ -4,6 +4,8 @@ Cmder is a _pre-configured_ software package providing you the best terminal emu
 
 Cmder builds on the powerful [ConEmu](https://conemu.github.io/) by @Maximus5 to provide the best terminal experience on Windows, it uses the amazing [Clink](https://mridgers.github.io/clink/) to provide a _bash-like_ prompt using [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developer @daxgames) to add things like _alias_, and comes with a vendored Git on the full edition.
 
+Cmder was originally created by **Samuel Vasko**.
+
 ### Cmder on other media
 
 You may check out the [unofficial support subreddit](http://www.reddit.com/r/cmder) on Reddit.
