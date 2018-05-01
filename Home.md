@@ -9,6 +9,7 @@ Cmder was originally created by **Samuel Vasko**.
 ### Cmder on other media
 
 You may check out the [unofficial support subreddit](http://www.reddit.com/r/cmder) on Reddit.
+Cmder is featured on a [rant](https://devrant.com/rants/256823/) on devRant!
 
 Here's an unofficial way to install [Cmder from Chocolatey](https://chocolatey.org/packages/Cmder):
 `choco install cmder`
