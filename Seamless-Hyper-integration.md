@@ -20,3 +20,7 @@ In the `plugins` array, you can add `'hyperterm-monokai'`, `'hyper-tab-icons'` a
 Here's a demo of Cmder on Hyper:
 
 <img src="https://i.imgur.com/dCFqcnF.png" width="500" alt="Cmder on Hyper" />
+
+You can call this installation **Hyper Cmder** _(read Hyper Commander)_.
+
+Guide courtesy of @DRSDavidSoft (David Refoua)
