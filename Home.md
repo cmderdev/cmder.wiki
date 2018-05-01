@@ -22,17 +22,17 @@ We're looking for active volunteers to maintain the Wiki.  If you'd like to help
 Currently, @Stanzilla and @MartiUK are working hard to keep Cmder actively maintained.  You can also help by _sharing your contribution to the source code_, _reporting bugs_ and _help write this wiki_.
 
 ### Cmder integration
-For best experience, we suggest you integrate your favorite IDEs with Cmder – it makes your terminal work on the editors as productive as Cmder itself. users already have.  Cmder also works best with `bash`, the default shell on Linux and macOS.
+For the best experience, we suggest you integrate your favorite IDEs with Cmder – it makes your terminal work on the editors as productive as Cmder itself. users already have.  Cmder also works best with `bash`, the default shell on Linux and macOS.
 
 @DRSDavidSofts maintains Cmder integration with external software (you may open a new issue if you have any question).
 
 #### Integration with bash
-- [Integrate Cmder with Cygwin](../Integrating-Cygwin)
-- [Integrate Cmder with Babun](../Integrating-Babun)
+- [Integrate Cmder with Cygwin](Integrating-Cygwin)
+- [Integrate Cmder with Babun](Integrating-Babun)
 
 #### Integrate Cmder with other terminal/IDEs
-- [Integrate Cmder with Hyper](../Seamless-Hyper-integration)
-- [Integrate Cmder with IntelliJ-based IDEs](../Seamless-IntelliJ-based-Integration)
-- [Integrate Cmder with Sublime Text](../Seamless-Sublime-Text-3-Integration)
-- [Integrate Cmder with VS Code](../Seamless-VS-Code-Integration)
+- [Integrate Cmder with Hyper](Seamless-Hyper-integration)
+- [Integrate Cmder with IntelliJ-based IDEs](Seamless-IntelliJ-based-Integration)
+- [Integrate Cmder with Sublime Text](Seamless-Sublime-Text-3-Integration)
+- [Integrate Cmder with VS Code](Seamless-VS-Code-Integration)
 
