@@ -28,12 +28,12 @@ For the best experience, we suggest you integrate your favorite IDEs with Cmder 
 @DRSDavidSofts maintains Cmder integration with external software (you may open a new issue if you have any question).
 
 #### Integration with bash
-- [Integrate Cmder with Cygwin](Integrating-Cygwin)
-- [Integrate Cmder with Babun](Integrating-Babun)
+- Cygwin – [Guide](Integrating-Cygwin), [Info](https://cygwin.com/)
+- Babun – [Guide](Integrating-Babun), [Info](https://github.com/babun/babun)
 
 #### Integrate Cmder with other terminal/IDEs
-- [Integrate Cmder with Hyper](Seamless-Hyper-integration)
-- [Integrate Cmder with IntelliJ-based IDEs](Seamless-IntelliJ-based-Integration)
-- [Integrate Cmder with Sublime Text](Seamless-Sublime-Text-3-Integration)
-- [Integrate Cmder with VS Code](Seamless-VS-Code-Integration)
-
+- Hyper – [Guide](Seamless-Hyper-integration), [Info](https://github.com/zeit/hyper)
+- IntelliJ-based IDEs – [Guide](Seamless-IntelliJ-based-Integration), e.g. [Android Studio](https://developer.android.com/studio/) and [PHPStorm](https://www.jetbrains.com/phpstorm/)
+- Sublime Text – [Guide](Seamless-Sublime-Text-3-Integration), [Info](https://www.sublimetext.com/)
+- VS Code – [Guide](Seamless-VS-Code-Integration), [Info](https://github.com/Microsoft/vscode)
+- Terminus – [Guide](Seamless-Terminus-Integration), [Info](https://github.com/Eugeny/terminus)
