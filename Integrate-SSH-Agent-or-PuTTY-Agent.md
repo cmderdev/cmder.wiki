@@ -1,5 +1,5 @@
 ### Integrate SSH-Agent or PuTTY Agent
-You can use your personal SSH keys in Cmder adding them to **SSH-Agent** or **PuTTY Agent**. You might also be interested in [integrating CygWin in Cmder](https://github.com/cmderdev/cmder/wiki/%5BWindows%5D-Integrating-Cygwin) rather than apply this configuration.
+You can use your personal SSH keys in Cmder adding them to **SSH-Agent** or **PuTTY Agent**. You might also be interested in [integrating Cygwin in Cmder](Integrating-Cygwin) rather than apply this configuration.
 
 #### Configure SSH-Agent
 To enable **SSH-Agent** edit `config/user-profile.cmd` adding these lines:
