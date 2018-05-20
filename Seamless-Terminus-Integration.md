@@ -13,3 +13,4 @@ Click _Settings_ → Terminal and Choose **Cmder** from the Shell section.
 <img src="https://user-images.githubusercontent.com/4673812/40274013-b3c5929a-5be1-11e8-8d83-3926b9d45ae8.png" />
 
 For more information/issues, post a comment [here](https://github.com/Eugeny/terminus/issues/347)
+(Credits thanks to @Eugeny)
