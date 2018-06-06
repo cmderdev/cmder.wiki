@@ -28,5 +28,6 @@ The registration of the context menu items is also possible through Settings / I
 The command for "ConEmu Here" Explorer context menu integration:
 
 `<your path to>\Cmder.exe /start %v`
+
 Icon file: `<your path to>\Cmder.exe,0`
 
