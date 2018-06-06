@@ -21,3 +21,9 @@ go to Advanced Settings and add the Environment variable
 ![System Settings Environment Variable](http://i.imgur.com/SEEpqF1.png)
 
 **After adding this, a restart of the explorer is required to make it work.**
+
+## Settings
+
+The registration of the context menu items is also possible through Settings / Integration.
+
+`add the correct command and parameters here`
