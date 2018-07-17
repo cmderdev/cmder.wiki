@@ -1,8 +1,8 @@
-#### Install portable version of vsCode
+### Install portable version of vsCode
 
 Just follow the [official instructions](https://code.visualstudio.com/docs/editor/portable)
 
-#### VS Code Terminal
+### VS Code Terminal
 To run Cmder as the VS Code terminal, you may follow these steps:
 
 1. In the **Visual Studio Code** environment, press <kbd>Ctrl + ,</kbd> (Control-Comma) to open the _Preferences_ → _User Settings_.
@@ -23,21 +23,7 @@ To run Cmder as the VS Code terminal, you may follow these steps:
 
 For more information/issues, read our [guide](https://github.com/cmderdev/cmder/issues/1704). Here's a [demo](https://imgur.com/RKN3Avl).
 
-### Use PowerShell instead of cmd.exe
-
-Microsoft are trying to make PowerShell the default shell for Windows 10. To integrate cmder with VSCode using PowerShell, use the following settings, everything else is the same as above.
-
-```json
-    "terminal.integrated.shell.windows": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
-
-    "terminal.integrated.shellArgs.windows": [
-        "-ExecutionPolicy", "Bypass", 
-        "-NoLogo", "-NoProfile", "-NoExit", 
-        "-Command", ". 'C:\\apps\\cmder\\vendor\\conemu-maximus5\\\\..\\\\profile.ps1'"
-    ]
-```
-
-#### Automatically open vsCode at startup, as well as use its build-in terminal
+### Automatically open vsCode at startup, as well as use its build-in terminal
 
 Related to [#1758](https://github.com/cmderdev/cmder/pull/1758), make sure your Cmder have the "%flag_exists%" function.
 
@@ -45,7 +31,7 @@ In my case:
 
 1. I put vsCode into `%cmder_root%\bin\vsCode` folder,
 
-(%cmder_root% is the environment variable of your Cmder installation directory.)
+(`%cmder_root%` is the environment variable of your Cmder installation directory.)
 
 2. I use the following variables as my configuration file:
 
@@ -69,6 +55,19 @@ call %flag_exists% NOT "/noautorun" "cmd /c start %cmder_root%\bin\vsCode\Code.e
 
 ```
 
+### Use PowerShell instead of cmd.exe
+
+Microsoft are trying to make PowerShell the default shell for Windows 10. To integrate cmder with VSCode using PowerShell, use the following settings, everything else is the same as above.
+
+```json
+    "terminal.integrated.shell.windows": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+
+    "terminal.integrated.shellArgs.windows": [
+        "-ExecutionPolicy", "Bypass", 
+        "-NoLogo", "-NoProfile", "-NoExit", 
+        "-Command", ". 'C:\\apps\\cmder\\vendor\\conemu-maximus5\\\\..\\\\profile.ps1'"
+    ]
+```
 
 Of course, you should change the location of the `profile.ps1` file according to your installation. 
 
