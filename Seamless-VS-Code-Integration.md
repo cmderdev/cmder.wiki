@@ -1,7 +1,3 @@
-### Install portable version of vsCode
-
-Just follow the [official instructions](https://code.visualstudio.com/docs/editor/portable)
-
 ### VS Code Terminal
 To run Cmder as the VS Code terminal, you may follow these steps:
 
@@ -16,16 +12,47 @@ To run Cmder as the VS Code terminal, you may follow these steps:
   ],
 ```
 
-(Substitute `[cmder_root]` with your Cmder installation directory.)
+Substitute `[cmder_root]` with your Cmder installation directory.<br />
+<sup>**Tip:** You can [define an environment variable](Setting-up-Environment-Variables) to use as `[cmder_root]`.</sup>
 
 3. Press <kbd>Ctrl + `</kbd> (Control-Tilde) to open VS Code's terminal.
    You may now use Cmder with VS Code.
 
 For more information/issues, read our [guide](https://github.com/cmderdev/cmder/issues/1704). Here's a [demo](https://imgur.com/RKN3Avl).
 
+&nbsp;
+
+### Install VS Code in portable mode
+
+VS Code is able to work in portable mode. To install it as portable, just follow the [official instructions](https://code.visualstudio.com/docs/editor/portable) and configure Cmder accordingly.
+
+&nbsp;
+
+### Use PowerShell instead of cmd.exe
+
+Microsoft is trying to make PowerShell as the default shell for Windows 10. To integrate Cmder with VSCode using PowerShell, use the following settings.  Everything else is the same as above.
+
+```json
+    "terminal.integrated.shell.windows": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+
+    "terminal.integrated.shellArgs.windows": [
+        "-ExecutionPolicy", "Bypass", 
+        "-NoLogo", "-NoProfile", "-NoExit", 
+        "-Command", ". 'C:\\apps\\cmder\\vendor\\conemu-maximus5\\\\..\\\\profile.ps1'"
+    ]
+```
+
+Of course, you should set the location of the `profile.ps1` file according to your installation directory.
+
+✅ **Note the double backslashes which are required.**<br/>
+
+Also note that `C:\apps\cmder\vendor\conemu-maximus5` would be the value of `%ConEmuDir%` (`$env:ConEmuDir` in PowerShell), but that environment variable is not available to VSCode unless you [define it](Setting-up-Environment-Variables#some-additional-steps).
+
+&nbsp;
+
 ### Automatically open vsCode at startup, as well as use its build-in terminal
 
-Related to [#1758](https://github.com/cmderdev/cmder/pull/1758), make sure your Cmder have the "%flag_exists%" function.
+Related to issue [#1758](https://github.com/cmderdev/cmder/pull/1758), make sure your Cmder have the "%flag_exists%" function.
 
 In my case:
 
@@ -54,21 +81,3 @@ set "vsCodeData=%cmder_root%\bin\vsCode\data"
 call %flag_exists% NOT "/noautorun" "cmd /c start %cmder_root%\bin\vsCode\Code.exe %* %vsCodeData%\code.code-workspace"
 
 ```
-
-### Use PowerShell instead of cmd.exe
-
-Microsoft are trying to make PowerShell the default shell for Windows 10. To integrate cmder with VSCode using PowerShell, use the following settings, everything else is the same as above.
-
-```json
-    "terminal.integrated.shell.windows": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
-
-    "terminal.integrated.shellArgs.windows": [
-        "-ExecutionPolicy", "Bypass", 
-        "-NoLogo", "-NoProfile", "-NoExit", 
-        "-Command", ". 'C:\\apps\\cmder\\vendor\\conemu-maximus5\\\\..\\\\profile.ps1'"
-    ]
-```
-
-Of course, you should change the location of the `profile.ps1` file according to your installation. 
-
-Note the double backslashes which are required. Also note that `C:\apps\cmder\vendor\conemu-maximus5` would be the value of `%ConEmuDir%` (`$env:ConEmuDir` in PowerShell) but that environment variable is not available to VSCode.
