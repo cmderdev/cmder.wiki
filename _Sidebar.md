@@ -5,18 +5,16 @@
 - [Enabling back DSA keys](Enabling-back-DSA-keys)
 - [SSH-Agent or PuTTY Agent](Integrate-SSH-Agent-or-PuTTY-Agent)
 
-#### Integration
-##### General
+#### General Integration
 - [Context menu](Context-menu-integration)
 - [Environment Variables](Setting-up-Environment-Variables)
-##### Shells Integration
+#### Shells Integration
 - [Babun shell](Integrating-Babun)
 - [Cygwin shell](Integrating-Cygwin)
-##### Terminals Integration
+#### Terminals Integration
 - [Hyper](Seamless-Hyper-integration)
 - [Terminus](Seamless-Terminus-Integration)
-##### Editors Integration
+#### Editors Integration
 - [VS Code](Seamless-VS-Code-Integration)
 - [Sublime 3](Seamless-Sublime-Text-3-Integration)
 - [IntelliJ](Seamless-IntelliJ-based-Integration) (Android Studio & PHPStorm)
-- 
