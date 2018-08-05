@@ -9,7 +9,7 @@ When integrating, modding and/or using Cmder, you may often find the need of ref
 
 You should know that using this method is fine as long as the path isn't going to change, and you refer to it by other files only once (or a few times at most); and/or you are just testing things out before setting it up properly to use alongside your configuration files.
 
-#### How to properly set-up the variable?
+#### How to properly set-up the `%CMDER_ROOT%` variable?
 
 For installations of Cmder, it _is_ strongly recommended to define _a fixed_ system variable path to use in your configuration files.
 
@@ -43,3 +43,17 @@ becomes:
       "/k", "%CMDER_ROOT%\\vendor\\init.bat"
   ],
 ```
+
+<hr>
+
+### Some additional steps
+
+#### Setting up `%ConEmuDir%`
+
+Cmder by default uses [ConEmu](https://github.com/Maximus5/ConEmu) as the console emulator.  In case `%ConEmuDir%` is also not defined in your system, you could follow the sames steps 1-3 from above, but instead use the following values when creating your variable:
+
+- Variable Name: `%ConEmuDir%`
+- Value: <kbd>[cmder_root]</kbd>\vendor\conemu-maximus5
+ e.g.: `C:\apps\cmder\vendor\conemu-maximus5`
+
+If the variable already exists, only check if the value is correct.  There is no need to create duplicate variables.
