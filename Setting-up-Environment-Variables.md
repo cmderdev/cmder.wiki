@@ -13,7 +13,7 @@ You should know that using this method is fine as long as the path isn't going t
 
 For installations of Cmder, it _is_ strongly recommended to define _a fixed_ system variable path to use in your configuration files.
 
-**Here's how to do it:**
+Here's how to do it:
 1. Press <kbd>Win + Pause/Break</kbd> to open the _System Preferences_, then click on _Advanced system settings_ → _Environment Variables_.
 2. In _System variables_, look for a variable named `CMDER_ROOT`. If it's not already defined, click on `New...` to add a new variable as follows. (If you've installed portable Cmder in your user profile, set it under `User variables` instead.)
 3. Set the environment variable called `CMDER_ROOT` to your root Cmder installation folder (e.g. `C:\Program Files (x86)\Cmder`, or wherever you've installed Cmder.)
