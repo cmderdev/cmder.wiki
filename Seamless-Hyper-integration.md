@@ -11,7 +11,8 @@ Hyper is a new type of terminal emulator, built with web-technologies and can be
     env: { 'TERM':'cygwin' }, // required for git-for-windows
 ```
 
-(Substitute `[cmder_root]` with your Cmder installation directory.)
+Substitute `[cmder_root]` with your Cmder installation directory.
+<sup>**Tip:** You can [define an environment variable](Setting-up-Environment-Variables) to use as `[cmder_root]`.</sup>
 
 **Recommended Optional Steps:**
 
