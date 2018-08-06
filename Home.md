@@ -14,7 +14,7 @@ Cmder is also featured on a [rant](https://devrant.com/rants/256823/) on devRant
 Here's an unofficial way to install [Cmder from Chocolatey](https://chocolatey.org/packages/Cmder):
 `choco install cmder`
 
-You may ask @dtgm over Chocolatey to provide recent updates.
+You may ask @[dtgm](https://chocolatey.org/profiles/dtgm) over Chocolatey to provide recent updates.
 
 Moreover, you can check our great **unofficial** forks such as Shark ([kenjio/shark](https://github.com/kenijo/shark)) which is a bit _outdated_ but adds more functionality such as an _Installer_ and Cygwin/Babun support right out the box.
 
