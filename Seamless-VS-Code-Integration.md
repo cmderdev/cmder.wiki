@@ -78,6 +78,6 @@ In my case:
 
 set "vsCodeData=%cmder_root%\bin\vsCode\data"
 
-call %flag_exists% NOT "/noautorun" "cmd /c start %cmder_root%\bin\vsCode\Code.exe %* %vsCodeData%\code.code-workspace"
+call %flag_exists% NOT "/noautorun" "start" "%cmder_root%\bin\vsCode\Code.exe %* %vsCodeData%\code.code-workspace"
 
 ```
