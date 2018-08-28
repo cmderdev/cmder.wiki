@@ -2,9 +2,9 @@
 Welcome to the official Cmder wiki!
 Cmder is a _pre-configured_ software package providing you with the best terminal emulator you'll ever have on Windows.  Here you'll learn how to better use Cmder and configure it to your needs.
 
-Cmder builds on the powerful [ConEmu](https://conemu.github.io/) by outstanding work of [@Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://mridgers.github.io/clink/) to provide a _bash-like_ prompt using [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, i.e. @daxgames) to add things like _alias_ support, and comes with a vendored Git on the full edition.
+Cmder builds on the powerful [ConEmu](https://conemu.github.io/) by outstanding work of @[Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://mridgers.github.io/clink/) to provide a _bash-like_ prompt using [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, i.e. @[daxgames](https://github.com/daxgames)) to add things like _alias_ support, and comes with a vendored Git on the full edition.
 
-Cmder was originally created by **Samuel Vasko**.
+Cmder was originally created by [**Samuel Vasko**](https://github.com/samvasko).
 
 ### Cmder on other media
 
@@ -20,12 +20,12 @@ Moreover, you can check our great **unofficial** forks such as Shark ([kenjio/sh
 
 We're looking for active volunteers to maintain the Wiki.  If you'd like to help, please refer to the Wiki contribution guidelines.
 
-Currently, @Stanzilla and @MartiUK are working hard to keep Cmder actively maintained.  You can also help by _sharing your contribution to the source code_, _reporting bugs_ and _help write this wiki_.
+Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://github.com/MartiUK) are working hard to keep Cmder actively maintained.  You can also help by _sharing your contribution to the source code_, _reporting bugs_ and _help write this wiki_.
 
 ### Cmder integration
 While Cmder be default comes with _ConEmu_ as the console emulator, it can in fact work with many of the other emulators, such as Hyper, VS Code, and ConsoleZ.  For the best experience, we suggest you integrate your favorite IDEs with Cmder – it makes your editor terminal work universally and as productive as Cmder itself.  Cmder also works best with `bash`, the default shell on Linux and macOS.
 
-Currently @DRSDavidSoft maintains Cmder integration with external software (you may open a new issue if you have any question).
+Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integration with external software (you may open a new issue if you have any question).
 
 #### Integration with bash
 - Cygwin – [Guide](Integrating-Cygwin), [Info](https://cygwin.com/)
