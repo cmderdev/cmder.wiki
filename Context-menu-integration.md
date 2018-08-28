@@ -29,4 +29,4 @@ The command for "ConEmu Here" Explorer context menu integration:
 
 `[cmder_root]\Cmder.exe /start %v`
 
-<br /> Icon file: `[cmder_root]\Cmder.exe,0`
+Icon file: `[cmder_root]\Cmder.exe,0`
