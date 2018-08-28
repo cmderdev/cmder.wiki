@@ -20,14 +20,13 @@ go to Advanced Settings and add the Environment variable
 
 ![System Settings Environment Variable](http://i.imgur.com/SEEpqF1.png)
 
-**After adding this, a restart of the explorer is required to make it work.**
+**After adding this, a restart of the explorer might be required to make it work.**
 
 ## Settings
 
 The registration of the context menu items is also possible through Settings / Integration.
 The command for "ConEmu Here" Explorer context menu integration:
 
-`<your path to>\Cmder.exe /start %v`
+`[cmder_root]\Cmder.exe /start %v`
 
-Icon file: `<your path to>\Cmder.exe,0`
-
+<br /> Icon file: `[cmder_root]\Cmder.exe,0`
