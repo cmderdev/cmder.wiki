@@ -8,7 +8,8 @@ To run Cmder as any IntelliJ-based IDEs, you may follow these steps:
 3. In the **Shell path**, change _cmd.exe_ to the following:
 `[cmder_root]\cmder_shell.bat`
 
-(Substitude `[cmder_root]` with your Cmder installation directory.)
+Substitute `[cmder_root]` with your Cmder installation directory.<br />
+<sup>**Tip:** You can [define an environment variable](Setting-up-Environment-Variables) to use as `[cmder_root]`.</sup>
 
 4. Press <kbd>Alt + F12</kbd> to open the IDE's terminal with Cmder.
 
