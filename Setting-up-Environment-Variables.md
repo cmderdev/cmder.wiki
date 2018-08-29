@@ -35,18 +35,8 @@ When integrating, modding and/or using Cmder, you may often find the need of ref
 
 <img src="https://user-images.githubusercontent.com/4673812/43689296-9a68229a-990d-11e8-9ded-515073639f22.png" height=300 />
 
-#### Should I use this?
 
-- You should know that not using this method is fine _only_ as long as:
-    - the path isn't going to change (e.g. you won't move the directory)
-    - you refer to the path by other files only once (or a few times at most)
-    - or maybe you are just testing things out before setting it up properly to use alongside your configuration files.
-
-- However, it is storngly recommended to use a properly defined **evironment variable** to adress the installation directory of Cmder.
-
-<br />
-
-### Examples
+#### Examples
 
 Please use `%CMDER_ROOT%` wherever you see the <kbd>[cmder_root]</kbd> placeholder in the documents and the Wiki.  Example:
 
@@ -67,3 +57,14 @@ becomes:
       "/k", "%CMDER_ROOT%\\vendor\\init.bat"
   ],
 ```
+
+#### Should I use this method?
+
+Yes, most definitely. Here's a list of comparison between two methods:
+
+- You should know that not using this method is _only_ fine as long as:
+    - the path isn't going to change (e.g. you won't move the directory)
+    - you refer to the path by other files only once (or a few times at most)
+    - or maybe you are just testing things out before setting it up properly to use alongside your configuration files.
+
+- However, it is **strongly recommended** to use a properly defined **evironment variable** to address the installation directory of Cmder.
