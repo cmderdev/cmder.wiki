@@ -52,7 +52,7 @@ Also note that `C:\apps\cmder\vendor\conemu-maximus5` would be the value of `%Co
 
 ### Automatically open vsCode at startup, as well as use its build-in terminal
 
-Related to issue [#1758](https://github.com/cmderdev/cmder/pull/1758), make sure your Cmder have the "%flag_exists%" function.
+Related to issue [#1758](https://github.com/cmderdev/cmder/pull/1758), make sure your Cmder have the "%cexec%" feature.
 
 In my case:
 
@@ -78,6 +78,6 @@ In my case:
 
 set "vsCodeData=%cmder_root%\bin\vsCode\data"
 
-call %flag_exists% NOT "/noautorun" "start" "%cmder_root%\bin\vsCode\Code.exe %* %vsCodeData%\code.code-workspace"
+%ccall% NOT "/noautorun" "start" "%cmder_root%\bin\vsCode\Code.exe %* %vsCodeData%\code.code-workspace"
 
 ```
