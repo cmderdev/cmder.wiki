@@ -17,4 +17,4 @@ To access the version information, _Right-click_ on the icon and select _Propert
 
 If you do not see any version information here, you are probably using a really old version of Cmder and we strongly suggest that you update to the latest version of Cmder.
 
-Some older packages will also include an empty `Version-*` file indicating the Cmder package release.
+Some older packages will also contain an empty `Version-*` file indicating the Cmder package release.
