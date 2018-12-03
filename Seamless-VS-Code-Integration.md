@@ -22,6 +22,16 @@ For more information/issues, read our [guide](https://github.com/cmderdev/cmder/
 
 &nbsp;
 
+### Spaces in path
+
+⚠ **CAUTION:** The command line interpreter in Windows has some issues with _spaces in the path_, such as `C:\Program Files (x86)\Cmder`. We do _not recommended_ to install Cmder in a path that contains spaces.
+
+Instead, we recommend installing Cmder in a path that does not contain any spaces, such as: `C:\apps\Cmder` or `C:\tools\Cmder` to avoid any conflicts with VS Code.
+
+If you for some reason really need to launch Cmder from a path with spaces, you might want to prepend a `^` symbol before each space, such that `C:\\Example Directory for Test\\Cmder` will become `C:\\Example ^Directory ^for ^Test\\Cmder` in your `settings.json` file.
+
+&nbsp;
+
 ### Install VS Code in portable mode
 
 VS Code is able to work in portable mode. To install it as portable, just follow the [official instructions](https://code.visualstudio.com/docs/editor/portable) and configure Cmder accordingly.
