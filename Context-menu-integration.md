@@ -30,3 +30,6 @@ The command for "ConEmu Here" Explorer context menu integration:
 `[cmder_root]\Cmder.exe /start %v`
 
 Icon file: `[cmder_root]\Cmder.exe,0`
+
+### Start in a new tab instead of new window
+_TBA:_ See [#1645](/cmderdev/cmder/issues/1645) for the issue.
