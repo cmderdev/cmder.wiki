@@ -105,5 +105,5 @@ _Note: Substitute `[cmder_root]` with your Cmder installation directory._
 
 ```
     "git.enabled": true,
-    "git.path": "[cmder_root]\\vendor\\git-for-windows\\cmd\\git.exe"
+    "git.path": "[cmder_root]\\vendor\\git-for-windows\\cmd\\git.exe",
 ```
