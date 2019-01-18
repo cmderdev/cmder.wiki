@@ -34,7 +34,7 @@ After the installation, you can Cygwin binaries to `PATH` so that you can use th
     ```
     ✅ **Note:** In case you didn't install Cygwin to its default folder, you should substitute this path with **your** installation directory.  
     This should the installation directory followed by `\bin` for the binaries directory.  
-    e.g.: `C:\path\to\the\cygwin\bin`
+    e.g.: `C:\cygwin64\bin`
 
     **Tip:** Don't forget to prepend the **;** on Windows 7 and older, e.g.:  
     `[current_path]`**`;C:\Cygwin\bin`**
