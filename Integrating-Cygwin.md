@@ -40,3 +40,5 @@ After the installation, you can Cygwin binaries to `PATH` so that you can use th
     `[current_path]`**`;C:\Cygwin\bin`**
 
 5. Press the **Ok** button where needed, until all open windows are saved.
+
+Further discussions can be made [here](https://www.reddit.com/r/cmder/comments/9ih10l/cygwin_integration/).
