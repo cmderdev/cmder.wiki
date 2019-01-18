@@ -67,4 +67,8 @@ Yes, most definitely. Here's a list of comparison between two methods:
     - you refer to the path by other files only once (or a few times at most)
     - or maybe you are just testing things out before setting it up properly to use alongside your configuration files.
 
-- However, it is **strongly recommended** to use a properly defined **evironment variable** to address the installation directory of Cmder.
+- The only situation that we advise against setting the environment variable is when you use Cmder on a temporary computer (e.g. launching Cmder from a USB stick on university lab computers).
+
+- However, it is **strongly recommended** to use a properly defined **environment variable** to refer to the installation directory of Cmder.
+
+**Tip:** As a rule of thumb, if you enable [Context-menu integration](../Context-menu-integration), you should probably define the `%CMDER_ROOT%` environment variable.
