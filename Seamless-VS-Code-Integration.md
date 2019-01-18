@@ -17,7 +17,7 @@ To run Cmder as the VS Code terminal, you may follow these steps:
 Substitute `[cmder_root]` with your Cmder installation directory.<br />
 <sup>**Tip:** You can [define an environment variable](Setting-up-Environment-Variables) to use as `[cmder_root]`.</sup>
 
-3. Press <kbd>Ctrl + `</kbd> (Control-Tilde) to open VS Code's terminal.
+5. Press <kbd>Ctrl + `</kbd> (Control-Tilde) to open VS Code's terminal.
    You may now use Cmder with VS Code.
 
 For more information/issues, read our [guide](https://github.com/cmderdev/cmder/issues/1704). Here's a [demo](https://imgur.com/RKN3Avl).
@@ -94,9 +94,9 @@ set "vsCodeData=%cmder_root%\bin\vsCode\data"
 
 ```
 
-### Use Cmder Embedded Git in VSCode
+&nbsp;
 
-_Note: Substitute `[cmder_root]` with your Cmder installation directory._
+### Use Cmder Embedded Git in VSCode
 
 1. Press <kbd>Ctrl</kbd> + <kbd>,</kbd> to access `VSCode Settings`
 2. Search for `settings.json`
@@ -107,3 +107,6 @@ _Note: Substitute `[cmder_root]` with your Cmder installation directory._
     "git.enabled": true,
     "git.path": "[cmder_root]\\vendor\\git-for-windows\\cmd\\git.exe",
 ```
+
+Substitute `[cmder_root]` with your Cmder installation directory.<br />
+<sup>**Tip:** You can [define an environment variable](Setting-up-Environment-Variables) to use as `[cmder_root]`.</sup>
