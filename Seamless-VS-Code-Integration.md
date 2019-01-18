@@ -20,6 +20,8 @@ Substitute `[cmder_root]` with your Cmder installation directory.<br />
 5. Press <kbd>Ctrl + `</kbd> (Control-Tilde) to open VS Code's terminal.
    You may now use Cmder with VS Code.
 
+👉 Please note the use of `cmd.exe` instead of `cmder.exe`. <sup>[More…](https://github.com/cmderdev/cmder/issues/1984#issue-389879839)</sup>
+
 For more information/issues, read our [guide](https://github.com/cmderdev/cmder/issues/1704). Here's a [demo](https://imgur.com/RKN3Avl).
 
 &nbsp;
