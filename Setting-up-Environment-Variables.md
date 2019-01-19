@@ -71,4 +71,4 @@ Yes, most definitely. Here's a list of comparison between two methods:
 
 - However, it is **strongly recommended** to use a properly defined **environment variable** to refer to the installation directory of Cmder.
 
-**Tip:** As a rule of thumb, if you enable [Context-menu integration](../Context-menu-integration), you should probably define the `%CMDER_ROOT%` environment variable.
+**Tip:** As a rule of thumb, if you enable [Context-menu integration](./Context-menu-integration), you should probably define the `%CMDER_ROOT%` environment variable.
