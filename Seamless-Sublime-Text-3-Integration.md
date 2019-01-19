@@ -7,7 +7,7 @@ This is a [neat feature](https://conemu.github.io/en/ChildGui.html) of ConEmu th
 ### Pre-requirements
 
 - You have the [latest cmder release](https://github.com/cmderdev/cmder/releases/latest) installed
-- The `%CMDER_ROOT%` environment variable is correctly set  ([How to?](../Setting-up-Environment-Variables))
+- The `%CMDER_ROOT%` environment variable is correctly set  ([How to?](./Setting-up-Environment-Variables))
 <br />
 
 ### Setup
