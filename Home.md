@@ -23,7 +23,7 @@ We're looking for active volunteers to maintain the Wiki.  If you'd like to help
 Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://github.com/MartiUK) are working hard to keep Cmder actively maintained.  You can also help by _sharing your contribution to the source code_, _reporting bugs_ and _help write this wiki_.
 
 ### Cmder integration
-While Cmder by comes with _ConEmu_ as the default console emulator, it can in fact work with many of the other terminals, such as Hyper, VS Code, and ConsoleZ.  For the best experience, we suggest you integrate your favorite IDEs with Cmder – it makes your editor terminal work universally and as productive as Cmder itself.  Cmder can also work best with `bash` on Windows. Bash is the default shell found *NIX systems such as **Linux** and **macOS**.
+While Cmder comes with _ConEmu_ as the default console emulator, it can in fact work with many of the other terminals, such as Hyper, VS Code, and ConsoleZ.  For the best experience, we suggest you integrate your favorite IDEs with Cmder – it makes your editor terminal work universally and as productive as Cmder itself.  Cmder can also work best with `bash` on Windows. Bash is the default shell found *NIX systems such as **Linux** and **macOS**.
 
 Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integration with external software (you may open a new issue if you have any question).
 
