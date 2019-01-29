@@ -1,4 +1,4 @@
-#### Hyper
+### Hyper
 Hyper is a new type of terminal emulator, built with web-technologies and can be used as an alternative to ConEmu as the terminal emulator.  To run Cmder with Hyper instead of ConEmu, follow these steps:
 
 1. If you're not using a recent version of Hyper, update to the latest version.
