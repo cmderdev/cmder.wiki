@@ -3,6 +3,7 @@
 
 A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general is that they can leverage the [Acrylic](https://docs.microsoft.com/en-us/windows/uwp/design/style/acrylic) effect of Microsoft's [Fluent](https://www.microsoft.com/design/fluent) Design, which can produce awesome blurred-behind visuals.  
 
+#### Demo of the Acrylic Terminal Effect
 [![Cmder on FluentTerminal UWP, a transparent terminal for Windows with acryclic effect](https://user-images.githubusercontent.com/4673812/51953290-1385d680-2451-11e9-9b06-46978cf738da.jpg)](https://user-images.githubusercontent.com/4673812/51953308-213b5c00-2451-11e9-9820-30760d786b2f.png)
 
 **FluentTerminal uses [xterm.js](https://xtermjs.org/) and is GPU-accelerated.**
@@ -23,7 +24,7 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
     - **Name:** Cmder
     - **Shell executable location:** `C:\Windows\System32\cmd.exe`
     - **Working directory:** `C:\Users\[Username]`  
-      <sup>**Tip:** Substitute `[Username]` with your username, e.g.: `C:\Users\David`</sup>.
+      <sup>**Tip:** Substitute `[Username]` with your username, e.g.: `C:\Users\David`.</sup>
     - **Arguments:**
       ```batch
       /k title Cmder & %CMDER_ROOT%\vendor\init.bat
