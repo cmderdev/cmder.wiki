@@ -41,4 +41,4 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
    Done!
 
 ### Need more help?
-* Create a new issue [here](https://github.com/cmderdev/cmder/issues) and mention @DRSDavidSoft for more help!
+* Post a comment on the issue [here](https://github.com/cmderdev/cmder/issues/2026) and mention @DRSDavidSoft for help
