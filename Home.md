@@ -1,13 +1,13 @@
 ### Cmder Wiki Home
-Welcome to the official Cmder wiki!
 Cmder is a _pre-configured_ software package providing you with the best terminal emulator you'll ever have on Windows.  Here you'll learn how to better use Cmder and configure it to your needs.
+
+Cmder is pronounced “Commander”.
 
 Cmder builds on the powerful [ConEmu](https://conemu.github.io/) by outstanding work of @[Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://mridgers.github.io/clink/) to provide a _bash-like_ prompt using [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, i.e. @[daxgames](https://github.com/daxgames)) to add things like _alias_ support, and comes with a vendored Git on the full edition.
 
 Cmder was originally created by [**Samuel Vasko**](https://github.com/samvasko).
 
 ### Cmder on other media
-
 You may check out the [unofficial support subreddit](http://www.reddit.com/r/cmder) on Reddit.
 Cmder is also featured on a [rant](https://devrant.com/rants/256823/) on devRant!
 
@@ -33,7 +33,9 @@ Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integ
 
 #### Integrate Cmder with other terminal/IDEs
 - Hyper – [Guide](Seamless-Hyper-integration), [Info](https://github.com/zeit/hyper)
-- IntelliJ-based IDEs – [Guide](Seamless-IntelliJ-based-Integration), e.g. [Android Studio](https://developer.android.com/studio/) and [PHPStorm](https://www.jetbrains.com/phpstorm/)
+- Terminus – [Guide](Seamless-Terminus-Integration), [Info](https://github.com/Eugeny/terminus)
+- FluentTerminal – [Guide](Seamless-FluentTerminal-Integration), [Info](https://github.com/felixse/FluentTerminal)
 - Sublime Text – [Guide](Seamless-Sublime-Text-3-Integration), [Info](https://www.sublimetext.com/)
 - VS Code – [Guide](Seamless-VS-Code-Integration), [Info](https://github.com/Microsoft/vscode)
-- Terminus – [Guide](Seamless-Terminus-Integration), [Info](https://github.com/Eugeny/terminus)
+- IntelliJ-based IDEs – [Guide](Seamless-IntelliJ-based-Integration), e.g. [Android Studio](https://developer.android.com/studio/) and [PHPStorm](https://www.jetbrains.com/phpstorm/)
+
