@@ -27,7 +27,7 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
       <sup>**Tip:** Substitute `[Username]` with your username, e.g.: `C:\Users\David`.</sup>
     - **Arguments:**
       ```batch
-      /k title Cmder & %CMDER_ROOT%\vendor\init.bat
+      /k title Cmder & "%CMDER_ROOT%\vendor\init.bat"
       ```
     - **Theme:** Monokai
 
@@ -39,6 +39,20 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
 
 7. Close _FluentTerminal_, and re-open it.  
    Done!
+
+&nbsp;
+
+### Spaces in path
+
+⚠ **CAUTION:** The command line interpreter in Windows has some issues with _spaces in the path_, such as `C:\Program Files (x86)\Cmder`.  We do _not recommended_ to install Cmder in a path that contains spaces.
+
+The instructions outlined above should work correctly, but in case you are having a problem, please read below.
+
+To avoid any conflicts, it is recommended to install Cmder in a path that does not contain any spaces, such as: `C:\apps\Cmder` or `C:\tools\Cmder`.
+
+For more information, please read [this](https://github.com/cmderdev/cmder/issues/2026#issuecomment-458873541) comment.
+
+&nbsp;
 
 ### Need more help?
 * Post a comment on the issue [here](https://github.com/cmderdev/cmder/issues/2026) and mention @DRSDavidSoft for help
