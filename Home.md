@@ -1,26 +1,50 @@
-### Cmder Wiki Home
-Cmder is a _pre-configured_ software package providing you with the best terminal emulator you'll ever have on Windows.  Here you'll learn how to better use Cmder and configure it to your needs.
+### What is Cmder?
+Cmder -- pronounced “Commander” -- is a pre-configured software package providing you with the best terminal emulator you'll ever have on Windows.  Here you'll learn how to better use Cmder and configure it to your needs.
 
-Cmder is pronounced “Commander”.
-
+#### With the help of the best
 Cmder builds on the powerful [ConEmu](https://conemu.github.io/) by outstanding work of @[Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://mridgers.github.io/clink/) to provide a _bash-like_ prompt using [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, i.e. @[daxgames](https://github.com/daxgames)) to add things like _alias_ support, and comes with a vendored Git on the full edition.
 
 Cmder was originally created by [**Samuel Vasko**](https://github.com/samvasko).
 
-### Cmder on other media
-You may check out the [unofficial support subreddit](http://www.reddit.com/r/cmder) on Reddit.
-Cmder is also featured on a [rant](https://devrant.com/rants/256823/) on devRant!
-
-Here's an unofficial way to install [Cmder from Chocolatey](https://chocolatey.org/packages/Cmder):
-`choco install cmder`
-
-You may ask @[dtgm](https://chocolatey.org/profiles/dtgm) over Chocolatey to provide recent updates.
-
-Moreover, you can check our great **unofficial** forks such as Shark ([kenjio/shark](https://github.com/kenijo/shark)) which is a bit _outdated_ but adds more functionality such as an _Installer_ and Cygwin/Babun support right out the box.
-
-We're looking for active volunteers to maintain the Wiki.  If you'd like to help, please refer to the Wiki contribution guidelines.
-
 Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://github.com/MartiUK) are working hard to keep Cmder actively maintained.  You can also help by _sharing your contribution to the source code_, _reporting bugs_ and _help write this wiki_.
+
+### Cmder on other media
+- You may check out the [unofficial Cmder subreddit](http://www.reddit.com/r/cmder) on Reddit.
+- Cmder is also featured on a [rant](https://devrant.com/rants/256823/) on devRant!
+- […add more?](./Home/_edit)
+
+### Cmder unofficial improvements
+- Here's an unofficial way to install [Cmder from Chocolatey](https://chocolatey.org/packages/Cmder):  
+   ```shell
+   choco install cmder
+   ```
+
+   You may ask @[dtgm](https://chocolatey.org/profiles/dtgm) over Chocolatey to provide recent updates.
+
+- There is now an **Windows Installer for Cmder** created by @[mikecentola](https://github.com/mikecentola) here:  
+   ```
+   https://github.com/mikecentola/cmder_inst
+   ```
+   (We haven't tested it out yet, but it seems to be promising!)
+
+- Moreover, you can check our great **unofficial** forks such as Shark ([kenjio/shark](https://github.com/kenijo/shark)) which is a bit _outdated_ but adds more functionality such as an _Installer_ and Cygwin/Babun support right out the box.
+
+### Cmder installation
+The official way to install Cmder as [explained in the README](https://github.com/cmderdev/cmder/blob/master/README.md#installation) is:
+
+1. Download the [latest release](https://github.com/cmderdev/cmder/releases/)
+2. Extract the archive to your desired folder, e.g.:
+
+   ```
+   C:\apps\Cmder
+   ```
+  
+   ⚠ CAUTION:  
+   <sup>This path should not be `C:\Program Files` or anywhere else that would require Administrator access for modifying configuration files.  
+   Furthermore, please do **not** place Cmder in a folder that will contain spaces in the path,
+   e.g. NOT in `C:\Users\etc\Google Drive`.</sup>
+3. Set up the `%CMDER_ROOT%` environment variable using the instructions here: [Setting up Environment Variables](Setting-up-Environment-Variables)
+4. Run `Cmder.exe`
 
 ### Cmder integration
 While Cmder comes with _ConEmu_ as the default console emulator, it can in fact work with many of the other terminals, such as Hyper, VS Code, and ConsoleZ.  For the best experience, we suggest you integrate your favorite IDEs with Cmder – it makes your editor terminal work universally and as productive as Cmder itself.  Cmder can also work best with `bash` on Windows. Bash is the default shell found *NIX systems such as **Linux** and **macOS**.
@@ -39,3 +63,5 @@ Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integ
 - VS Code – [Guide](Seamless-VS-Code-Integration), [Info](https://github.com/Microsoft/vscode)
 - IntelliJ-based IDEs – [Guide](Seamless-IntelliJ-based-Integration), e.g. [Android Studio](https://developer.android.com/studio/) and [PHPStorm](https://www.jetbrains.com/phpstorm/)
 
+### Wiki contribution
+We're looking for active volunteers to maintain the Wiki.  If you'd like to help, please refer to the Wiki contribution guidelines.
