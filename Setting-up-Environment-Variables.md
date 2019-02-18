@@ -23,6 +23,43 @@ Cmder by default uses [ConEmu](https://github.com/Maximus5/ConEmu) as the consol
 - Value: <kbd>[cmder_root]</kbd>\vendor\conemu-maximus5
  e.g.: `C:\apps\cmder\vendor\conemu-maximus5`
 
+#### 3. Adding to `%PATH%`
+
+We recommend adding your Cmder installation directory to the path, which has the benefit of [launching Cmder from multiple places](How-to-start-Cmder-from-anywhere).
+
+Here's the quick steps to add Cmder to `%PATH%`:
+
+1. Open the system environmental variables (<kbd>Win + Pause/Break</kbd> → _Advanced system settings_ → _Environment Variables_.)
+
+2. Select `PATH` in either _User variables_ or _System variables_, 
+   depending on whether you've put Cmder on a user folder (e.g. `C:\Users\etc\apps\Cmder`) or in a system-wide directory (e.g. `C:\apps\Cmder`).
+
+   [<img alt="cmder_path_variable_selection" width="300" src="https://user-images.githubusercontent.com/4673812/52974389-978b0880-33d6-11e9-8862-806c82fc6d26.png" />](https://user-images.githubusercontent.com/4673812/52974389-978b0880-33d6-11e9-8862-806c82fc6d26.png)
+
+3. Click **Edit…** to display the PATH variable.  
+
+   **Depending on your Windows version, you might see different dialogs.**  
+   If you see the following window, simply click **New** and type in your Cmder directory, example:
+
+   ```shell
+   C:\bin\Cmder
+   ```
+
+   ![cmder_path_variable](https://user-images.githubusercontent.com/4673812/52974479-010b1700-33d7-11e9-96d3-b05d0a77a68f.png)
+
+   If you see a single-line field, simply append the Cmder directory, like this:
+
+   ```shell
+   ;C:\bin\Cmder
+   ```
+
+   So that `C:\test1;C:\test2` now becomes `C:\test1;C:\test2;C:\bin\Cmder`.
+
+4. Hit **OK** to save the results.
+
+5. You might need to Sign off and login again in order to make Windows take the new `PATH` into effect.  
+
+For more information, please also read [this guide](https://www.henriksommerfeld.se/making-cmder-findable-by-windows-search/).
 
 <br />
 
