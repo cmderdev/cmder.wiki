@@ -11,7 +11,8 @@
 #### General Integration
 - [Context menu](Context-menu-integration)
 - [Environment Variables](Setting-up-Environment-Variables)
-- [Launch Cmder from: Start Menu, Run menu and Explorer](How-to-start-Cmder-from-anywhere)
+- [Launch Cmder from:  
+  Start Menu, Run menu and Explorer](How-to-start-Cmder-from-anywhere)
 
 #### Shells Integration
 - [Babun shell](Integrating-Babun)
