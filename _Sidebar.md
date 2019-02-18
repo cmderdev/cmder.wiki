@@ -11,13 +11,17 @@
 #### General Integration
 - [Context menu](Context-menu-integration)
 - [Environment Variables](Setting-up-Environment-Variables)
+- [Start Cmder from anywhere](How-to-start-Cmder-from-anywhere) (Start Menu, Run menu and Explorer)
+
 #### Shells Integration
 - [Babun shell](Integrating-Babun)
 - [Cygwin shell](Integrating-Cygwin)
+
 #### Terminals Integration
 - [Hyper](Seamless-Hyper-integration)
 - [Terminus](Seamless-Terminus-Integration)
 - [FluentTerminal](Seamless-FluentTerminal-Integration)
+
 #### Editors Integration
 - [VS Code](Seamless-VS-Code-Integration)
 - [Sublime 3](Seamless-Sublime-Text-3-Integration)
