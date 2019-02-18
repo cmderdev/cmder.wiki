@@ -12,7 +12,7 @@
 - [Context menu](Context-menu-integration)
 - [Environment Variables](Setting-up-Environment-Variables)
 - [Launch Cmder from:  
-  Start Menu, Run menu and Explorer](How-to-start-Cmder-from-anywhere)
+  <sup>Start Menu, Run menu and Explorer</sup>](How-to-start-Cmder-from-anywhere)
 
 #### Shells Integration
 - [Babun shell](Integrating-Babun)
