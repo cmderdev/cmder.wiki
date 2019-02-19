@@ -1,3 +1,5 @@
+The following sections compare the default settings between Cmder and ConEmu as of Cmder version 1.3.11
+
 # General
 ![General](https://github.com/cmderdev/cmder_wiki_files/raw/master/Cmder_vs_ConEmu_Default_Settings/001-General.png)
 # Fonts
