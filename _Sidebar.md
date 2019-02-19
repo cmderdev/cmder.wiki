@@ -1,14 +1,15 @@
 ## Cmder
 ### [Home](Home)
 
-#### Cmder vs. ConEmu
-- [Cmder 1.3.11 vs. ConEmu - Default-Settings](Cmder-1.3.11-vs.-ConEmu---Default-Settings)
+#### General
+- [Introduction](Introduction)
+- [Cmder vs. ConEmu](Cmder-vs.-ConEmu)
 
 #### SSH Configuration
 - [Enabling back DSA keys](Enabling-back-DSA-keys)
 - [SSH-Agent or PuTTY Agent](Integrate-SSH-Agent-or-PuTTY-Agent)
 
-#### General Integration
+#### Setting up
 - [Context menu](Context-menu-integration)
 - [Environment Variables](Setting-up-Environment-Variables)
 - [Launch Cmder from  
