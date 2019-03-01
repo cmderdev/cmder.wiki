@@ -21,15 +21,18 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
    then click on **✓ Set Active**
 6. Navigate to Profiles → **➕ Create new**, and enter the following into the fields:
 
-    - **Name:** Cmder
+    - **Name:** Cmder/Cmd
     - **Shell executable location:** `C:\Windows\System32\cmd.exe`
     - **Working directory:** `C:\Users\[Username]`  
       <sup>**Tip:** Substitute `[Username]` with your username, e.g.: `C:\Users\David`.</sup>
     - **Arguments:**
       ```batch
-      /k title Cmder & "%CMDER_ROOT%\vendor\init.bat"
+      /k title Cmder/Cmd & "%CMDER_ROOT%\vendor\init.bat"
       ```
     - **Theme:** Monokai
+    - **Keyboard Shortcut:** <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>c</kbd> or whatever you prefer.
+
+      <sup> **Tip:** So you can launch more tabs.</sup>
 
 4. Click **💾 Save**
 
@@ -39,6 +42,44 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
 
 7. Close _FluentTerminal_, and re-open it.  
    Done!
+
+### Optional Profiles
+
+1. Navigate to Profiles → **➕ Create new**, and enter the following into the fields:
+
+2. Cmder/Bash Profile
+    - **Name:** Cmder/Bash
+    - **Shell executable location:** `[CMDER_ROOT]\vendor\git-for-windows\bin\bash.exe`
+      <sup>**Tip:** Environment variables will not work to specify the path to Cmder, replace [CMDER_ROOT] with the actual path!</sup>
+    - **Working directory:** `C:\Users\[Username]`  
+      <sup>**Tip:** Substitute `[Username]` with your username, e.g.: `C:\Users\David`.</sup>
+    - **Arguments:**
+      ```batch
+      --login -i
+      ```
+    - **Theme:** Monokai
+    - **Keyboard Shortcut:** <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>b</kbd> or whatever you prefer.
+
+      <sup>**Tip:** So you can launch more tabs.</sup>
+3. Click **💾 Save**
+
+4. Navigate to Profiles → **➕ Create new**, and enter the following into the fields:
+
+5. Cmder/Profile Profile
+    - **Name:** Cmder/Profile
+    - **Shell executable location:** `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe`
+    - **Working directory:** `C:\Users\[Username]`  
+      <sup>**Tip:** Substitute `[Username]` with your username, e.g.: `C:\Users\David`.</sup>
+    - **Arguments:**
+      ```batch
+      -ExecutionPolicy Bypass -NoLogo -NoProfile -NoExit -Command "Invoke-Expression '. ''[CMDER_ROOT]\vendor\profile.ps1'''"
+      ```
+      <sup>**Tip:** Environment variables will not work to specify the path to Cmder, replace [CMDER_ROOT] with the actual path!</sup>
+    - **Theme:** Monokai
+    - **Keyboard Shortcut:** <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>p</kbd> or whatever you prefer.
+
+      <sup>**Tip:** So you can launch more tabs.</sup>
+4. Click **💾 Save**
 
 &nbsp;
 
