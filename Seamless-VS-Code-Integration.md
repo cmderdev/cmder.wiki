@@ -34,7 +34,12 @@ For more information/issues, read our [guide](https://github.com/cmderdev/cmder/
 
 Instead, we recommend installing Cmder in a path that does not contain any spaces, such as: `C:\apps\Cmder` or `C:\tools\Cmder` to avoid any conflicts with VS Code.
 
-If you for some reason really need to launch Cmder from a path with spaces, you might need to prepend a `^` symbol before each space, such that `C:\\Example Directory for Test\\Cmder` will become `C:\\Example^ Directory^ for^ Test\\Cmder` in your `settings.json` file.
+If you for some reason really need to launch Cmder from a path with spaces, you might need to prepend a `^` symbol before each space, such that `C:\\Example Directory with Spaces\\Cmder` will become `C:\\Example^ Directory^ with^ Spaces\\Cmder` in your `settings.json` file.
+
+You may _also_ have to escape the parentheses `(` and `)` as well as spaces. Here's an example:
+```
+C:\Program Files (x86)\Cmder  →  "C:\\Program^ Files^ ^(x86^)\\Cmder"
+```
 
 &nbsp;
 
