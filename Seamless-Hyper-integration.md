@@ -29,22 +29,48 @@ Substitute `[cmder_root]` with your Cmder installation directory.
     - `'hyper-statusline'`
 
 ### Additional configuration
-👉 You can set the tab name as follows:
-```javascript
+* You can set the tab name as follows:
+    ```javascript
     shellArgs: ['/k', 'title Cmder & %CMDER_ROOT%\\vendor\\init.bat'],
-```
+    ```
 
-👉 To start Hyper in a _custom_ default directory, you can use the following configuration
-```javascript
+* To start Hyper in a _custom_ default directory, you can use the following configuration
+    ```javascript
     shellArgs: ['/k', 'cd /d D:\\Custom^ Folder & %CMDER_ROOT%\\vendor\\init.bat'],
-```
+    ```
 
-⚠ **NOTE:** You must prepend a `^` symbol before _all_ space characters in path, such that `C:\Test folder\foo bar\baz` becomes `C:\\Test^ folder\\foo^ bar\\baz`.
+    ⚠ **NOTE:** You must prepend a `^` symbol before _all_ space characters in path, such that `C:\Test folder\foo bar\baz` becomes `C:\\Test^ folder\\foo^ bar\\baz`.
+
+    **Tip:** Please read <a href="https://github.com/zeit/hyper/issues/2794#issuecomment-387763225">this solution</a> for the Powershell profile.
 
 #### Combining both options
 ```javascript
     shellArgs: ['/k', 'cd /d D:\\Custom^ Folder & title Cmder & %CMDER_ROOT%\\vendor\\init.bat'],
 ```
+
+### Optional shells
+
+#### Bash shell
+You may use a bash shell (available with Cmder full, and/or Cmder mini with [Cygwin](Integrating-Cygwin) or WSL:
+
+```javascript
+    shell: '[CMDER_ROOT]\\vendor\\git-for-windows\\bin\\bash.exe', // ... or path to Cygwin/WSL's bash
+    shellArgs: ['--login', '-i'],
+    env: { 'TERM':'cygwin' },
+```
+
+<sup>**Tip:** Environment variables will not work to specify the path to Cmder, replace `[CMDER_ROOT]` with the actual path!</sup>
+
+#### Powershell
+You may use Powershell instead of Cmder's default cmd with clink shell:
+
+```javascript
+    shell: 'C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe',
+    shellArgs: ['-ExecutionPolicy', 'Bypass', '-NoLogo', '-NoProfile', '-NoExit', '-Command', 'Invoke-Expression [CMDER_ROOT]\\vendor\\profile.ps1'],
+    env: { 'TERM':'cygwin' },
+```
+
+<sup>**Tip:** Environment variables will not work to specify the path to Cmder, replace `[CMDER_ROOT]` with the actual path!</sup>
 
 ### Need more help?
 * Post a comment on the issue [here](https://github.com/cmderdev/cmder/issues/2026) and mention @DRSDavidSoft for help
