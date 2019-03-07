@@ -44,12 +44,12 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
    Done!
 
 ### Optional Profiles
+You may add the following optional shells in addition to Cmder's default clink shell:
 
+#### Cmder/Bash Profile
 1. Navigate to Profiles → **➕ Create new**, and enter the following into the fields:
-
-2. Cmder/Bash Profile
     - **Name:** Cmder/Bash
-    - **Shell executable location:** `[CMDER_ROOT]\vendor\git-for-windows\bin\bash.exe`
+    - **Shell executable location:** `[CMDER_ROOT]\vendor\git-for-windows\bin\bash.exe`  
       <sup>**Tip:** Environment variables will not work to specify the path to Cmder, replace [CMDER_ROOT] with the actual path!</sup>
     - **Working directory:** `C:\Users\[Username]`  
       <sup>**Tip:** Substitute `[Username]` with your username, e.g.: `C:\Users\David`.</sup>
@@ -58,15 +58,14 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
       --login -i
       ```
     - **Theme:** Monokai
-    - **Keyboard Shortcut:** <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>b</kbd> or whatever you prefer.
-
+    - **Keyboard Shortcut:** <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>b</kbd> or whatever you prefer.  
       <sup>**Tip:** So you can launch more tabs.</sup>
-3. Click **💾 Save**
 
-4. Navigate to Profiles → **➕ Create new**, and enter the following into the fields:
+2. Click **💾 Save**
 
-5. Cmder/Profile Profile
-    - **Name:** Cmder/Profile
+#### Cmder/Powershell
+1. Navigate to Profiles → **➕ Create new**, and enter the following into the fields:
+    - **Name:** Cmder/Powershell
     - **Shell executable location:** `C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe`
     - **Working directory:** `C:\Users\[Username]`  
       <sup>**Tip:** Substitute `[Username]` with your username, e.g.: `C:\Users\David`.</sup>
@@ -76,10 +75,10 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
       ```
       <sup>**Tip:** Environment variables will not work to specify the path to Cmder, replace [CMDER_ROOT] with the actual path!</sup>
     - **Theme:** Monokai
-    - **Keyboard Shortcut:** <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>p</kbd> or whatever you prefer.
-
+    - **Keyboard Shortcut:** <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>p</kbd> or whatever you prefer.  
       <sup>**Tip:** So you can launch more tabs.</sup>
-4. Click **💾 Save**
+
+2. Click **💾 Save**
 
 &nbsp;
 
@@ -90,6 +89,11 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
 The instructions outlined above should work correctly, but in case you are having a problem, please read below.
 
 To avoid any conflicts, it is recommended to install Cmder in a path that does not contain any spaces, such as: `C:\apps\Cmder` or `C:\tools\Cmder`.
+
+You may _also_ have to escape the parentheses `(` and `)` as well as spaces. Here's an example:
+```
+C:\Program Files (x86)\Cmder  →  "C:\\Program^ Files^ ^(x86^)\\Cmder"
+```
 
 For more information, please read [this](https://github.com/cmderdev/cmder/issues/2026#issuecomment-458873541) comment.
 
