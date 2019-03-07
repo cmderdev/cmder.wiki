@@ -50,11 +50,11 @@ You may add the following optional shells in addition to Cmder's default clink s
 1. Navigate to Profiles → **➕ Create new**, and enter the following into the fields:
     - **Name:** Cmder/Bash
     - **Shell executable location:** `[CMDER_ROOT]\vendor\git-for-windows\bin\bash.exe`  
-      <sup>**Tip:** Environment variables will not work to specify the path to Cmder, replace [CMDER_ROOT] with the actual path!</sup>
+      <sup>**Tip:** Environment variables will not work to specify the path to Cmder, replace `[CMDER_ROOT]` with the actual path!</sup>
     - **Working directory:** `C:\Users\[Username]`  
       <sup>**Tip:** Substitute `[Username]` with your username, e.g.: `C:\Users\David`.</sup>
     - **Arguments:**
-      ```batch
+      ```bash
       --login -i
       ```
     - **Theme:** Monokai
@@ -70,10 +70,10 @@ You may add the following optional shells in addition to Cmder's default clink s
     - **Working directory:** `C:\Users\[Username]`  
       <sup>**Tip:** Substitute `[Username]` with your username, e.g.: `C:\Users\David`.</sup>
     - **Arguments:**
-      ```batch
+      ```powershell
       -ExecutionPolicy Bypass -NoLogo -NoProfile -NoExit -Command "Invoke-Expression '. ''[CMDER_ROOT]\vendor\profile.ps1'''"
       ```
-      <sup>**Tip:** Environment variables will not work to specify the path to Cmder, replace [CMDER_ROOT] with the actual path!</sup>
+      <sup>**Tip:** Environment variables will not work to specify the path to Cmder, replace `[CMDER_ROOT]` with the actual path!</sup>
     - **Theme:** Monokai
     - **Keyboard Shortcut:** <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>p</kbd> or whatever you prefer.  
       <sup>**Tip:** So you can launch more tabs.</sup>
