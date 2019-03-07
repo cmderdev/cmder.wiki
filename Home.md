@@ -14,7 +14,7 @@ Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://git
 - […add more?](./Home/_edit)
 
 ### Cmder unofficial improvements
-- Here's an unofficial way to install [Cmder from Chocolatey](https://chocolatey.org/packages/Cmder):  
+- Here's an unofficial way to install [🍫 Cmder from Chocolatey](https://chocolatey.org/packages/Cmder):  
    ```shell
    choco install cmder
    ```
@@ -28,6 +28,9 @@ Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://git
    (We haven't tested it out yet, but it seems to be promising!)
 
 - Moreover, you can check our great **unofficial** forks such as Shark ([kenjio/shark](https://github.com/kenijo/shark)) which is a bit _outdated_ but adds more functionality such as an _Installer_ and Cygwin/Babun support right out the box.
+
+- **Powerline prompt** for Cmder is available here: https://github.com/AmrEldib/cmder-powerline-prompt  
+  Here's a demo of the cool shell prompt: [📷 Screenshot](https://raw.githubusercontent.com/AmrEldib/cmder-powerline-prompt/master/screenshot.png)
 
 ### Cmder installation
 The official way to install Cmder as [explained in the README](https://github.com/cmderdev/cmder/blob/master/README.md#installation) is:
@@ -47,21 +50,25 @@ The official way to install Cmder as [explained in the README](https://github.co
 4. Run `Cmder.exe`
 
 ### Cmder integration
-While Cmder comes with _ConEmu_ as the default console emulator, it can in fact work with many of the other terminals, such as Hyper, VS Code, and ConsoleZ.  For the best experience, we suggest you integrate your favorite IDEs with Cmder – it makes your editor terminal work universally and as productive as Cmder itself.  Cmder can also work best with `bash` on Windows. Bash is the default shell found *NIX systems such as **Linux** and **macOS**.
+While Cmder comes with _ConEmu_ as the default console emulator, it can in fact work with many of the other terminals, such as ⚡ Hyper, VS Code, and even ConsoleZ.  
 
 Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integration with external software (you may open a new issue if you have any question).
 
-#### Integration with bash
+#### Integration with Bash
+Cmder can also work best with `bash` on Windows. Bash is the default shell found *NIX systems such as **Linux** and **macOS**.
 - Cygwin – [Guide](Integrating-Cygwin), [Info](https://cygwin.com/)
 - Babun – [Guide](Integrating-Babun), [Info](https://github.com/babun/babun)
 
 #### Integrate Cmder with other terminal/IDEs
+For the best experience, we suggest that you integrate your _favorite IDEs_ with Cmder -- it makes your editor terminal work as productive as Cmder shell itself.
 - Hyper – [Guide](Seamless-Hyper-integration), [Info](https://github.com/zeit/hyper)
 - Terminus – [Guide](Seamless-Terminus-Integration), [Info](https://github.com/Eugeny/terminus)
 - FluentTerminal – [Guide](Seamless-FluentTerminal-Integration), [Info](https://github.com/felixse/FluentTerminal)
 - Sublime Text – [Guide](Seamless-Sublime-Text-3-Integration), [Info](https://www.sublimetext.com/)
 - VS Code – [Guide](Seamless-VS-Code-Integration), [Info](https://github.com/Microsoft/vscode)
 - IntelliJ-based IDEs – [Guide](Seamless-IntelliJ-based-Integration), e.g. [Android Studio](https://developer.android.com/studio/) and [PHPStorm](https://www.jetbrains.com/phpstorm/)
+
+Have a look at [**Hyper Cmder**](Seamless-Hyper-integration), it's a nice alternative to Cmder with ConEmu.
 
 ### Wiki contribution
 We're looking for active volunteers to maintain the Wiki.  If you'd like to help, please refer to the Wiki contribution guidelines.
