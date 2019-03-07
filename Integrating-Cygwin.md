@@ -22,8 +22,8 @@ After the installation, you can Cygwin binaries to `PATH` so that you can use th
 
 1. Open **System Properties** using either:
     - _Control Panel_ → System → Advanced system settings
-    - <kbd>Win</kbd> + <kbd>Pause/Break</kbd>
-    - <kbd>Win</kbd> + <kbd>R</kbd> → `sysdm.cpl` → <kbd>Enter</kbd>
+    - <kbd>**⊞** Win</kbd> + <kbd>Pause/Break</kbd>
+    - <kbd>**⊞** Win</kbd> + <kbd>R</kbd> → `sysdm.cpl` → <kbd>Enter</kbd>
 2. Click on **Environment Variables…** in the _Advanced_ tab
 3. From the _System variables_ (or _User variables_ if you are not an admin),  
    select the **Path** variable and click _Edit…_
