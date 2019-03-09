@@ -94,8 +94,8 @@ This effect is achieved using [FluentTerminal](Seamless-FluentTerminal-Integrati
 
 #### Color schemes
 
-**🐼 Panda Syntax Theme for Cmder** – [💾 Download](https://github.com/HamidFaraji/panda-theme-cmder)
+- **🐼 Panda Syntax Theme for Cmder** – [💾 Download](https://github.com/HamidFaraji/panda-theme-cmder)  
+  <img src="https://raw.githubusercontent.com/siamak/Panda-Theme-Cmder/master/screenshot.jpg" />
 
-<img src="https://raw.githubusercontent.com/siamak/Panda-Theme-Cmder/master/screenshot.jpg" />
-
-**More color schemes** – [💾 Download](https://github.com/hasansujon786/Cmder-Color-Themes)
+- **More color schemes** – [💾 Download](https://github.com/hasansujon786/Cmder-Color-Themes)  
+  <img src="https://raw.githubusercontent.com/hasansujon786/Cmder-Color-Themes/master/screenshots/oceans16-dark.png" />
