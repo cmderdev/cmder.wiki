@@ -91,3 +91,9 @@ You can replace ConEmu with [Hyper](Seamless-Hyper-integration) or [FluentTermin
 This effect is achieved using [FluentTerminal](Seamless-FluentTerminal-Integration) integration:
 
 [![Cmder on FluentTerminal UWP, a transparent terminal for Windows with acrylic effect](https://user-images.githubusercontent.com/4673812/51953290-1385d680-2451-11e9-9b06-46978cf738da.jpg)](https://user-images.githubusercontent.com/4673812/51953308-213b5c00-2451-11e9-9820-30760d786b2f.png)
+
+#### Color schemes
+
+**🐼 Panda Syntax Theme for Cmder** – [💾 Download](https://github.com/HamidFaraji/panda-theme-cmder)
+
+<img src="https://raw.githubusercontent.com/siamak/Panda-Theme-Cmder/master/screenshot.jpg" />
