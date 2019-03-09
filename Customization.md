@@ -5,6 +5,8 @@ This page is mostly TODO.
 ## Shell
 Cmder's default shell is powered by [`clink`](https://github.com/mridgers/clink).
 
+_NOTE:_ For powershell customization, follow [this link](https://gist.github.com/jchandra74/5b0c94385175c7a8d1cb39bc5157365e).  Also, checkout [cmder-powerline-prompt](https://github.com/AmrEldib/cmder-powerline-prompt).
+
 ### Prompt
 Open the following file in your favourite IDE:
 ```
