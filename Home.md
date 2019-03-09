@@ -8,6 +8,9 @@ Cmder was originally created by [**Samuel Vasko**](https://github.com/samvasko).
 
 Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://github.com/MartiUK) are working hard to keep Cmder actively maintained.  You can also help by _sharing your contribution to the source code_, _reporting bugs_ and _help write this wiki_.
 
+⚡ **Did you know that...**  
+- You can change the color and symbol in your prompt? [Click here!](Customization#prompt)
+
 ### Cmder on other media
 - You may check out the [unofficial Cmder subreddit](http://www.reddit.com/r/cmder) on Reddit.
 - Cmder is also featured on a [rant](https://devrant.com/rants/256823/) on devRant!
