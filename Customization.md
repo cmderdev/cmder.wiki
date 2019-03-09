@@ -1,4 +1,5 @@
-This page is mostly TODO.
+This page is mostly TODO.  
+<sup>Want to help? Contribute to this wiki!</sup>
 
 > ✅ Make sure you update to the latest version of Cmder from [here](https://cmder.net/) before customizing your shell
 
@@ -99,3 +100,8 @@ This effect is achieved using [FluentTerminal](Seamless-FluentTerminal-Integrati
 
 - **More color schemes** – [💾 Download](https://github.com/hasansujon786/Cmder-Color-Themes)  
   <img src="https://raw.githubusercontent.com/hasansujon786/Cmder-Color-Themes/master/screenshots/oceans16-dark.png" />
+
+- **Dracula for cmder** – [💾 Download](https://github.com/oguhpereira/Dracula-cmder)  
+  <img src="https://raw.githubusercontent.com/oguhpereira/Dracula-cmder/master/cmdericon.PNG" />
+
+- [**➕ Add another color scheme...**](_edit)
