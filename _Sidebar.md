@@ -3,6 +3,7 @@
 
 #### General
 - [Introduction](Introduction)
+- [Customization](Customization)
 - [Cmder vs. ConEmu](Cmder-vs.-ConEmu)
 
 #### SSH Configuration
