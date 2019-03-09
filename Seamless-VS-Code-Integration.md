@@ -123,3 +123,13 @@ Substitute `[cmder_root]` with your Cmder installation directory.<br />
 ### Optional Steps
 Here's a list of unofficial extensions that you can install:
 - [**VSCodeCmder**](https://github.com/julwrites/VSCodeCmder) – Commands for VSCode to make it easier to use in a keyboard-only workflow
+
+---
+
+## Known Issues
+
+### VS Code Tasks
+There is currently an issue regarding the [VS Code Tasks](https://code.visualstudio.com/docs/editor/tasks) with Cmder.  More info:  
+- [Cmder #1985](https://github.com/cmderdev/cmder/issues/1985)
+- [VS Code #48986](https://github.com/Microsoft/vscode/issues/48986)
+
