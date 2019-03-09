@@ -18,6 +18,8 @@ Open the following file in your favourite IDE:
 \cmder\vendor\clink.lua
 ```
 
+_NOTE:_ To avoid the `clink.lua` getting overwritten on update, create a new file at `%cmder_root%\config\my_prompt.lua` with your changes -- [read more](https://github.com/cmderdev/cmder/issues/338#issuecomment-451781801).
+
 Find the following lines:
 ```lua
     local cmder_prompt = "\x1b[1;32;40m{cwd} {git}{hg}{svn} \n\x1b[2;37;40m{lamb} \x1b[0m"
@@ -54,6 +56,15 @@ You can choose a character from the following resources:
 
 👉 Make sure both your terminal emulator (e.g. ConEmu) and your font (e.g. Consolas) can support and display your character.  
 I recommend using [Hyper](Seamless-Hyper-integration) or [FluentTerminal](Seamless-FluentTerminal-Integration) as your terminal emulator and either [Hasklig](https://github.com/i-tu/Hasklig) or [Source Code Pro](https://github.com/adobe-fonts/source-code-pro) as your font.
+
+#### Same-line current working directory
+In your `cmder_prompt` variable, remove **`\n`** that comes between `{cwd}` and `{lamb}` (Hit <kbd>Ctrl</kbd> + <kbd>F</kbd> → `\n` to find it, then remove it.)
+
+**Example:**
+```lua
+    local cmder_prompt = "\x1b[1;32;40m{cwd} {git}{hg}{svn} \x1b[2;37;40m{lamb} \x1b[0m"
+    local lambda = "λ"
+```
 
 ### Clink auto answer
 You can configure Cmder to automatically answer `Cmd.exe` messages.
