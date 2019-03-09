@@ -8,7 +8,7 @@ Cmder's default shell is powered by [`clink`](https://github.com/mridgers/clink)
 
 _NOTE:_ For powershell customization, follow [this link](https://gist.github.com/jchandra74/5b0c94385175c7a8d1cb39bc5157365e).  Also, checkout [cmder-powerline-prompt](https://github.com/AmrEldib/cmder-powerline-prompt).
 
-_NOTE:_ [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder-lambda-on-bash)
+_NOTE:_ [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder-lambda-on-bash) and [cygwin](https://github.com/cmderdev/cmder/issues/1195#issuecomment-266332163)
 
 _NOTE:_ [How to use **~** (tilde) for home directory](https://github.com/benavern/cmder_custom)
 
