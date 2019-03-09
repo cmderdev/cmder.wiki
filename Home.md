@@ -32,6 +32,8 @@ Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://git
 - **Powerline prompt** for Cmder is available here: https://github.com/AmrEldib/cmder-powerline-prompt  
   Here's a demo of the cool shell prompt: [📷 Screenshot](https://raw.githubusercontent.com/AmrEldib/cmder-powerline-prompt/master/screenshot.png)
 
+- **🦉 Owl Cmder Tools** here: https://github.com/tadashi-aikawa/owl-cmder-tools
+
 ### Cmder installation
 The official way to install Cmder as [explained in the README](https://github.com/cmderdev/cmder/blob/master/README.md#installation) is:
 
