@@ -36,6 +36,8 @@ If you change **`32`** to **`33`**, you'll get yellow path:
 
 Read [this page](https://stackoverflow.com/a/33206814/1454514) for a complete list of colors.
 
+For further customization, have a look at [this](https://github.com/cmderdev/cmder/issues/1425#issue-239716316).
+
 #### Prompt Symbol
 You can change Cmder's lambda `λ` to _any_ custom UTF-8 character by modifying the `lambda` variable.
 
