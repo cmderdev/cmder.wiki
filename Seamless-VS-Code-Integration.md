@@ -119,3 +119,7 @@ set "vsCodeData=%cmder_root%\bin\vsCode\data"
 
 Substitute `[cmder_root]` with your Cmder installation directory.<br />
 <sup>**Tip:** You can [define an environment variable](Setting-up-Environment-Variables) to use as `[cmder_root]`.</sup>
+
+### Optional Steps
+Here's a list of unofficial extensions that you can install:
+- [**VSCodeCmder**](https://github.com/julwrites/VSCodeCmder) – Commands for VSCode to make it easier to use in a keyboard-only workflow
