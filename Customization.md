@@ -121,4 +121,4 @@ This effect is achieved using [FluentTerminal](Seamless-FluentTerminal-Integrati
 - **Dracula for cmder** – [💾 Download](https://github.com/oguhpereira/Dracula-cmder)  
   <img src="https://raw.githubusercontent.com/oguhpereira/Dracula-cmder/master/cmdericon.PNG" />
 
-- [**➕ Add another color scheme...**](_edit)
+- [**➕ Add another color scheme...**](Customization/_edit)
