@@ -75,7 +75,9 @@ The settings file for the shell is located in here:
 ```
 
 #### `Terminate batch job (Y/N)?`
+
 You need to find the following subsection:  
+
 ```bash
 # name: Auto-answer terminate prompt
 # type: enum
@@ -87,8 +89,24 @@ You need to find the following subsection:
 terminate_autoanswer = 1
 ```
 
-This is very useful.  Thank you @[edmundo096](https://github.com/edmundo096) for mentioning it!  
-See [#108](https://github.com/cmderdev/cmder/issues/108), [#1666](https://github.com/cmderdev/cmder/issues/1666) and [this](https://superuser.com/a/577210/320611) stackoverflow post.
+_– OR –_
+
+Enter the following into your Cmder shell:
+
+```shell
+clink set terminate_autoanswer 1
+```
+
+Which outputs:
+
+```
+Settings 'terminate_autoanswer' set to '1'
+```
+
+This is very useful.  
+
+> Thank you @[edmundo096](https://github.com/edmundo096) for mentioning it!  
+> Also see [#108](https://github.com/cmderdev/cmder/issues/108), [#1666](https://github.com/cmderdev/cmder/issues/1666) and [this](https://superuser.com/a/577210/320611) stackoverflow post.
 
 ---
 
