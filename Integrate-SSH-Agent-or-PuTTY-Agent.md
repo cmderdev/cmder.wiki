@@ -9,8 +9,8 @@ To enable **SSH-Agent** edit `config/user-profile.cmd` adding these lines:
 # Loads SSH-Agent
 call "%GIT_INSTALL_ROOT%/cmd/start-ssh-agent.cmd"
 
-# Remove the following remark and add your SSH key path
-# ssh-add C:\Users\John\Documents\Keys\this-is-my-key.key
+# Remove the following remark and add your SSH private key path
+# ssh-add C:\Users\John\Documents\Keys\this-is-my-key
 ```
 
 #### Configure PuTTY Agent
