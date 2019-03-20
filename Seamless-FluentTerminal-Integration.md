@@ -16,7 +16,7 @@ A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general 
    <sup>**Tip:** Make sure your filename doesn't end in `.txt` when you save it.</sup>  
 3. Follow the instructions in [this page](Setting-up-Environment-Variables) to set-up the `%CMDER_ROOT%` environmental variable  
    <sup>If you already have a working environment variable, skip this step</sup>
-4. Open **⚙ Settings**, using <kbd>Ctrl + ,</kbd> (Control-Comma) hotkey
+4. Open Fluent Terminal and go to **⚙ Settings**, using <kbd>Ctrl + ,</kbd> (Control-Comma) hotkey
 5. Navigate to Themes → **🖌 Import**, select **Monokai.flutecolors** from your Desktop,  
    then click on **✓ Set Active**
 6. Navigate to Profiles → **➕ Create new**, and enter the following into the fields:
