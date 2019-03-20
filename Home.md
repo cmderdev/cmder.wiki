@@ -10,6 +10,8 @@ Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://git
 
 ⚡ **Did you know that...**  
 - You can change the color and symbol in your prompt? [Click here!](Customization#prompt)
+- You can launch Cmder's shell from any terminal? [Click here!](Cmder's-shell-in-other-terminals)
+- Cmder can run in VS Code and Hyper? [Click here!](#cmder-integration)
 
 ### Cmder on other media
 - You may check out the [unofficial Cmder subreddit](http://www.reddit.com/r/cmder) on Reddit.
@@ -66,6 +68,7 @@ Cmder can also work best with `bash` on Windows. Bash is the default shell found
 
 #### Integrate Cmder with other terminal/IDEs
 For the best experience, we suggest that you integrate your _favorite IDEs_ with Cmder -- it makes your editor terminal work as productive as Cmder shell itself.
+- Cmd – [Manual](Cmder's-shell-in-other-terminals), [AutoRun](Cmder's-shell-in-other-terminals#add-to-autorun)
 - Hyper – [Guide](Seamless-Hyper-integration), [Info](https://github.com/zeit/hyper)
 - Terminus – [Guide](Seamless-Terminus-Integration), [Info](https://github.com/Eugeny/terminus)
 - FluentTerminal – [Guide](Seamless-FluentTerminal-Integration), [Info](https://github.com/felixse/FluentTerminal)
