@@ -32,6 +32,9 @@ Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://git
    ```
    (We haven't tested it out yet, but it seems to be promising!)
 
+- Another alternative installed is based on Quail:
+  [Learn more!](https://github.com/cmderdev/cmder/issues/1818)
+
 - Moreover, you can check our great **unofficial** forks such as Shark ([kenjio/shark](https://github.com/kenijo/shark)) which is a bit _outdated_ but adds more functionality such as an _Installer_ and Cygwin/Babun support right out the box.
 
 - **Powerline prompt** for Cmder is available here: https://github.com/AmrEldib/cmder-powerline-prompt  
