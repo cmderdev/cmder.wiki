@@ -44,6 +44,13 @@ You may _also_ have to escape the parentheses `(` and `)` as well as spaces. Her
 C:\Program Files (x86)\Cmder  →  "C:\\Program^ Files^ ^(x86^)\\Cmder"
 ```
 
+💾 Alternatively you could use [8.3 filename](https://en.wikipedia.org/wiki/8.3_filename) convention:
+
+```
+C:\Program Files\Cmder  →  "C:\\PROGRA~1\\Cmder"
+```
+(Use `PROGRA~2` for `Program Files (x86)`)
+
 &nbsp;
 
 ### Install VS Code in portable mode
