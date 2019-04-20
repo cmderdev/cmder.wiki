@@ -13,9 +13,14 @@ _NOTE:_ [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder
 _NOTE:_ [How to use **~** (tilde) for home directory](https://github.com/benavern/cmder_custom)
 
 ### Prompt
-Open the following file in your favourite IDE:
+Open the following file in your favorite IDE:
 ```
-\cmder\vendor\clink.lua
+[cmder_root]\vendor\clink.lua
+```
+
+For example, if you have [`nano`](https://gitforwindows.org/) installed on your machine, type this:  
+```bash
+λ nano %CMDER_ROOT%/vendor/clink.lua
 ```
 
 _NOTE:_ To avoid the `clink.lua` getting overwritten on update, create a new file at `%cmder_root%\config\my_prompt.lua` with your changes -- [read more](https://github.com/cmderdev/cmder/issues/338#issuecomment-451781801).
