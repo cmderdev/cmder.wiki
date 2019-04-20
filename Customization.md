@@ -108,7 +108,7 @@ Which outputs:
 Settings 'terminate_autoanswer' set to '1'
 ```
 
-This is very useful.  
+**Note:** Restart Cmder session to take effect.
 
 > Thank you @[edmundo096](https://github.com/edmundo096) for mentioning it!  
 > Also see [#108](https://github.com/cmderdev/cmder/issues/108), [#1666](https://github.com/cmderdev/cmder/issues/1666) and [this](https://superuser.com/a/577210/320611) stackoverflow post.
