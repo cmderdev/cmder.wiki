@@ -59,6 +59,13 @@ BTW, You can **[✨ contribution](_edit) to this page** too!
 </ul>
 </details>
 
+### Legend
+| name | description |
+| ---- | ----------- |
+| 👉 Note: | This is an _important_ not to follow |
+| 👉 Tip! | This is a _suggestion_ or a _reminder_ |
+| **TODO:** | Describes an incomplete section |
+| _TBA_ | To be added section |
 
 &nbsp;
 
@@ -71,7 +78,7 @@ BTW, You can **[✨ contribution](_edit) to this page** too!
 ## Shells
 Cmder can run a variety of different [shell](https://en.wikipedia.org/wiki/Shell_(computing)) profiles (e.g. `bash`, `cmd` and `powershell`).  
 
-**TODO:** Tip! [How to use **~** (tilde) for home directory](https://github.com/benavern/cmder_custom)
+**TODO:** 👉 Tip! [How to use **~** (tilde) for home directory](https://github.com/benavern/cmder_custom)
 
 When you open Cmder, the default **cmd** shell is displayed.
 
@@ -218,12 +225,12 @@ Settings 'terminate_autoanswer' set to '1'
 ### Powershell
 **TODO:** _TBA_.
 
-**TODO:** Tip! For powershell customization, follow [this link](https://gist.github.com/jchandra74/5b0c94385175c7a8d1cb39bc5157365e).  Also, checkout [cmder-powerline-prompt](https://github.com/AmrEldib/cmder-powerline-prompt).
+**TODO:** 👉 Tip! For powershell customization, follow [this link](https://gist.github.com/jchandra74/5b0c94385175c7a8d1cb39bc5157365e).  Also, checkout [cmder-powerline-prompt](https://github.com/AmrEldib/cmder-powerline-prompt).
 
 ### Bash
 **TODO:** _TBA_.
 
-**TODO:** Tip! [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder-lambda-on-bash) and [cygwin](https://github.com/cmderdev/cmder/issues/1195#issuecomment-266332163)
+**TODO:** 👉 Tip! [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder-lambda-on-bash) and [cygwin](https://github.com/cmderdev/cmder/issues/1195#issuecomment-266332163)
 
 ## Window
 This section explains customizations related to the terminal window (e.g. icon, transparency, acrylic blur, etc)
