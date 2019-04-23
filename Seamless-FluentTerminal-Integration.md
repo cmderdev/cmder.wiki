@@ -1,6 +1,6 @@
 ## Introduction
 
-[Fluent Terminal](https://github.com/felixse/FluentTerminal) is a terminal emulator is built with UWP _– i.e. Universal Windows Platform –_ and [xterm.js](https://xtermjs.org/).  It is GPU-accelerated and uses web-technologies.
+[Fluent Terminal](https://github.com/felixse/FluentTerminal) is a terminal emulator built with UWP _– i.e. Universal Windows Platform –_ and [xterm.js](https://xtermjs.org/).  It is GPU-accelerated and uses web-technologies.
 
 A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general, is that they can leverage the [acrylic](https://docs.microsoft.com/en-us/windows/uwp/design/style/acrylic) effect of Microsoft's [fluent design](https://www.microsoft.com/design/fluent), which can produce awesome blurred-behind visuals.  
 
