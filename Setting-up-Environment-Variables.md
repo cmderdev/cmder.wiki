@@ -61,7 +61,30 @@ Here's the quick steps to add Cmder to `%PATH%`:
 
 For more information, please also read [this guide](https://www.henriksommerfeld.se/making-cmder-findable-by-windows-search/).
 
-<br />
+#### 4. Making sure that it works
+
+1. Open a new `Cmd` terminal.
+
+2. Type the following:
+
+```batch
+where cmder.exe
+```
+
+**Tip:** You can replace `cmder.exe` with any other executable name, such as `flute.exe`, `bash.exe`, etc.
+
+4. Check the results:
+
+- If the executable is present in any of the `%PATH%` environment variable paths, you'll get the full path to the executable (multiple if found in more than one paths).
+
+  <img width="454" alt="cmder-path" src="https://user-images.githubusercontent.com/4673812/56578729-95664580-65e3-11e9-8d07-ace587a73145.png">
+
+- Otherwise, you'll get the following error message:
+  ```
+  INFO: Could not find files for the given pattern(s).
+  ```
+
+&nbsp;
 
 ### Description
 
