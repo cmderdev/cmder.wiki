@@ -9,8 +9,6 @@
 This page will explain how you can modify the look and different behaviours of Cmder to your needs.  
 BTW, You can **[✨ contribution](_edit) to this page** too!  
 
-&nbsp;
-
 <details><summary><strong>📜 Table of contents</strong></summary>
 <br/>
 <ul>
@@ -27,6 +25,12 @@ BTW, You can **[✨ contribution](_edit) to this page** too!
                         <a href="#clink-auto-answer">Clink auto answer</a> (e.g. `Terminate batch job (Y/N)?`)
                     </li>
                 </ul>
+            </li>
+            <li>
+                <a href="#powershell">Powershell</a>
+            </li>
+            <li>
+                <a href="#bash">Bash</a>
             </li>
         </ul>
     </li>
@@ -55,6 +59,7 @@ BTW, You can **[✨ contribution](_edit) to this page** too!
 </ul>
 </details>
 
+
 &nbsp;
 
 ## Attention
@@ -65,6 +70,8 @@ BTW, You can **[✨ contribution](_edit) to this page** too!
 
 ## Shells
 Cmder can run a variety of different [shell](https://en.wikipedia.org/wiki/Shell_(computing)) profiles (e.g. `bash`, `cmd` and `powershell`).  
+
+**TODO:** Tip! [How to use **~** (tilde) for home directory](https://github.com/benavern/cmder_custom)
 
 When you open Cmder, the default **cmd** shell is displayed.
 
@@ -152,7 +159,7 @@ Then replace it with the default symbol, like this:
 
 <img width="367" alt="cmder_shell_symbol" src="https://user-images.githubusercontent.com/4673812/54070943-b8c77200-427b-11e9-86a7-45fbdbf9c25e.png">
 
-👉 **Note:** Make sure both your terminal emulator (e.g. ConEmu) and your font (e.g. Consolas) can support and display your character.  
+**👉 Note:** Make sure both your terminal emulator (e.g. ConEmu) and your font (e.g. Consolas) can support and display your character.  
 
 I recommend using [Hyper](Seamless-Hyper-integration), [Terminus](Seamless-Terminus-integration) or [FluentTerminal](Seamless-FluentTerminal-Integration) as your terminal emulator and either [Fira Code](https://github.com/tonsky/FiraCode), [Hasklig](https://github.com/i-tu/Hasklig) or [Source Code Pro](https://github.com/adobe-fonts/source-code-pro) as your font.
 
@@ -207,6 +214,16 @@ Settings 'terminate_autoanswer' set to '1'
 **See also:** [#108](https://github.com/cmderdev/cmder/issues/108), [#1666](https://github.com/cmderdev/cmder/issues/1666) and [this](https://superuser.com/a/577210/320611) stackoverflow post.
 
 &nbsp;
+
+### Powershell
+**TODO:** _TBA_.
+
+**TODO:** Tip! For powershell customization, follow [this link](https://gist.github.com/jchandra74/5b0c94385175c7a8d1cb39bc5157365e).  Also, checkout [cmder-powerline-prompt](https://github.com/AmrEldib/cmder-powerline-prompt).
+
+### Bash
+**TODO:** _TBA_.
+
+**TODO:** Tip! [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder-lambda-on-bash) and [cygwin](https://github.com/cmderdev/cmder/issues/1195#issuecomment-266332163)
 
 ## Window
 This section explains customizations related to the terminal window (e.g. icon, transparency, acrylic blur, etc)
