@@ -4,7 +4,7 @@
 
 Hyper has a range of [awesome plugins](https://github.com/bnb/awesome-hyper) and can be used as an alternative to _ConEmu_ as the terminal emulator.
 
-#### Here's a demo of Hyper Cmder:
+#### Here's a demo of Hyper with Cmder:
 
 <img src="https://i.imgur.com/dCFqcnF.png" width="500" alt="Cmder on Hyper" />
 
