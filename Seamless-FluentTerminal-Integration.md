@@ -4,14 +4,13 @@
 
 A neat feature of [UWP apps](https://docs.microsoft.com/windows/uwp) in general, is that they can leverage the [acrylic](https://docs.microsoft.com/en-us/windows/uwp/design/style/acrylic) effect of Microsoft's [fluent design](https://www.microsoft.com/design/fluent), which can produce awesome blurred-behind visuals.  
 
-
 Fluent Terminal can be used as an alternative to _ConEmu_ in order to launch Cmder.  
 
 #### Here's a demo of the acrylic terminal effect:
 
 [![Cmder on Fluent Terminal UWP, a transparent terminal for Windows with acrylic effect](https://user-images.githubusercontent.com/4673812/51953290-1385d680-2451-11e9-9b06-46978cf738da.jpg)](https://user-images.githubusercontent.com/4673812/51953308-213b5c00-2451-11e9-9820-30760d786b2f.png)
 
-The instructions to install Cmder on Fluent Terminal is simple and pretty easy to do.
+The instructions to install Cmder on Fluent Terminal is simple and pretty easy to follow.
 
 ## Instructions
 
@@ -26,7 +25,7 @@ To run Cmder under Fluent Terminal, follow these steps:
 3. Follow the instructions in [this page](Setting-up-Environment-Variables) to set-up the `%CMDER_ROOT%` environmental variable  
    <sup>**Tip:** If you already have a working environment variable, skip this step</sup>
 
-4. Open Fluent Terminal and go to **⚙ Settings**, using <kbd>Ctrl + ,</kbd> (Control-Comma) hotkey
+4. Open Fluent Terminal, then go to **⚙ Settings** using <kbd>Ctrl + ,</kbd> (Control-Comma) keyboard shortcut
 
 5. Navigate to Themes → **🖌 Import**, select **Monokai.flutecolors** from your Desktop,  
    then click on **✓ Set Active**
