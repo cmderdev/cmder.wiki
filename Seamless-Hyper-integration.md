@@ -1,13 +1,19 @@
-### Hyper
-Hyper is a new type of terminal emulator, built with web-technologies and can be used as an alternative to ConEmu as the terminal emulator.
+## Introduction
 
-Here's a demo of Cmder on Hyper:
+[Hyper](https://hyper.is/) is a new type of terminal emulator, built with web-technologies such as [xterm.js](https://xtermjs.org/) and [Electron](https://electronjs.org/).
+
+Hyper has a range of [awesome plugins](https://github.com/bnb/awesome-hyper) and can be used as an alternative to _ConEmu_ as the terminal emulator.
+
+#### Here's a demo of Hyper Cmder:
 
 <img src="https://i.imgur.com/dCFqcnF.png" width="500" alt="Cmder on Hyper" />
 
-#### To run Cmder with Hyper instead of ConEmu, follow these steps:
+## Instructions
+
+To run Cmder with Hyper instead of ConEmu, follow these steps:
 
 1. If you're not using a recent version of Hyper, update to the latest version.
+1. Download and install the latest release of Fluent Terminal:  [instructions here](https://github.com/felixse/FluentTerminal#automatic-install)
 1. In your **Hyper** terminal environment, press <kbd>Ctrl + ,</kbd> (Control-Comma) to open the _Preferences_ config file.  Alternatively, you may edit the file from `%userprofile%\.hyper.js` with your favorite text editor.
 3. Navigate to the near end of the configuration file, find and modify these variables according to the values provided here:
 
