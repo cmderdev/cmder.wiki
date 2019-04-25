@@ -1,35 +1,44 @@
-> **Note!** If you wish to avoid manually fiddling with your registry, use the instructions in the README to setup a [Shortcut to open Cmder in a chosen folder](https://github.com/cmderdev/cmder#shortcut-to-open-cmder-in-a-chosen-folder).
+**👉 Tip!** Cmder can automatically register itself in the context menu.  To do so, you can follow the instructions from the README to create the [**shortcut to open Cmder in a chosen folder**](https://github.com/cmderdev/cmder#shortcut-to-open-cmder-in-a-chosen-folder).
+
+
+&nbsp;
 
 ### "Open Cmder Here" in context menu
-To add an entry in the Windows Explorer context menu to open Cmder
-in a specific directory, paste this into a `OpenCmderHere.reg` file
-and double-click to install it.
 
-    Windows Registry Editor Version 5.00
+To add an entry in the Windows Explorer context menu to open Cmder in a specific directory, a registry key needs to be added to Windows.
 
-    [HKEY_CLASSES_ROOT\Directory\Background\shell\Cmder]
-    @="Open Cmder Here"
-    "Icon"="\"%CMDER_ROOT%\\icons\\cmder.ico\",0"
+**👉 Note:** Before starting, make sure that [`%CMDER_ROOT%` environment variable](Setting-up-Environment-Variables) is correctly set.
 
-    [HKEY_CLASSES_ROOT\Directory\Background\shell\Cmder\command]
-    @="\"%CMDER_ROOT%\\Cmder.exe\" /START \"%v\""
+#### Creating the entries
+You can also manually **create** or **edit** the entry by fiddling with your registry.
 
-Then press the Windows + Pause keys to open the System Settings,
-go to Advanced Settings and add the Environment variable
-`CMDER_ROOT` to point to the path of your installation.
+1. Create a new file named `OpenCmderHere.reg` (or any other name that ends in `.reg` extension).
+2. Paste the following into it, then double-click to install it.
 
-![System Settings Environment Variable](http://i.imgur.com/SEEpqF1.png)
+```registry
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\Cmder]
+@="Open Cmder Here"
+"Icon"="\"%CMDER_ROOT%\\icons\\cmder.ico\",0"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\Cmder\command]
+@="\"%CMDER_ROOT%\\Cmder.exe\" /START \"%v\""
+```
 
 **After adding this, a restart of the explorer might be required to make it work.**
 
-## Settings
+#### Editing the entries
+1. Open the **Registry Editor**. To do so, press <kbd>Win</kbd> + <kbd> R </kbd> → type `regedit.exe` and hit enter
+2. Go to the following key:
+```
+HKEY_CLASSES_ROOT\Directory\Background\shell
+```
+3. Find the **Cmder** key, or create it if it doesn't exist.
+4. Modify the content according to the following.
 
-The registration of the context menu items is also possible through Settings / Integration.
-The command for "ConEmu Here" Explorer context menu integration:
-
-`[cmder_root]\Cmder.exe /start %v`
-
+Path: `[cmder_root]\Cmder.exe /start %v`
 Icon file: `[cmder_root]\Cmder.exe,0`
 
 ### Start in a new tab instead of new window
-_TBA:_ See [#1645](/cmderdev/cmder/issues/1645) for the issue.
+_TBA:_ See [#1645](/cmderdev/cmder/issues/1645) for how to modify this behavior.
