@@ -2,7 +2,7 @@
 ### [Home](Home)
 
 #### General
-- [Introduction](Introduction)
+<!-- - [Introduction](Introduction) -->
 - [Customization](Customization)
 - [Cmder vs. ConEmu](Cmder-vs.-ConEmu)
 
