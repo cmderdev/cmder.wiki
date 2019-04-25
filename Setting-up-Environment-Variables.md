@@ -2,22 +2,23 @@
 
 #### 1. How to properly set-up the `%CMDER_ROOT%` variable?
 
-For installations of Cmder, it _is_ strongly recommended to define _a fixed_ system variable path to use in your configuration files.
+Many tasks with Cmder will need you to set the correct `%CMDER_ROOT%` environment variable path in your system.
 
-Here's how to do it:
-1. Press <kbd>Win + Pause/Break</kbd> to open the _System Preferences_, then click on _Advanced system settings_ → _Environment Variables_.
-2. In _System variables_, look for a variable named `CMDER_ROOT`. If it's not already defined, click on `New...` to add a new variable as follows.
+Follow the instructions below to define it:  
+
+1. Press <kbd>⊞ Win</kbd> + <kbd>Pause / Break</kbd> to open the _System Preferences_, then click on _Advanced system settings_ → _Environment Variables_.
+2. In _System variables_, look for a variable named `CMDER_ROOT`. If it's not already defined, click on `New…` to add a new variable as follows.
     - When you've installed portable Cmder in your user profile, set it under `User variables` instead. 
-    - If the variable already exists, only check if the value is correct, replace the value if it's not.<br/>There is _no need_ to create duplicate variables.
-3. Set the environment variable called `CMDER_ROOT` to your root Cmder installation folder (e.g. `C:\Program Files (x86)\Cmder`, or wherever you've installed Cmder.)
+    - If the variable already exists, only check if the value is correct, replace the value if it's not.  
+      There is _no need_ to create duplicate variables.
+3. Set the environment variable called `CMDER_ROOT` to point to the path of your Cmder root installation folder  
+   (e.g. `C:\apps\cmder`, `C:\Program Files (x86)\Cmder`, or wherever you've installed Cmder.)
 
 <img height="200" src="https://cloud.githubusercontent.com/assets/2626677/11696189/f7fb6c5c-9f17-11e5-95f8-fe46a3639ac0.png"/>
 
-With this method, you avoid correcting the path each time you use it, and if it changes, you only have to change it once.
-
 #### 2. Setting up `%ConEmuDir%`
 
-Cmder by default uses [ConEmu](https://github.com/Maximus5/ConEmu) as the console emulator.  In case `%ConEmuDir%` is also not defined in your system, you could follow the same **steps 1-3** from above, but instead use the following values when creating your variable:
+Cmder comes with [ConEmu](https://github.com/Maximus5/ConEmu) as the console emulator.  In case `%ConEmuDir%` is also not defined in your system, you could follow the **steps 1-3** from above, and use the following values when creating your variable:
 
 - Variable Name: `%ConEmuDir%`
 - Value: <kbd>[cmder_root]</kbd>\vendor\conemu-maximus5
@@ -25,14 +26,14 @@ Cmder by default uses [ConEmu](https://github.com/Maximus5/ConEmu) as the consol
 
 #### 3. Adding to `%PATH%`
 
-We recommend adding your Cmder installation directory to the path, which has the benefit of [launching Cmder from multiple places](How-to-start-Cmder-from-anywhere).
+We recommend adding your Cmder installation directory to the `path` variable.  It has the benefit of [launching Cmder from the explorer, the terminal, and the start menu](How-to-start-Cmder-from-anywhere).
 
 Here's the quick steps to add Cmder to `%PATH%`:
 
-1. Open the system environmental variables (<kbd>Win + Pause/Break</kbd> → _Advanced system settings_ → _Environment Variables_.)
+1. Open the system environmental variables (<kbd>Win</kbd> + <kbd>Pause/Break</kbd> → _Advanced system settings_ → _Environment Variables_.)
 
 2. Select `PATH` in either _User variables_ or _System variables_, 
-   depending on whether you've put Cmder on a user folder (e.g. `C:\Users\etc\apps\Cmder`) or in a system-wide directory (e.g. `C:\apps\Cmder`).
+   depending on whether you've put Cmder on a user folder (e.g. `C:\Users\Samuel\Dropbox\apps\Cmder`) or in a system-wide directory (e.g. `C:\apps\Cmder`).
 
    [<img alt="cmder_path_variable_selection" width="300" src="https://user-images.githubusercontent.com/4673812/52974389-978b0880-33d6-11e9-8862-806c82fc6d26.png" />](https://user-images.githubusercontent.com/4673812/52974389-978b0880-33d6-11e9-8862-806c82fc6d26.png)
 
@@ -71,7 +72,7 @@ For more information, please also read [this guide](https://www.henriksommerfeld
 where cmder.exe
 ```
 
-**Tip:** You can replace `cmder.exe` with any other executable name, such as `flute.exe`, `bash.exe`, etc.
+**Tip:** You can also query any other executable name, such as `flute.exe`, `bash.exe`, etc. to find their paths.
 
 4. Check the results:
 
@@ -88,6 +89,7 @@ where cmder.exe
 
 ### Description
 
+
 #### What is this referring to?
 Cmder can be used in a variety of different settings, and supports many external options and configurations to fit with your needs.
 
@@ -95,10 +97,26 @@ When integrating, modding and/or using Cmder, you may often find the need of ref
 
 <img src="https://user-images.githubusercontent.com/4673812/43689296-9a68229a-990d-11e8-9ded-515073639f22.png" height=300 />
 
+When you set the system `%CMDER_ROOT%` environment variable, you assign a fixed path to configuration files and avoid correcting the path each time you change the directory -- and if it changes, you only have to modify the variable once, instead of going through different configuration files and changing the values there.
+
+#### Comparison of both methods
+
+Here's a list of comparison between the two methods:
+
+- You can skip setting up the `%CMDER_ROOT%` variable, as long as:
+    - the path isn't going to change (e.g. you won't move the directory)
+    - you refer to the path by other files only once (or a few times at most)
+    - or maybe you are just testing things out before setting it up properly to use alongside your configuration files.
+
+- The only situation that we advise against setting the environment variable is when you use Cmder on a temporary computer (e.g. launching Cmder from a USB stick on university lab computers).
+
+It is, however, **strongly recommended** to set a properly defined **environment variable** to point to the installation directory of Cmder.
+
+**Note:** As a rule of thumb, if you enable [Context-menu integration](./Context-menu-integration), you should also make sure that the `%CMDER_ROOT%` environment variable is also defined.
 
 #### Examples
 
-Please use `%CMDER_ROOT%` wherever you see the <kbd>[cmder_root]</kbd> placeholder in the documents and the Wiki.  Example:
+You can use `%CMDER_ROOT%` in place of the <kbd>[cmder_root]</kbd> placeholder wherever you see it in the documents and the Wiki.  Example:
 
 ```json
   "terminal.integrated.shell.windows": "cmd.exe",
@@ -117,18 +135,3 @@ becomes:
       "/k", "%CMDER_ROOT%\\vendor\\init.bat"
   ],
 ```
-
-#### Should I use this method?
-
-Yes, most definitely. Here's a list of comparison between two methods:
-
-- You should know that not using this method is _only_ fine as long as:
-    - the path isn't going to change (e.g. you won't move the directory)
-    - you refer to the path by other files only once (or a few times at most)
-    - or maybe you are just testing things out before setting it up properly to use alongside your configuration files.
-
-- The only situation that we advise against setting the environment variable is when you use Cmder on a temporary computer (e.g. launching Cmder from a USB stick on university lab computers).
-
-- However, it is **strongly recommended** to use a properly defined **environment variable** to refer to the installation directory of Cmder.
-
-**Tip:** As a rule of thumb, if you enable [Context-menu integration](./Context-menu-integration), you should probably define the `%CMDER_ROOT%` environment variable.
