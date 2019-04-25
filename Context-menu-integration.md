@@ -1,4 +1,6 @@
-**👉 Tip!** Cmder can automatically register itself in the context menu.  To do so, you can follow the instructions from the README to create the [**shortcut to open Cmder in a chosen folder**](https://github.com/cmderdev/cmder#shortcut-to-open-cmder-in-a-chosen-folder).
+**👉 Tip!** Cmder can automatically register itself in the context menu.  To do so, you can follow the instructions from the README to create the [**shortcut to open Cmder in a chosen folder**](https://github.com/cmderdev/cmder#shortcut-to-open-cmder-in-a-chosen-folder).  
+
+The registration of the context menu items is also possible through the Settings → Integration.
 
 
 &nbsp;
@@ -35,7 +37,7 @@ Windows Registry Editor Version 5.00
 HKEY_CLASSES_ROOT\Directory\Background\shell
 ```
 3. Find the **Cmder** key, or create it if it doesn't exist.
-4. Modify the content according to the following.
+4. Modify the content according to the following values:
 
 Path: `[cmder_root]\Cmder.exe /start %v`
 Icon file: `[cmder_root]\Cmder.exe,0`
