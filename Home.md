@@ -1,12 +1,15 @@
 ### What is Cmder?
-Cmder -- pronounced “Commander” -- is a pre-configured software package providing you with the best terminal emulator you'll ever have on Windows.  Here you'll learn how to better use Cmder and configure it to your needs.
+<img src="https://raw.githubusercontent.com/cmderdev/cmder/master/icons/icon_48.png" width=16 height=16 valign=center />
+Cmder -- pronounced “Commander” -- is a pre-configured software package that provides you with an awesome terminal emulator, and best shell you'll ever have on Windows.
 
 #### With the help of the best
-Cmder builds on the powerful [ConEmu](https://conemu.github.io/) by outstanding work of @[Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://mridgers.github.io/clink/) to provide a _bash-like_ prompt using [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, i.e. @[daxgames](https://github.com/daxgames)) to add things like _alias_ support, and comes with a vendored Git on the full edition.
+Cmder builds on the powerful [ConEmu](https://conemu.github.io/) terminal emulator by excellent work of @[Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://mridgers.github.io/clink/) to provide a _bash-like_ prompt using GNU's [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, e.g. @[daxgames](https://github.com/daxgames)) to add things like _alias_ support, and also comes with Git on the full edition.
 
 Cmder was originally created by [**Samuel Vasko**](https://github.com/samvasko).
 
-Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://github.com/MartiUK) are working hard to keep Cmder actively maintained.  You can also help by _sharing your contribution to the source code_, _reporting bugs_ and _help write this wiki_.
+Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://github.com/MartiUK) are maintaining Cmder.  You can also help by _sharing your contribution to the source code_, _reporting bugs_ and _help write this wiki_.
+
+In this Wiki, you'll find resources to better use Cmder, and configure it to your needs.
 
 ⚡ **Did you know that...**  
 - You can change the color and symbol in your prompt? [Click here!](Customization#prompt)
