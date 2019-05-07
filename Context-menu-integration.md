@@ -40,7 +40,7 @@ HKEY_CLASSES_ROOT\Directory\Background\shell
 4. Modify the content according to the following values:
 
 Path: `[cmder_root]\Cmder.exe /start %v`
-Icon file: `[cmder_root]\Cmder.exe,0`
+Icon file: `[cmder_root]\icons\cmder.ico,0`
 
 ### Start in a new tab instead of new window
 _TBA:_ See [#1645](/cmderdev/cmder/issues/1645) for how to modify this behavior.
