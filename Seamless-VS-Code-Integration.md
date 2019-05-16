@@ -127,6 +127,11 @@ set "vsCodeData=%cmder_root%\bin\vsCode\data"
     "git.path": "[cmder_root]\\vendor\\git-for-windows\\cmd\\git.exe",
 ```
 
+_if it does not work, you can try another way_
+```
+"terminal.integrated.shell.windows": "[cmder_root]\\vendor\\git-for-windows\\bin\\bash.exe",
+```
+
 Substitute `[cmder_root]` with your Cmder installation directory.<br />
 <sup>**Tip:** You can [define an environment variable](Setting-up-Environment-Variables) to use as `[cmder_root]`.</sup>
 
