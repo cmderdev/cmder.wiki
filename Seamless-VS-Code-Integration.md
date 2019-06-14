@@ -107,9 +107,7 @@ In my case:
 
 ```batch
 
-set "vsCodeData=%cmder_root%\bin\vsCode\data"
-
-%ccall% NOT "/noautorun" "start" "%cmder_root%\bin\vsCode\Code.exe %* %vsCodeData%\code.code-workspace"
+%ccall% NOT "/noautorun" "start" "%cmder_root%\bin\vsCode\Code.exe %*"
 
 ```
 
