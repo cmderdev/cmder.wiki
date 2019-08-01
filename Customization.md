@@ -62,7 +62,7 @@ BTW, You can **[✨ contribution](_edit) to this page** too!
 ### Legend
 | name | description |
 | ---- | ----------- |
-| 👉 Note: | This is an _important_ not to follow |
+| 👉 Note: | This is an _important_ note to follow |
 | 👉 Tip! | This is a _suggestion_ or a _reminder_ |
 | **TODO:** | Describes an incomplete section |
 | _TBA_ | To be added section |
