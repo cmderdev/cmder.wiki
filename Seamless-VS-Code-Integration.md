@@ -66,7 +66,7 @@ VS Code is able to work in portable mode. To install it as portable, just follow
   @call "%cmder_root%\bin\vscode\bin\code.cmd"
   ```
 * Start `Cmder` and type `vscode`.
-* Click `FilE->Preferences`, find and click `Edit IN settings.json`.
+* Click `File->Preferences`, find and click `Edit in settings.json`.
 * Add the below to `settings.json`
   ```
     "terminal.integrated.shell.windows": "cmd.exe",
