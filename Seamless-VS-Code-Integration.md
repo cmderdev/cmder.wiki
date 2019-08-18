@@ -4,7 +4,7 @@ To run Cmder as the VS Code terminal, you may follow these steps:
 1. Press <kbd>Ctrl</kbd> + <kbd>,</kbd> to access `VSCode Settings`
 2. Search for `settings.json`
 3. Click `Edit in settings.json`
-4. Append or modify the following variables into your configuration file:
+4. Append or modify the following into your configuration file:
 
 ```json
   "terminal.integrated.shell.windows": "cmd.exe",
@@ -13,7 +13,8 @@ To run Cmder as the VS Code terminal, you may follow these steps:
   "CMDER_ROOT": "[cmder_root]"
   },
   "terminal.integrated.shellArgs.windows": [
-    "/k [cmder_root]\\vendor\\init.bat"
+    "/k",
+    "[cmder_root]\\vendor\\bin\\vscode_init.bat"
   ],
 ```
 
