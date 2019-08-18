@@ -116,7 +116,7 @@ In my case:
 
 "terminal.integrated.shellArgs.windows": [
   "/k",
-  "%cmder_root%\\vendor\\init.bat",
+  "%cmder_root%\\vendor\\bin\\vscode_init.bat",
   "/noautorun"
 ],
 
