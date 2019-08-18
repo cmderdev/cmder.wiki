@@ -58,6 +58,24 @@ C:\Program Files\Cmder  →  "C:\\PROGRA~1\\Cmder"
 
 VS Code is able to work in portable mode. To install it as portable, just follow the [official instructions](https://code.visualstudio.com/docs/editor/portable) and configure Cmder accordingly.
 
+* Extract the VSCode zip file to `%CMDER_ROOT%\bin\vscode`
+* Create `%CMDER_ROOT%\bin\vscode\data` to enable portable mode.
+* Create the below file in `%cmder_root%\bin\vscode.cmd` for launching VS Code Portable from Cmder:
+
+  ```
+  @call "%cmder_root%\bin\vscode\bin\code.cmd"
+  ```
+* Start `Cmder` and type `vscode`.
+* Click `FilE->Preferences`, find and click `Edit IN settings.json`.
+* Add the below to `settings.json`
+  ```
+    "terminal.integrated.shell.windows": "cmd.exe",
+    "terminal.integrated.shellArgs.windows": [
+        "/K",
+        "%CMDER_ROOT%/vendor/bin/vscode_init.cmd",
+    ]
+  ```
+
 &nbsp;
 
 ### Use PowerShell instead of cmd.exe
