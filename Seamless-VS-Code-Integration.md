@@ -14,7 +14,7 @@ To run Cmder as the VS Code terminal, you may follow these steps:
   },
   "terminal.integrated.shellArgs.windows": [
     "/k",
-    "%cmder_root%\\vendor\\bin\\vscode_init.cmd"
+    "%CMDER_ROOT%\\vendor\\bin\\vscode_init.cmd"
   ],
 ```
 
