@@ -10,9 +10,13 @@ Microsoft documentation for Doskey can be found [here](https://docs.microsoft.co
 
 Cmders default Doskey configuration is created in `%cmder_root%\config\user_aliases.cmd` the first time you run Cmder.
 
+
+
 ## Adding Aliases
 
-You can add alaises using the `alias` command.
+You can add aliases using the `alias` command. Aliases added using the `alias` command will be immediately available and persist across Cmder sessions.
+
+Syntax:
 
 ```
 C:\Users\user\cmder dev(tilde -> origin)$ alias /?
@@ -52,12 +56,13 @@ Options:
 
 Type `myorigin` in Cmder to open a web browser to a Github repositories configured origin repo url.
 
+Alias Definition
 ```
 alias myorigin=git remote -v $b grep origin $b head -n 1 $b cut -f 2 $b cut -d ' ' -f 1 $g ^^^^%temp^^^^%\repo.tmp $t unix2dos ^^^^%temp^^^^%\repo.tmp 2$lnull $t sleep 1 $t set /p x=$l^^^^%temp^^^^%\repo.tmp $t start /b ^^^^%x^^^^%
 ```
 
-Type `myupstream` in Cmder to open a web browser to a Github repositories configured upstream repo url.
+What `myorigin` Really Does
 
 ```
-alias myupstream=git remote -v $b grep upstream $b head -n 1 $b cut -f 2 $b cut -d ' ' -f 1 $g ^^^^%temp^^^^%\repo.tmp $t unix2dos ^^^^%temp^^^^%\repo.tmp 2$lnull $t sleep 1 $t set /p x=$l^^^^%temp^^^^%\repo.tmp $t start /b ^^^^%x^^^^%
+git remote -v $b grep origin | head -n 1 | cut -f 2 | cut -d ' ' -f 1 > %temp%\repo.tmp & unix2dos %temp%\repo.tmp 2>null & sleep 1 & set /p x=<%temp%\repo.tmp & start /b %x%
 ```
