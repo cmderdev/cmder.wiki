@@ -15,7 +15,7 @@
 - [Environment Variables](Setting-up-Environment-Variables)
 - [Launch Cmder from  
   <sup>Start Menu, Run menu and Explorer</sup>](How-to-start-Cmder-from-anywhere)
-- [Cmder Doskey Aliases](Cmder-Aliases)
+- [Cmder Aliases](Cmder-Aliases)
 
 #### Shells Integration
 - [Babun shell](Integrating-Babun)
