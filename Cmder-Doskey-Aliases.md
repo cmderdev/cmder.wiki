@@ -1,4 +1,4 @@
-# Cmder Doskey Aliases
+# Cmder Aliases a.k.a Doskey
 
 ## What is 'Doskey'
 
