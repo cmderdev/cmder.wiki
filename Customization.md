@@ -7,7 +7,7 @@
 </h2>
 
 This page will explain how you can modify the look and different behaviours of Cmder to your needs.  
-BTW, You can **[✨ contribution](_edit) to this page** too!  
+BTW, You can **[✨ contribute](_edit) to this page** too!  
 
 <details><summary><strong>📜 Table of contents</strong></summary>
 <br/>
