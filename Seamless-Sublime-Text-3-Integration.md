@@ -22,7 +22,7 @@ Assuming that we refer to the Cmder installation folder as `[cmder_root]`:
 
 3. Extract the contents of the **Sublime Text 3** .zip file into the newly created folder
 
-4. Add the following line to your aliases in `[cmder_root]\config\user-aliases.cmd`:
+4. Add the following line to your aliases in `[cmder_root]\config\user_aliases.cmd`:
     ```
     subl="%CMDER_ROOT%\vendor\Sublime Text 3\sublime_text.exe" $*
     ```
