@@ -24,7 +24,7 @@ Assuming that we refer to the Cmder installation folder as `[cmder_root]`:
 
 4. Add the following line to your aliases in `[cmder_root]\config\user_aliases.cmd`:
     ```
-    subl="%CMDER_ROOT%\vendor\Sublime Text 3\sublime_text.exe" $*
+    alias subl="%CMDER_ROOT%\vendor\Sublime Text 3\sublime_text.exe" $*
     ```
 
     Refer to [Split-pane integration](#Split-pane-integration) section for splitting options.
