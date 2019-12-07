@@ -12,7 +12,8 @@
 
 #### Setting up
 - [Context menu](Context-menu-integration)
-- [Environment Variables](Setting-up-Environment-Variables)
+- [Environment Variables
+  <sup>(Add Cmder to PATH)</sup>](Setting-up-Environment-Variables)
 - [Launch Cmder from  
   <sup>Start Menu, Run menu and Explorer</sup>](How-to-start-Cmder-from-anywhere)
 - [Cmder Aliases](Cmder-Aliases)
