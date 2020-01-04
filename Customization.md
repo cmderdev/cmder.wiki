@@ -6,8 +6,8 @@
     <sub>A curated list by the community</sub>
 </h2>
 
-This page will explain how you can modify the look and different behaviours of Cmder to your needs.  
-BTW, You can **[✨ contribute](_edit) to this page** too!  
+This page will explain how you can modify the look and different behaviors of Cmder to your needs.  
+BTW, You can **[✨ contribute](Customization/_edit) to this page** too!  
 
 <details><summary><strong>📜 Table of contents</strong></summary>
 <br/>
