@@ -68,7 +68,7 @@ While Cmder comes with _ConEmu_ as the default console emulator, it can in fact 
 Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integration with external software (you may open a new issue if you have any question).
 
 #### Integration with Bash
-Cmder can also work best with `bash` on Windows. Bash is the default shell found *NIX systems such as **Linux** and **macOS**.
+Cmder can also work best with `bash` on Windows. Bash is the default shell found on *NIX systems such as **Linux** and **macOS**.
 - Cygwin – [Guide](Integrating-Cygwin), [Info](https://cygwin.com/)
 - Babun – [Guide](Integrating-Babun), [Info](https://github.com/babun/babun)
 
