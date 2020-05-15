@@ -21,7 +21,7 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
 
 4. Navigate to `profiles` and add the following item to the `list` attribute. You can place it at the top if you want cmder to be the first item in the dropdown selection window.
 
-```javascript
+      ```javascript
           {
                 "guid": "{00000000-0000-0000-ba54-000000000132}",
                 "name": "Cmder", // You can give a custom name here
@@ -29,26 +29,27 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
                 "icon" : " %cmder_root%/icons/cmder.ico",
                 "hidden": false
           },
-```
+      ```
 
 **👉 Note:** Substitute `[cmder_root]` with your Cmder installation directory, e.g. `C:\apps\cmder` or `%CMDER_ROOT%`.  
 <sup>**✍ Tip:** Make sure to [define the environment variable](Setting-up-Environment-Variables) before using `%CMDER_ROOT%` as the `[cmder_root]` portion.</sup>
 
 5. Additional configuration
     * You can make cmder the default console by changing the `defaultProfile` attribute in the settings file to the `guid` of cmder in the settings file. For example, if the `guid` for the cmder is `{00000000-0000-0000-ba54-000000000132}`, change `defaultProfile` value to:
-    ```javascript
+      ```javascript
         "defaultProfile": "{00000000-0000-0000-ba54-000000000132}",
-    ```
+      ```
     * You can specify a starting directory. The default starting directory is `C:\Users\username\`. If you can want to change it, make the following changes.
-    ```javascript
-          {     "guid": "{00000000-0000-0000-ba54-000000000132}",
+      ```javascript
+          {     
+                "guid": "{00000000-0000-0000-ba54-000000000132}",
                 "name": "Cmder",
                 "commandline": "cmd.exe /k %cmder_root%/vendor/init.bat",
                 "startingDirectory": "E:/Codes/", // Specify your directory of choice
                 "icon" : " %cmder_root%/icons/cmder.ico",
                 "hidden": false
           },
-    ```
+      ```
 
 ***
 
