@@ -6,17 +6,30 @@ To run Cmder as the VS Code terminal, you may follow these steps:
 3. Click `Edit in settings.json`
 4. Append or modify the following into your configuration file:
 
-```json
-  "terminal.integrated.shell.windows": "cmd.exe",
+   _Note: The below config produces a default Cmder terminal using `Cmd.exe` as the shell. The `terminal.integrated.env.windows` are only valid with `Cmd.exe` based shells and will have no effect if using Powershell or Bash._
 
-  "terminal.integrated.env.windows": {
-  "CMDER_ROOT": "[cmder_root]"
-  },
-  "terminal.integrated.shellArgs.windows": [
-    "/k",
-    "%CMDER_ROOT%\\vendor\\bin\\vscode_init.cmd"
-  ],
-```
+   ```json
+       "terminal.integrated.shell.windows": "cmd.exe",
+       "terminal.integrated.env.windows": {
+         "CMDER_CONFIGURED": "0",
+         "debug_output": "0",
+         "verbose_output": "0",
+         "fast_init": "0",
+         "nix_tools": "0",
+         "time_init": "0",
+         "max_depth": "1",
+         "cmder_user_bin": "",
+         "cmder_user_config": "",
+         "user_aliases": "",
+         "GIT_INSTALL_ROOT": "",
+         "HOME": "",
+         "SVN_SSH": ""
+       },
+       "terminal.integrated.shellArgs.windows": [
+         "/k",
+         "%USERPROFILE%\\cmder\\vendor\\bin\\vscode_init.cmd"
+       ],
+   ```
 
 Substitute both `[cmder_root]` with your Cmder installation directory.<br />
 <sup>**Tip:** You can [define an environment variable](Setting-up-Environment-Variables) to use as `[cmder_root]`.</sup>
