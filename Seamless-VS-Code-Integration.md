@@ -15,7 +15,7 @@ To run Cmder as the VS Code terminal, you may follow these steps:
          "debug_output": "0",
          "verbose_output": "0",
          "fast_init": "0",
-         "nix_tools": "0",
+         "nix_tools": "1",
          "time_init": "0",
          "max_depth": "1",
          "cmder_user_bin": "",
