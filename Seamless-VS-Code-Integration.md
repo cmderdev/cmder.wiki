@@ -45,7 +45,7 @@ Substitute both `[cmder_root]` with your Cmder installation directory.<br />
 
          :: Enable Cmder User config same as `Cmder.exe /c c:\users\dtgam\cmder_cfg"
          set cmder_user_bin=c:\users\dtgam\cmder_cfg\bin
-         set cmder_user_config=c:\users\dtgam\cmder_cmder_cfg\config
+         set cmder_user_config=c:\users\dtgam\cmder_cfg\config
      )
 
      set verbose_output=1
