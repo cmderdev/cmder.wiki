@@ -20,7 +20,43 @@ Substitute both `[cmder_root]` with your Cmder installation directory.<br />
 <sup>**Tip:** You can [define an environment variable](Setting-up-Environment-Variables) to use as `[cmder_root]`.</sup>
 
 5. Press <kbd>Ctrl + `</kbd> (Control-Tilde) to open VS Code's terminal.
-   You may now use Cmder with VS Code.
+6. If you are running Cmder 1.3.16 or newer:
+
+   Note: A generic `vscode_init_args.cmd` is created in one of the paths below on first run of `vscode_init.cmd` if it does not already exist.
+
+   - Edit either the`%cmder_root%\"bin\vscode_init_args.cmd` or the `%cmder_user_bin%\vscode_init_args.cmd` script to set appropriate Cmder settings for vscode according the scripts internal documentation.
+
+     User Configured Cmder `vscode_init_args.cmd` Example:
+
+     ```
+     @echo off
+     echo Applying Cmder VSCode settings from '%~0'...
+
+     if defined CMDER_CONFIGURED (
+         :: Set Cmder settings here for when VSCode is launched inside Cmder.
+         :: The below causes Cmder to not rerun userprofile.d\*.cmd and user_profile.cmd scripts becasue Cmder already ran them.
+         set CMDER_CONFIGURED=2
+     ) else (
+         :: Set Cmder settings here for when VSCode is launched from outside Cmder.
+         :: Do NOT add optional Unix tools to the path the same as `init.bat /nix_tools=0`
+         set nix_tools=0
+         :: Enable Cmder `fast_init` same as `init.bat /f`
+         set fast_init=1
+
+         :: Enable Cmder User config same as `Cmder.exe /c c:\users\dtgam\cmder_cfg"
+         set cmder_user_bin=c:\users\dtgam\cmder_cfg\bin
+         set cmder_user_config=c:\users\dtgam\cmder_cmder_cfg\config
+     )
+
+     set verbose_output=1
+
+     :: Set all required Cmder VSCode terminal environment settings above this line.
+     echo Applying Cmder VSCode settings is complete!
+     ```
+   - close the previous VSCode Cmder terminal by typing `exit[Enter]` in the terminal.
+   - Press <kbd>Ctrl + `</kbd> (Control-Tilde) to open VS Code's terminal.
+
+You may now use Cmder with VS Code.
 
 👉 Please note the use of `cmd.exe` instead of `cmder.exe`. <sup>[More…](https://github.com/cmderdev/cmder/issues/1984#issue-389879839)</sup>
 
