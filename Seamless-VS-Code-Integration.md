@@ -11,7 +11,6 @@ To run Cmder as the VS Code terminal, you may follow these steps:
    ```json
        "terminal.integrated.shell.windows": "cmd.exe",
        "terminal.integrated.env.windows": {
-         "CMDER_CONFIGURED": "0",
          "debug_output": "0",
          "verbose_output": "0",
          "fast_init": "0",
