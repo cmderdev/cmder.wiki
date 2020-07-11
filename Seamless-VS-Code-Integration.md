@@ -16,7 +16,7 @@ To run Cmder as the VS Code terminal, you may follow these steps:
        ],
    ```
 
-Substitute both `[cmder_root]` with your Cmder installation directory.<br />
+<br />
 <sup>**Tip:** You can [define an environment variable](Setting-up-Environment-Variables) to use as `[cmder_root]`.</sup>
 
 5. Press <kbd>Ctrl + `</kbd> (Control-Tilde) to open VS Code's terminal.
@@ -24,7 +24,7 @@ Substitute both `[cmder_root]` with your Cmder installation directory.<br />
 
    Note: A generic `vscode_init_args.cmd` is created in one of the paths below on first run of `vscode_init.cmd` if it does not already exist.
 
-   - Edit either the`%cmder_root%\"bin\vscode_init_args.cmd` or the `%cmder_user_bin%\vscode_init_args.cmd` script to set appropriate Cmder settings for vscode according the scripts internal documentation.
+   - Edit either the`%cmder_root%\bin\vscode_init_args.cmd` or the `%cmder_user_bin%\vscode_init_args.cmd` script to set appropriate Cmder settings for vscode according the scripts internal documentation.
 
      User Configured Cmder `vscode_init_args.cmd` Example:
 
