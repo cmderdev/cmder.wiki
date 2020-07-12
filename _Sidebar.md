@@ -26,7 +26,7 @@
 - [Hyper](Seamless-Hyper-integration)
 - [Terminus](Seamless-Terminus-Integration)
 - [FluentTerminal](Seamless-FluentTerminal-Integration)
-- [Windows Terminal](Seamless-Windows-Terminal-intergration)
+- [Windows Terminal](Seamless-Windows-Terminal-Integration)
 
 #### Editors Integration
 - [VS Code](Seamless-VS-Code-Integration)
