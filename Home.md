@@ -78,7 +78,7 @@ For the best experience, we suggest that you integrate your _favorite IDEs_ with
 - Hyper – [Guide](Seamless-Hyper-integration), [Info](https://github.com/zeit/hyper)
 - Terminus – [Guide](Seamless-Terminus-Integration), [Info](https://github.com/Eugeny/terminus)
 - FluentTerminal – [Guide](Seamless-FluentTerminal-Integration), [Info](https://github.com/felixse/FluentTerminal)
-- FluentTerminal – [Guide](Seamless-Windows-Terminal-Integration), [Info](https://github.com/microsoft/terminal)
+- Windows Terminal – [Guide](Seamless-Windows-Terminal-Integration), [Info](https://github.com/microsoft/terminal)
 - Sublime Text – [Guide](Seamless-Sublime-Text-3-Integration), [Info](https://www.sublimetext.com/)
 - VS Code – [Guide](Seamless-VS-Code-Integration), [Info](https://github.com/Microsoft/vscode)
 - IntelliJ-based IDEs – [Guide](Seamless-IntelliJ-based-Integration), e.g. [Android Studio](https://developer.android.com/studio/) and [PHPStorm](https://www.jetbrains.com/phpstorm/)
