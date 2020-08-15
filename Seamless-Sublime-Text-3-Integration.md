@@ -18,13 +18,13 @@ Assuming that we refer to the Cmder installation folder as `[cmder_root]`:
 
 2. Create _a new folder_ called "Sublime Text 3" at this path:
 
-    ```[cmder_root]\vendor\Sublime Text 3```
+    ```[cmder_root]\bin\Sublime_Text_3```
 
 3. Extract the contents of the **Sublime Text 3** .zip file into the newly created folder
 
 4. Add the following line to your aliases in `[cmder_root]\config\user_aliases.cmd`:
     ```
-    alias subl="%CMDER_ROOT%\vendor\Sublime Text 3\sublime_text.exe" $*
+    subl="%CMDER_ROOT%\bin\Sublime_Text_3\sublime_text.exe" $*
     ```
 
     Refer to [Split-pane integration](#Split-pane-integration) section for splitting options.
@@ -69,14 +69,16 @@ For example, **-new_console:s75V** will split the console _horizontally_ where s
 
 Edit the **user-aliases.cmd** file to use any of the following switches:
 
-* `subl="%CMDER_ROOT%\vendor\Sublime Text 3\sublime_text.exe" $* -new_console:s`
-* `subl="%CMDER_ROOT%\vendor\Sublime Text 3\sublime_text.exe" $* -new_console:s50H`
-* `subl="%CMDER_ROOT%\vendor\Sublime Text 3\sublime_text.exe" $* -new_console:s50V`
-* `subl="%CMDER_ROOT%\vendor\Sublime Text 3\sublime_text.exe" $* -new_console:s75V`
+```
+sublv="%CMDER_ROOT%\bin\Sublime_Text_3\sublime_text.exe" $* -new_console:s
+sublv5="%CMDER_ROOT%\bin\Sublime_Text_3\sublime_text.exe" $* -new_console:s50H
+subls5="%CMDER_ROOT%\bin\Sublime_Text_3\sublime_text.exe" $* -new_console:s50V
+subls75="%CMDER_ROOT%\bin\Sublime_Text_3\sublime_text.exe" $* -new_console:s75V
+```
 
 **✅ By default, `-new_console:s` is equivalent to `-new_console:s50H`.**
 
-Don't forget to Restart Cmder after each change!
+Don't forget to reload aliases with `alias /reload` after each change!
 
 &nbsp;
 
