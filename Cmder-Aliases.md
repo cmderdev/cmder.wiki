@@ -64,5 +64,5 @@ alias myorigin=git remote -v $b grep origin $b head -n 1 $b cut -f 2 $b cut -d '
 What `myorigin` Really Does
 
 ```
-git remote -v $b grep origin | head -n 1 | cut -f 2 | cut -d ' ' -f 1 > %temp%\repo.tmp & unix2dos %temp%\repo.tmp 2>null & sleep 1 & set /p x=<%temp%\repo.tmp & start /b %x%
+git remote -v | grep origin | head -n 1 | cut -f 2 | cut -d ' ' -f 1 > %temp%\repo.tmp & unix2dos %temp%\repo.tmp 2>null & sleep 1 & set /p x=<%temp%\repo.tmp & start /b %x%
 ```
