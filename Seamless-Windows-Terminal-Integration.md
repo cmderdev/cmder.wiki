@@ -33,15 +33,20 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
           },
       ```
 
-**👉 Note:** Substitute `[cmder_root]` with your Cmder installation directory, e.g. `C:\apps\cmder` or `%CMDER_ROOT%`.  
-<sup>**✍ Tip:** Make sure to [define the environment variable](Setting-up-Environment-Variables) before using `%CMDER_ROOT%` as the `[cmder_root]` portion.</sup>
+    **👉 Note:** Make sure to [define the environment variable](Setting-up-Environment-Variables) before using the `%CMDER_ROOT%` portion.  
+    <!-- <sup>**✍ Tip:** You may instead substitute `%cmder_root%` with the path to your Cmder installation directory, e.g. `C:\apps\cmder`.  However, this is not recommended as the optimal method.</sup> -->
 
 5. Additional configuration
-    * You can make cmder the default console by changing the `defaultProfile` attribute in the settings file to the `guid` of cmder in the settings file. For example, if the `guid` for the cmder is `{00000000-0000-0000-ba54-000000000132}`, change `defaultProfile` value to:
+    * You can make cmder the default console by changing the `defaultProfile` attribute in the settings file to the `guid` of cmder in the settings file.  For example, if the `guid` for the cmder is `{00000000-0000-0000-ba54-000000000132}`, change `defaultProfile` value to:
+
       ```javascript
         "defaultProfile": "{00000000-0000-0000-ba54-000000000132}",
       ```
-    * You can specify a starting directory. The default starting directory is `C:\Users\username\`. If you can want to change it, make the following changes.
+
+    &nbsp;
+
+    * You can specify a starting directory.  The default starting directory is `C:\Users\username\`. If you can want to change it, make the following changes:
+
       ```javascript
           {     
                 "guid": "{00000000-0000-0000-ba54-000000000132}",
@@ -52,6 +57,9 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
                 "hidden": false
           },
       ```
+
+    &nbsp;
+
     * You can also add the **Monokai-Cmder** color scheme into `"schemes": []`  
       (source: https://atomcorp.github.io/themes/?theme=Monokai+Cmder)
 
@@ -97,7 +105,9 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
       #### Monokar Cmder on Windows Terminal
       <img src="https://user-images.githubusercontent.com/4673812/92968014-8cec0480-f48f-11ea-84dc-e839d150a511.png" width="398" height="263" />
 
-      * To use Powershell instead of the default clink shell, use the following values:
+    &nbsp;
+
+    * To use Powershell instead of the default clink shell, use the following values:
 
       ```javascript
           {     
