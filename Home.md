@@ -17,7 +17,7 @@ In this Wiki, you'll find resources to better use Cmder, and configure it to you
 - Cmder can run in VS Code and Hyper? [Click here!](#cmder-integration)
 
 ### Cmder on other media
-- You may check out the [unofficial Cmder subreddit](http://www.reddit.com/r/cmder) on Reddit.
+- You may check out our [official Cmder subreddit](http://www.reddit.com/r/cmder) on Reddit.
 - Cmder is also featured on a [rant](https://devrant.com/rants/256823/) on devRant!
 - […add more?](./Home/_edit)
 
@@ -38,7 +38,7 @@ In this Wiki, you'll find resources to better use Cmder, and configure it to you
 - Another alternative installed is based on Quail:
   [Learn more!](https://github.com/cmderdev/cmder/issues/1818)
 
-- Moreover, you can check our great **unofficial** forks such as Shark ([kenjio/shark](https://github.com/kenijo/shark)) which is a bit _outdated_ but adds more functionality such as an _Installer_ and Cygwin/Babun support right out the box.
+- Moreover, you can check our great **unofficial** forks such as Shark ([kenjio/shark](https://github.com/kenijo/shark)) which is a bit _outdated_ but adds more functionality such as an _Installer_ and [Cygwin](https://cygwin.com/)/[Babun](https://babun.github.io/) support right out the box.
 
 - **Powerline prompt** for Cmder is available here: https://github.com/AmrEldib/cmder-powerline-prompt  
   Here's a demo of the cool shell prompt: [📷 Screenshot](https://raw.githubusercontent.com/AmrEldib/cmder-powerline-prompt/master/screenshot.png)
