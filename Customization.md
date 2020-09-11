@@ -82,6 +82,8 @@ Cmder can run a variety of different [shell](https://en.wikipedia.org/wiki/Shell
 
 When you open Cmder, the default **cmd** shell is displayed.
 
+**Update:** Cmder has more information in this issue: [Use ~ for User's Home directory](https://github.com/cmderdev/cmder/issues/2348)
+
 &nbsp;
 
 ### Cmd/Clink
@@ -280,6 +282,6 @@ This effect is achieved using [FluentTerminal](Seamless-FluentTerminal-Integrati
   <img src="https://raw.githubusercontent.com/hasansujon786/Cmder-Color-Themes/master/screenshots/oceans16-dark.png" />
 
 - **Dracula for cmder** – [💾 Download](https://github.com/oguhpereira/Dracula-cmder)  
-  <img src="https://raw.githubusercontent.com/oguhpereira/Dracula-cmder/master/cmdericon.PNG" />
+  <img src="https://raw.githubusercontent.com/dracula/cmder/master/screenshot.png" />
 
 - [**➕ Add another color scheme...**](Customization/_edit)
