@@ -1,3 +1,5 @@
+## Introduction
+
 [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal-preview/9n0dx20hk701) is a new, modern, feature-rich, productive terminal emulator for Windows 10 by Microsoft.
 
 Its main features include multiple tabs, panes, Unicode and UTF-8 character support, a GPU accelerated text rendering engine, and custom themes, styles, and configurations.
@@ -47,6 +49,63 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
                 "commandline": "cmd.exe /k %cmder_root%/vendor/init.bat",
                 "startingDirectory": "E:/Codes/", // Specify your directory of choice
                 "icon" : " %cmder_root%/icons/cmder.ico",
+                "hidden": false
+          },
+      ```
+    * You can also add the **Monokai-Cmder** color scheme into `"schemes": []`  
+      (source: https://atomcorp.github.io/themes/?theme=Monokai+Cmder)
+
+      ```javascript
+        {
+            "name": "Monokai Cmder",
+            "black": "#272822",
+            "red": "#a70334",
+            "green": "#74aa04",
+            "yellow": "#b6b649",
+            "blue": "#01549e",
+            "purple": "#89569c",
+            "cyan": "#1a83a6",
+            "white": "#cacaca",
+            "brightBlack": "#7c7c7c",
+            "brightRed": "#f3044b",
+            "brightGreen": "#8dd006",
+            "brightYellow": "#cccc81",
+            "brightBlue": "#0383f5",
+            "brightPurple": "#a87db8",
+            "brightCyan": "#58c2e5",
+            "brightWhite": "#ffffff",
+            "background": "#272822",
+            "foreground": "#cacaca",
+            "selectionBackground": "#cccc81",
+            "cursorColor": "#ffffff"
+        },
+      ```
+
+      After that, modify the Cmder profile with `"colorScheme": "Monokai Cmder",` like this:
+
+      ```javascript
+          {     
+                "guid": "{00000000-0000-0000-ba54-000000000132}",
+                "name": "Cmder",
+                "commandline": "cmd.exe /k %cmder_root%/vendor/init.bat",
+                "icon" : " %cmder_root%/icons/cmder.ico",
+                "colorScheme": "Monokai Cmder", // Set the color scheme to "Monokai Cmder"
+                "hidden": false
+          },
+      ```
+
+      #### Monokar Cmder on Windows Terminal
+      <img src="https://user-images.githubusercontent.com/4673812/92968014-8cec0480-f48f-11ea-84dc-e839d150a511.png" width="398" height="263" />
+
+      * To use Powershell instead of the default clink shell, use the following values:
+
+      ```javascript
+          {     
+                "guid": "{00000000-0000-0000-ba54-000000000127}",
+                "name": "Cmder :: Powershell",
+                "commandline": "%SystemRoot%/System32/WindowsPowerShell/v1.0/powershell.exe -ExecutionPolicy Bypass -NoLogo -NoProfile -NoExit -Command \"Invoke-Expression '. ''%cmder_root%/vendor/profile.ps1'''\"",
+                "icon" : " %cmder_root%/icons/cmder.ico",
+                "colorScheme": "Monokai Cmder",
                 "hidden": false
           },
       ```
