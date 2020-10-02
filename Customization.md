@@ -84,6 +84,8 @@ When you open Cmder, the default **cmd** shell is displayed.
 
 **Update:** Cmder has more information in this issue: [Use ~ for User's Home directory](https://github.com/cmderdev/cmder/issues/2348)
 
+A solution to make `cd ~` work in Cmder: [here](https://github.com/cmderdev/cmder/issues/1051#issuecomment-702983948)
+
 &nbsp;
 
 ### Cmd/Clink
@@ -91,7 +93,7 @@ The shell for `cmd` is enhanced by [`clink`](https://github.com/mridgers/clink) 
 
 We will explain how you will be able to change properties such as the prompt text, color, and auto answer behavior.
 
-**👉 Note:** Clink uses a programming language _-- called [Lua](https://www.lua.org/) --_ in order to store its configuration files.  You can [read the manual](https://www.lua.org/manual/) to learn the syntax, if you are insterested.
+**👉 Note:** Clink uses a programming language _-- called [Lua](https://www.lua.org/) --_ in order to store its configuration files.  You can [read the manual](https://www.lua.org/manual/) to learn the syntax, if you are interested.
 
 ### Prompt customization
 The prompt text and color are defined in the the `[cmder_root]\vendor\clink.lua` file.
