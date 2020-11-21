@@ -2,7 +2,10 @@
 To run Cmder as any IntelliJ-based IDEs, you may follow these steps:
 
 1. Create a new `cmder_shell.bat` file in your Cmder installation directory, with the following contents:
-`@cmd.exe /k %0\..\vendor\init.bat`
+```
+@echo off
+@cmd.exe /k %~dp0\vendor\init.bat
+```
 
 2. In your IDE environment, press <kbd>Ctrl + Alt + S</kbd> and type `terminal` in the search box.
 3. In the **Shell path**, change _cmd.exe_ to the following:
