@@ -7,7 +7,7 @@ Many tasks with Cmder will need you to set the correct `%CMDER_ROOT%` environmen
 Follow the instructions below to define it:  
 
 1. Press <kbd>⊞ Win</kbd> + <kbd>Pause / Break</kbd> to open the _System Preferences_, then click on _Advanced system settings_ → _Environment Variables_.
-2. If you installed cmder with an exe a file, look at _System variables_. If you are installed cmder in portable mode, look at _User variables_. If the variable `CMDER_ROOT` is not defined, click on `New…` and add the variable.
+2. If you installed cmder with an exe file, look at _System variables_. If you installed cmder in portable mode, look at _User variables_. If the variable `CMDER_ROOT` is not defined, click on `New…` and add the variable.
     - If the variable already exists, only check if the value is correct, replace the value if it's not.  
       There is _no need_ to create duplicate variables.
 3. Set the environment variable called `CMDER_ROOT` to point to the path of your Cmder root installation folder  
