@@ -29,7 +29,7 @@ To run Cmder as the VS Code terminal, you may follow these steps:
 
      User Configured Cmder `vscode_init_args.cmd` Example:
 
-     ```
+     ```bat
      @echo off
      echo Applying Cmder VSCode settings from '%~0'...
 
