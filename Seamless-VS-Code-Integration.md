@@ -44,9 +44,9 @@ To run Cmder as the VS Code terminal, you may follow these steps:
          :: Enable Cmder `fast_init` same as `init.bat /f`
          set fast_init=1
 
-         :: Enable Cmder User config same as `Cmder.exe /c c:\users\dtgam\cmder_cfg"
-         set cmder_user_bin=c:\users\dtgam\cmder_cfg\bin
-         set cmder_user_config=c:\users\dtgam\cmder_cfg\config
+         :: Enable Cmder User config same as `Cmder.exe /c c:\Users\$USERNAME\.cmder"
+         set cmder_user_bin=c:\Users\$USERNAME\.cmder\bin
+         set cmder_user_config=c:\Users\$USERNAME\.cmder\config
      )
 
      set verbose_output=1
