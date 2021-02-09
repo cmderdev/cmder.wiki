@@ -37,10 +37,10 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
     <!-- <sup>**✍ Tip:** You may instead substitute `%cmder_root%` with the path to your Cmder installation directory, e.g. `C:\apps\cmder`.  However, this is not recommended as the optimal method.</sup> -->
 
 5. Additional configuration
-    * You can make cmder the default console by changing the `defaultProfile` attribute in the settings file to the `guid` of cmder in the settings file.  For example, if the `guid` for the cmder is `{00000000-0000-0000-ba54-000000000132}`, change `defaultProfile` value to:
+    * You can make cmder the default shell-environment/profile by changing the `defaultProfile` attribute in the settings file to the name of cmder's profile (i.e. 'cmder`) in the settings file.  For example, if the `name` of the cmder profile is `cmder`, change `defaultProfile` value to:
 
       ```javascript
-        "defaultProfile": "{00000000-0000-0000-ba54-000000000132}",
+        "defaultProfile": "cmder",
       ```
 
     &nbsp;
@@ -60,7 +60,7 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
 
     &nbsp;
 
-    * You can also add the **Monokai-Cmder** color scheme into `"schemes": []`  
+    * You can also add the **Monokai-Cmder** color scheme into Terminal's `"schemes": []`  
       (source: https://atomcorp.github.io/themes/?theme=Monokai+Cmder)
 
       ```javascript
