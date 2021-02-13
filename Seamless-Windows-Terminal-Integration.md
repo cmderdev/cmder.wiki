@@ -6,7 +6,7 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
 
 **Here's a demo of Windows Terminal with Cmder:**
 
-<img src="https://i.imgur.com/804ejQI.png" width="600" alt="Cmder on Windows Terminal" />
+<img src="https://i.postimg.cc/RV8HqNp5/image.png" alt="Cmder on Windows Terminal" />
 
 &nbsp;
 
