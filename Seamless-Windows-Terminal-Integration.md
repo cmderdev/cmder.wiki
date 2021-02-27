@@ -28,7 +28,7 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
                 "guid": "{00000000-0000-0000-ba54-000000000132}",
                 "name": "Cmder", // You can give a custom name here
                 "commandline": "cmd.exe /k %cmder_root%/vendor/init.bat",
-                "icon" : " %cmder_root%/icons/cmder.ico",
+                "icon": "%cmder_root%/icons/cmder.ico",
                 "hidden": false
           },
       ```
@@ -53,7 +53,7 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
                 "name": "Cmder",
                 "commandline": "cmd.exe /k %cmder_root%/vendor/init.bat",
                 "startingDirectory": "E:/Codes/", // Specify your directory of choice
-                "icon" : " %cmder_root%/icons/cmder.ico",
+                "icon": "%cmder_root%/icons/cmder.ico",
                 "hidden": false
           },
       ```
@@ -96,7 +96,7 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
                 "guid": "{00000000-0000-0000-ba54-000000000132}",
                 "name": "Cmder",
                 "commandline": "cmd.exe /k %cmder_root%/vendor/init.bat",
-                "icon" : " %cmder_root%/icons/cmder.ico",
+                "icon": "%cmder_root%/icons/cmder.ico",
                 "colorScheme": "Monokai Cmder", // Set the color scheme to "Monokai Cmder"
                 "hidden": false
           },
