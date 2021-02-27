@@ -114,7 +114,7 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
                 "guid": "{00000000-0000-0000-ba54-000000000127}",
                 "name": "Cmder :: Powershell",
                 "commandline": "%SystemRoot%/System32/WindowsPowerShell/v1.0/powershell.exe -ExecutionPolicy Bypass -NoLogo -NoProfile -NoExit -Command \"Invoke-Expression '. ''%cmder_root%/vendor/profile.ps1'''\"",
-                "icon" : " %cmder_root%/icons/cmder.ico",
+                "icon": "%cmder_root%/icons/cmder.ico",
                 "colorScheme": "Monokai Cmder",
                 "hidden": false
           },
