@@ -5,7 +5,6 @@
 <!-- - [Introduction](Introduction) -->
 - [Customization](Customization)
 - [Cmder vs. ConEmu](Cmder-vs.-ConEmu)
-- [Cmder Aliases](Cmder-Aliases)
 - [Troubleshooting](Cmder-troubleshooting)
 
 #### SSH Configuration
