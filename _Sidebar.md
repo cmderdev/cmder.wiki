@@ -5,6 +5,8 @@
 <!-- - [Introduction](Introduction) -->
 - [Customization](Customization)
 - [Cmder vs. ConEmu](Cmder-vs.-ConEmu)
+- [Cmder Aliases](Cmder-Aliases)
+- [Troubleshooting](Cmder-troubleshooting)
 
 #### SSH Configuration
 - [Enabling back DSA keys](Enabling-back-DSA-keys)
@@ -27,6 +29,7 @@
 - [Terminus](Seamless-Terminus-Integration)
 - [FluentTerminal](Seamless-FluentTerminal-Integration)
 - [Windows Terminal](Seamless-Windows-Terminal-Integration)
+- [Other shells (e.g. `cmd.exe`)](Cmder's-shell-in-other-terminals)
 
 #### Editors Integration
 - [VS Code](Seamless-VS-Code-Integration)
