@@ -34,11 +34,10 @@ You can start Cmder's shell in other terminals.
 #### Add to `AutoRun`
 If you add `cmder_shell.bat` to the `AutoRun` registry key, the Cmder shell will start in `CMD.EXE` each time you open a new cmd window.
 
-1. Open `RegEdit.exe` and navigate to the following key:
+1. Open `RegEdit.exe` and navigate to the following key (Create the Key if it doesn't exist):
    - For *Current User Only:* `HKEY_CURRENT_USER\Software\Microsoft\Command Processor`
    - For *All users on the PC:* `HKEY_LOCAL_MACHINE\Software\Microsoft\Command Processor`
-
-2. Either _Edit_ or _Create a new_ key (`REG_SZ`) and enter the following:
+2. Either _Edit_ or _Create a new_ key to create a String (`REG_SZ`) and enter the name as `AutoRun`, then enter the following as Data:
 ```
 cmder_shell.bat
 ```
