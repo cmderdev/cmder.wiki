@@ -35,7 +35,7 @@ To run Cmder as the VS Code terminal, you may follow these steps:
 
      if defined CMDER_CONFIGURED (
          rem Set Cmder settings here for when VSCode is launched inside Cmder.
-         rem The below causes Cmder to not rerun userprofile.d\*.cmd and user_profile.cmd scripts becasue Cmder already ran them.
+         rem The below causes Cmder to not rerun `%cmder_root%\config\profile.d\*.cmd` or `user_profile.cmd` scripts because Cmder already ran them.
          set CMDER_CONFIGURED=2
      ) else (
          rem Set Cmder settings here for when VSCode is launched from outside Cmder.
