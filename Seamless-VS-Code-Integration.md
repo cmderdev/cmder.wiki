@@ -35,16 +35,18 @@ To run Cmder as the VS Code terminal, you may follow these steps:
 
      if defined CMDER_CONFIGURED (
          rem Set Cmder settings here for when VSCode is launched inside Cmder.
-         rem The below causes Cmder to not rerun `%cmder_root%\config\profile.d\*.cmd` or `user_profile.cmd` scripts because Cmder already ran them.
+         rem The below causes Cmder to not rerun '%cmder_root%\config\profile.d\*.cmd' or 'user_profile.cmd' scripts because Cmder already ran them.
          set CMDER_CONFIGURED=2
      ) else (
          rem Set Cmder settings here for when VSCode is launched from outside Cmder.
-         rem Do NOT add optional Unix tools to the path the same as `init.bat /nix_tools=0`
+         rem Do NOT add optional Unix tools to the path the same as 'init.bat /nix_tools=0'
          set nix_tools=0
-         rem Enable Cmder `fast_init` same as `init.bat /f`
+         rem Enable Cmder `fast_init` same as 'init.bat /f'
          set fast_init=1
 
-         rem Enable Cmder User config same as `Cmder.exe /c c:\Users\%USERNAME%\.cmder"
+         rem Enable Cmder User config same as 'Cmder.exe /c c:\Users\%USERNAME%\.cmder'
+         rem NOTE: This is non-default config and results in a non-portable config.
+         rem       This is for example purposes only and should only be done if you understand WHY this is done!
          set cmder_user_bin=c:\Users\%USERNAME%\.cmder\bin
          set cmder_user_config=c:\Users\%USERNAME%\.cmder\config
      )
