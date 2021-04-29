@@ -219,6 +219,20 @@ Which outputs:
 Settings 'terminate_autoanswer' set to '1'
 ```
 
+_– If getting `ERROR: Setting 'terminate_autoanswer' not found.` message: –_
+
+**Method 3:** Enter the following into your Cmder shell:
+
+```shell
+clink set cmd.auto_answer 1
+```
+
+Which outputs:
+
+```
+Setting 'cmd.auto_answer' set to 'answer_yes'
+```
+
 **👉 Note:** Restart Cmder session to take effect.
 
 **Source:** @[edmundo096](https://github.com/edmundo096)   
