@@ -6,7 +6,8 @@ To run Cmder as the VS Code terminal, you may follow these steps:
 3. Click `Edit in settings.json`
 4. Append or modify the following into your configuration file:
 
-   _Note: Please make sure that `CMDER_ROOT` is [configured](Setting-up-Environment-Variables) under your Windows Paths, you can also substitute it with the path to your cmder installation. The below config produces a default Cmder terminal using `Cmd.exe` shell as if you launched `Cmder.exe`. The `terminal.integrated.env.windows` are only valid with `Cmd.exe` based shells and will have no effect if using Powershell or Bash._
+   _Note: Please make sure that `CMDER_ROOT` is [configured](Setting-up-Environment-Variables) under your Windows Paths, you can also substitute it with the path to your cmder installation. The below config produces a default Cmder terminal using `Cmd.exe` shell as if you launched `Cmder.exe`. The `terminal.integrated.env.windows` are only valid with `Cmd.exe` based shells and will have no effect if using Powershell or Bash._ You need to modify
+`windows` to `linux` or `osx` based on your operating system.
 
    ```json
    "terminal.integrated.profiles.windows": {
