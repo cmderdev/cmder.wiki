@@ -6,6 +6,7 @@
 - [Customization](Customization)
 - [Cmder vs. ConEmu](Cmder-vs.-ConEmu)
 - [Troubleshooting](Cmder-troubleshooting)
+- [Upgrading](Upgrading)
 
 #### SSH Configuration
 - [Enabling back DSA keys](Enabling-back-DSA-keys)
