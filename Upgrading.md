@@ -1,5 +1,3 @@
-## Upgrading
-
 The process of upgrading Cmder depends on the version/build you are currently running.
 
 If you have a `[cmder_root]/config/user[-|_]conemu.xml`, you are running a newer version of Cmder, follow the below process:
