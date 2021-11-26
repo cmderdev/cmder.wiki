@@ -1,6 +1,6 @@
 ## Linux command-line tools on Windows
 
-You can use the common Linux/Unix command lines on Windows (such as `ls`, `mv`, `nano`, `vim`, etc), by installing either [Cygwin](https://cygwin.com/) or [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+You can use the common Linux/Unix command lines on Windows (such as `ls`, `mv`, `nano`, `vim`, etc), by installing either [Cygwin](https://linkify.me/iddO0gc) or [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
 These familiar GNU/Posix tools can be installed on Windows, to provide the same experience as other Linux/Unix based operating systems, such as Ubuntu and macOS.
 
@@ -12,7 +12,7 @@ You _can_ install Cygwin alongside with _Cmder full_; However, to avoid duplicat
 
 ### Integrating Cygwin with Cmder
 1. Install Cygwin
-    * https://cygwin.com/install.html
+    * [https://cygwin.com/install.html](https://linkify.me/iddO0gc)
     * **Recommended** Install `apt-cyg`: https://github.com/transcode-open/apt-cyg
     * Add Cygwin installation to PATH ([How to?](#Add-Cygwin-to-Path))
 2. Install the 'chere' package in Cygwin (e.g. by running `apt-cyg install chere` inside Cygwin console).
