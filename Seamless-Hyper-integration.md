@@ -1,6 +1,6 @@
 ## Introduction
 
-[Hyper](https://hyper.is/) is a new type of terminal emulator, built with web-technologies such as [xterm.js](https://xtermjs.org/) and [Electron](https://electronjs.org/).
+[Hyper](https://linkify.me/UyRIFUP) is a new type of terminal emulator, built with web-technologies such as [xterm.js](https://xtermjs.org/) and [Electron](https://electronjs.org/).
 
 Hyper has a range of [awesome plugins](https://github.com/bnb/awesome-hyper) and can be used as an alternative to _ConEmu_ as the terminal emulator.
 
@@ -16,7 +16,7 @@ Hyper has a range of [awesome plugins](https://github.com/bnb/awesome-hyper) and
 
 To run Cmder with Hyper instead of ConEmu, follow these steps:
 
-1. Download and install the latest version of Hyper for Windows:  [download page](https://hyper.is/#installation)
+1. Download and install the latest version of Hyper for Windows:  [download page](https://linkify.me/UyRIFUP)
 
 2. Follow the instructions in [this page](Setting-up-Environment-Variables) to set-up the `%CMDER_ROOT%` environmental variable  
    <sup>**✍ Tip:** If you already have a working environment variable, skip this step</sup>
