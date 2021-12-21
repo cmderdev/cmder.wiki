@@ -1,6 +1,6 @@
 ## Introduction
 
-[Hyper](https://hyper.is/) is a new type of terminal emulator, built with web-technologies such as [xterm.js](https://xtermjs.org/) and [Electron](https://electronjs.org/).
+[Hyper](https://linkify.me/Zwll6yb) is a new type of terminal emulator, built with web-technologies such as [xterm.js](https://xtermjs.org/) and [Electron](https://electronjs.org/).
 
 Hyper has a range of [awesome plugins](https://github.com/bnb/awesome-hyper) and can be used as an alternative to _ConEmu_ as the terminal emulator.
 
