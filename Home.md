@@ -26,8 +26,17 @@ In this Wiki, you'll find resources to better use Cmder, and configure it to you
    ```shell
    choco install cmder
    ```
-
    You may ask @[dtgm](https://chocolatey.org/profiles/dtgm) over Chocolatey to provide recent updates.
+
+
+- Here's an unofficial way to install Cmder with [Scoop](https://github.com/ScoopInstaller/Scoop):  
+   ```shell
+   scoop install cmder
+   ```
+   alternatively, you can install the Cmder full (which includes Git):
+   ```shell
+   scoop install cmder-full
+   ```
 
 - There is now an **Windows Installer for Cmder** created by @[mikecentola](https://github.com/mikecentola) here:  
    ```
