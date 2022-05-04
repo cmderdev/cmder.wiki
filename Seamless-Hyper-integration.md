@@ -16,7 +16,7 @@ Hyper has a range of [awesome plugins](https://github.com/bnb/awesome-hyper) and
 
 To run Cmder with Hyper instead of ConEmu, follow these steps:
 
-1. Download and install the latest version of Hyper for Windows:  [download page](https://linkify.me/Zwll6yb)
+1. Download and install the latest version of Hyper for Windows:  [download page](https://hyper.is/#installation)
 
 2. Follow the instructions in [this page](Setting-up-Environment-Variables) to set-up the `%CMDER_ROOT%` environmental variable  
    <sup>**✍ Tip:** If you already have a working environment variable, skip this step</sup>
