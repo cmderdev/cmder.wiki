@@ -53,9 +53,15 @@ cmder_shell.bat
 
 3. Assuming that you have followed the [`%PATH%` instructions](https://github.com/cmderdev/cmder/wiki/Setting-up-Environment-Variables#3-adding-to-path) correctly, every time you open the `CMD.EXE`, you'll have the Cmder shell in your terminal.
 
+**⚠ Word of caution** (originally from https://github.com/cmderdev/cmder/issues/2650#issuecomment-1016459184)
+
+> Setting up AutoRun like that will slow down every CMD invocation (even the many background ones that don't show any window), and can potentially interfere with OS or app internal invocations of CMD that aren't expecting Cmder to do so much work. The script could also potentially cause things like installing OS updates to malfunction.
+
+> Something to keep it in mind in case you ever notice strange glitches in the future (or various operations being slower than normal) -- removing the script from AutoRun can be a good troubleshooting step whenever strange things are afoot on the computer.
+
 &nbsp;
 
---
+-----
 
 &nbsp;
 
