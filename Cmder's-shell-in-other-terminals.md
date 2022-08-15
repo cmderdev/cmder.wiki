@@ -3,10 +3,17 @@ You can start Cmder's shell in other terminals.
 
 1. Create a `cmder_shell.bat` file with the following content:
    ```batch
-   @if "%cmder_init%" == "1" (goto :eof) else (set cmder_init=1)
-   @pushd %CMDER_ROOT%
-   @call "%CMDER_ROOT%\vendor\init.bat" /f
-   @popd
+   @echo off
+   
+   if "%cmder_init%" == "1" (
+     "%CMDER_ROOT%\vendor\clink\clink.bat" inject -q --profile "%CMDER_ROOT%\config" --scripts "%CMDER_ROOT%\vendor"
+   ) else (
+     set cmder_init=1
+   )
+   
+   pushd %CMDER_ROOT%
+   call "%CMDER_ROOT%\vendor\init.bat" /f
+   popd
    ```
 
 2. Save it in your Cmder installation folder:  
@@ -27,6 +34,8 @@ You can start Cmder's shell in other terminals.
    colortool -b OneHalfDark
    ```
 
+6. _Optional_ Install the **[agave](https://github.com/blobject/agave)**, or your custom monospace font, and set it as the default font for Cmd.exe
+
    **Demo:**
    
    <img width="498" alt="cmder_shell_in_cmd exe" src="https://user-images.githubusercontent.com/4673812/54700720-cec11680-4b48-11e9-8077-6f76e02a40df.png">
@@ -43,3 +52,73 @@ cmder_shell.bat
 ```
 
 3. Assuming that you have followed the [`%PATH%` instructions](https://github.com/cmderdev/cmder/wiki/Setting-up-Environment-Variables#3-adding-to-path) correctly, every time you open the `CMD.EXE`, you'll have the Cmder shell in your terminal.
+
+&nbsp;
+
+--
+
+&nbsp;
+
+### Registry tweaks
+Here's the full registry tweaks.  You can save this in a 📁 `Console.reg` file using your text editor (e.g. Notepad), then double click it to install.
+
+Modify it to your needs before installations.  
+- **Documentation:** https://docs.microsoft.com/en-us/windows-server/administration/windows-console-changes  
+- **Reference:** https://superuser.com/a/954426  
+
+```ini
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Console]
+"ForceV2"=dword:00000001 ; 1 for new console features
+"CtrlKeyShortcutsDisabled"=dword:00000000 ; 0 to enable new key shortcuts
+"VirtualTerminalLevel"=dword:00000001 ; 1 to enable VT100 colors
+"FilterOnPaste"=dword:00000001 ; 1 to enable new paste behavior
+"FontSize"=dword:00100000
+"CursorSize"=dword:00000019
+"CursorColor"=dword:ffffffff
+"DefaultBackground"=dword:ffffffff
+"DefaultForeground"=dword:ffffffff
+"EnableColorSelection"=dword:00000000
+"ExtendedEditKeyCustom"=dword:00000000
+"FullScreen"=dword:00000000
+"HistoryBufferSize"=dword:00000032
+"HistoryNoDup"=dword:00000000
+"InsertMode"=dword:00000001
+"LineSelection"=dword:00000001
+"LineWrap"=dword:00000001
+"LoadConIme"=dword:00000001
+"NumberOfHistoryBuffers"=dword:00000004
+"PopupColors"=dword:000000f5
+"ScreenColors"=dword:00000007
+"ScrollScale"=dword:00000001
+"TerminalScrolling"=dword:00000000
+"TrimLeadingZeros"=dword:00000000
+"WordDelimiters"=dword:00000000
+"ExtendedEditKey"=dword:00000000
+"FaceName"="Consolas"
+"FontFamily"=dword:00000036
+"FontWeight"=dword:00000190
+"QuickEdit"=dword:00000000
+"ScreenBufferSize"=dword:012c0050
+"WindowAlpha"=dword:000000fc
+"WindowSize"=dword:00190050
+"CurrentPage"=dword:00000000
+; OneHalf color scheme
+"ColorTable00"=dword:00332c27
+"ColorTable01"=dword:00efaf61
+"ColorTable02"=dword:0079c398
+"ColorTable03"=dword:00c1b556
+"ColorTable04"=dword:00756cdf
+"ColorTable05"=dword:00dd77c5
+"ColorTable06"=dword:007ac0e4
+"ColorTable07"=dword:00e4dfdb
+"ColorTable08"=dword:0074635a
+"ColorTable09"=dword:00efaf61
+"ColorTable10"=dword:0079c398
+"ColorTable11"=dword:00c1b556
+"ColorTable12"=dword:00756cdf
+"ColorTable13"=dword:00dd77c5
+"ColorTable14"=dword:007ac0e4
+"ColorTable15"=dword:00e4dfdb
+```
