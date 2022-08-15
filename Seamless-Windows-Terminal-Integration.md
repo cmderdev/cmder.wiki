@@ -24,15 +24,16 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 
 4. Navigate to `profiles` and add the following item to the `list` attribute. You can place it at the top if you want cmder to be the first item in the dropdown selection window.
 
-      ```javascript
-          {
+    ```javascript
+            {
                 "guid": "{00000000-0000-0000-ba54-000000000132}",
-                "name": "Cmder", // You can give a custom name here
-                "commandline": "cmd.exe /k %cmder_root%/vendor/init.bat",
+                "commandline": "cmd.exe /k \"%cmder_root%/vendor/init.bat\"",
                 "icon": "%cmder_root%/icons/cmder.ico",
+                "name": "Cmder", // You can give a custom name here
+                "closeOnExit": "graceful",
                 "hidden": false
-          },
-      ```
+            },
+    ```
 
     **👉 Note:** Make sure to [define the environment variable](Setting-up-Environment-Variables) before using the `%CMDER_ROOT%` portion.  
     <!-- <sup>**✍ Tip:** You may instead substitute `%cmder_root%` with the path to your Cmder installation directory, e.g. `C:\apps\cmder`.  However, this is not recommended as the optimal method.</sup> -->
@@ -51,9 +52,9 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
       ```javascript
           {     
                 "guid": "{00000000-0000-0000-ba54-000000000132}",
-                "name": "Cmder",
-                "commandline": "cmd.exe /k %cmder_root%/vendor/init.bat",
+                "commandline": "cmd.exe /k \"%cmder_root%/vendor/init.bat\"",
                 "startingDirectory": "E:/Codes/", // Specify your directory of choice
+                "name": "Cmder",
                 "icon": "%cmder_root%/icons/cmder.ico",
                 "hidden": false
           },
@@ -93,14 +94,15 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
       After that, modify the Cmder profile with `"colorScheme": "Monokai Cmder",` like this:
 
       ```javascript
-          {     
-                "guid": "{00000000-0000-0000-ba54-000000000132}",
-                "name": "Cmder",
-                "commandline": "cmd.exe /k %cmder_root%/vendor/init.bat",
-                "icon": "%cmder_root%/icons/cmder.ico",
-                "colorScheme": "Monokai Cmder", // Set the color scheme to "Monokai Cmder"
-                "hidden": false
-          },
+        {
+            "guid": "{00000000-0000-0000-ba54-000000000132}",
+            "commandline": "cmd.exe /k \"%cmder_root%/vendor/init.bat\"",
+            "colorScheme": "Monokai Cmder", // Set the color scheme to "Monokai Cmder"
+            "icon": "%cmder_root%/icons/cmder.ico",
+            "name": "Cmder",
+            "closeOnExit": "graceful",
+            "hidden": false
+        },
       ```
 
       #### Monokar Cmder on Windows Terminal
