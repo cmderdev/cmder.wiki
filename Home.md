@@ -1,6 +1,6 @@
 ### What is Cmder?
-<img src="https://raw.githubusercontent.com/cmderdev/cmder/master/icons/icon_48.png" width=16 height=16 valign=center />
-Cmder -- pronounced “Commander” -- is a pre-configured software package that provides you with an awesome terminal emulator, and best shell you'll ever have on Windows.
+<img src="https://raw.githubusercontent.com/cmderdev/cmder/master/icons/icon_48.png" width=16 height=16 valign=middle />
+Cmder — pronounced “Commander” — is a pre-configured software package that provides you with an awesome terminal emulator, and the best shell you'll ever have on Windows.
 
 #### With the help of the best
 Cmder builds on the powerful [ConEmu](https://conemu.github.io/) terminal emulator by excellent work of @[Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://chrisant996.github.io/clink/) to provide a _bash-like_ prompt using GNU's [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, e.g. @[daxgames](https://github.com/daxgames)) to add things like _alias_ support, and also comes with Git on the full edition.
