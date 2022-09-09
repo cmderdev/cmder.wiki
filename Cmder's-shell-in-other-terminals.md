@@ -17,7 +17,8 @@ You can start Cmder's shell in other terminals.
    ```
 
 2. Save it in your Cmder installation folder:  
-   `[cmder_root]\cmder_shell.bat`
+   `[cmder_root]\cmder_shell.bat`  
+   <sub>__Tip:__ You can save **`cmder_shell.bat`** in any other directory that is also present in the `%PATH%` environment variable.</sub>
 
 3. **Important** Add Cmder's installation path to `%PATH%`:  
    https://github.com/cmderdev/cmder/wiki/Setting-up-Environment-Variables#3-adding-to-path
