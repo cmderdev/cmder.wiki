@@ -244,10 +244,10 @@ Setting 'cmd.auto_answer' set to 'answer_yes'
 
 **TODO:** 👉 Tip! [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder-lambda-on-bash) and [cygwin](https://github.com/cmderdev/cmder/issues/1195#issuecomment-266332163)
 
-#### Batch Prompt Symbol
+#### Bash Prompt Symbol
 You can change the lambda `λ` symbol for the bash shell prompt by creating/editing the `~/.config/git/git-prompt.sh` file.  
 
-If it's empty (or non-existant) firstly open the default bash prompt file from [here](https://github.com/cmderdev/cmder/blob/master/vendor/git-prompt.sh), find the first line containing `PS1=` and copy all lines from that line to the last line containing `PS1=` you see (right before the `fi` statement).
+If it's empty (or non-existent) firstly open the default bash prompt file from [here](https://github.com/cmderdev/cmder/blob/master/vendor/git-prompt.sh), find the first line containing `PS1=` and copy all lines from that line to the last line containing `PS1=` you see (right before the `fi` statement).
 
 Then adjust the `PS1="$PS1"'λ '` line to your liking, and save it.
 
