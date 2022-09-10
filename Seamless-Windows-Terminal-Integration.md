@@ -123,10 +123,29 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
           },
       ```
 
+### Optional Steps
+
+#### Default terminal application
+
+If you're on **Windows 11**, you can set **Microsoft Terminal** as the default Terminal app on windows, so even if you type `cmd.exe` in the run menu, the new terminal app will open instead ([reference](https://devblogs.microsoft.com/commandline/windows-terminal-as-your-default-command-line-experience/)).
+
+Then, together with the **Default profile** option set to Cmder, you can get the behavior you're looking for in a more modern and safe way.
+
+1. Press <kbd>Ctrl</kbd> + <kbd>,</kbd> (Control-Comma) to access **Terminal Settings**
+2. Set the **Default terminal application** to **Windows Terminal**
+3. Click **Save**
+
+With this mechanism, you can take use of the <kbd>Win</kbd> + <kbd>X</kbd> keys to open the terminal quickly.
+
+<img src="https://user-images.githubusercontent.com/4673812/189500756-887788ae-d7e9-40b4-bd8e-98ebd2d5465e.png" width=500 />
+
 ***
 
 This guide was developed from issue [#2121](https://github.com/cmderdev/cmder/issues/2121)
 
+**More information:**
+- [Windows Terminal + Cmder = ❤️](https://medium.com/talpor/windows-terminal-cmder-%EF%B8%8F-573e6890d143)
+- [Configure Windows Terminal and Cmder](https://www.bluebill.net/windows_terminal_and_cmder.html)
 
 ### Demo
 
