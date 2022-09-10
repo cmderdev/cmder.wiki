@@ -24,19 +24,17 @@ To run Cmder shell as the VS Code terminal, follow the instructions below:
    "args": ["/K", "C:\\Cmder\\vendor\\bin\\vscode_init.cmd"]
    ```
 
-The configured values produces a default Cmder terminal using `Cmd.exe` (i.e. clink) shell, as if you launched `Cmder.exe`.
+    The configured values produces a default Cmder terminal using `Cmd.exe` (i.e. clink) shell, as if you launched `Cmder.exe`.
 
-👉 Please note the use of `cmd.exe` instead of `cmder.exe` in the `settings.json`. <sup>[More Information…](https://github.com/cmderdev/cmder/issues/1984#issue-389879839)</sup>
+    👉 Please note the use of `cmd.exe` instead of `cmder.exe` in the `settings.json`. <sup>[More Information…](https://github.com/cmderdev/cmder/issues/1984#issue-389879839)</sup>
 
-**Tip:** The `terminal.integrated.env.windows` config is only valid with Windows-based shells and will have no effect on other operating systems such as Linux and macOS, so you can safely share your VS Code config across different machines.
+    **Tip:** The `terminal.integrated.env.windows` config is only valid with Windows-based shells and will have no effect on other operating systems such as Linux and macOS, so you can safely share your VS Code config across different machines.
 
-✅ **Note the double backslashes which are required.**  Alternatively, you can use a single forward slash (`/`) instead of double slashes (`\\`)
-
-<br />
+    ✅ **Note the double backslashes which are required.**  Alternatively, you can use a single forward slash (`/`) instead of double slashes (`\\`)
 
 4. Press <kbd>Ctrl</kbd> + <kbd>`</kbd> (Control-Tilde) to open VS Code's terminal.
 
-   **👉 Note:** Cmder and VS Code both have a hotkey mapping for <kbd>Ctrl</kbd> + <kbd>`</kbd> (Control-Tilde). You need to change Cmder's mapping if you want to use VS Code's mapping. <sup>[More...](https://github.com/cmderdev/cmder/issues/1656#issuecomment-366301511)</sup>
+   **👉 Note:** Cmder and VS Code both have a hotkey mapping for <kbd>Ctrl</kbd> + <kbd>`</kbd> (Control-Tilde).  You need to change Cmder's mapping if you want to use VS Code's mapping. <sup>[More Information…](https://github.com/cmderdev/cmder/issues/1656#issuecomment-366301511)</sup>
 
 5. A generic `vscode_init_args.cmd` is created in one of the paths below on the first run of `vscode_init.cmd` if it does not already exist.  (assuming a recent version of Cmder)
 
