@@ -126,3 +126,15 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 ***
 
 This guide was developed from issue [#2121](https://github.com/cmderdev/cmder/issues/2121)
+
+
+### Demo
+
+#### Windows Terminal Cmder
+
+<img src="https://user-images.githubusercontent.com/7318053/121807693-3c265980-cc23-11eb-8526-2e65644a1ef3.png" width="800" />
+
+
+#### Default Cmder (with ConEmu)
+
+<img src="https://user-images.githubusercontent.com/7318053/121807815-bfe04600-cc23-11eb-9b4a-ffb51ccd20fd.png" width="800" />
