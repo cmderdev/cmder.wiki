@@ -123,6 +123,27 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
           },
       ```
 
+6. **Configure the prompt colors:**  In order to change the prompt colors, modify the following file:
+    ```
+    %cmder_root%\config\cmder_prompt_config.lua
+    ```
+    ```lua
+    uah_color = "\x1b[1;33;49m" -- Green = uah = [user]@[hostname]
+    cwd_color = "\x1b[1;32;49m" -- Yellow cwd = Current Working Directory
+    lamb_color = "\x1b[1;30;49m" -- Light Grey = Lambda Color
+    clean_color = "\x1b[1;37;49m"
+    dirty_color = "\x1b[33;3m"
+    conflict_color = "\x1b[31;1m"
+    unknown_color = "\x1b[37;1m" -- White = No VCS Status Branch Color
+    ```
+
+    For more customizations, please see [Customization](Customization).
+
+    **👉 Note:**  The default prompt colors might produce an ugly black background in your acrylic theme, such as below:  
+    This is due to use of **[SGR40](https://github.com/cmderdev/cmder/issues/2516#issuecomment-888613458)** color code instead of **SGR49** in the above provided config.  Using the values provided above will _fix_ the issue.
+
+    <img src="https://i.redd.it/wswsqbf0gmo71.jpg" width=600 />
+
 ### Optional Steps
 
 #### Default terminal application
