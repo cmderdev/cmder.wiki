@@ -28,7 +28,7 @@ You can start Cmder's shell in other terminals.
    <img width="416" alt="cmd-cmder" src="https://user-images.githubusercontent.com/4673812/54699710-c8319f80-4b46-11e9-913e-913951bad349.png">
 
 5. _Optional_ Install **OneHalfDark** color scheme:
-   1. Install Microsoft's [`ColorTool.exe`](https://github.com/microsoft/terminal/tree/master/src/tools/ColorTool#installing) from [here](https://github.com/microsoft/terminal/releases/download/1904.29002/ColorTool.zip)
+   1. Install Microsoft's [`ColorTool.exe`](https://yip.su/2AaWF7) from [here](https://yip.su/2AaWF7)
    2. Download [OneHalfDark.itermcolors](https://raw.githubusercontent.com/microsoft/terminal/main/src/tools/ColorTool/schemes/OneHalfDark.itermcolors)
    3. Read this [guide](https://devblogs.microsoft.com/commandline/introducing-the-windows-console-colortool/) to apply the color scheme, for example:
    ```batch
