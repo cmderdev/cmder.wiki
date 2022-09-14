@@ -12,7 +12,7 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
 
 ## Instructions
 
-1. Download and install [Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)/9n0dx20hk701)  
+1. Download and install [Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)
 
 _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 
