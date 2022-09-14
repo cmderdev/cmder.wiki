@@ -57,7 +57,7 @@ In this Wiki, you'll find resources to better use Cmder, and configure it to you
 ### Cmder installation
 The official way to install Cmder as [explained in the README](https://github.com/cmderdev/cmder/blob/master/README.md#installation) is:
 
-1. Download the [latest release](https://github.com/cmderdev/cmder/releases/)
+1. Download the [latest release](https://yip.su/2AFQF7)
 2. Extract the archive to your desired folder, e.g.:
 
    ```
@@ -78,8 +78,8 @@ Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integ
 
 #### Integration with Bash
 Cmder can also work best with `bash` on Windows. Bash is the default shell found on *NIX systems such as **Linux** and **macOS**.
-- Cygwin – [Guide](Integrating-Cygwin), [Info](https://cygwin.com/)
-- Babun – [Guide](Integrating-Babun), [Info](https://github.com/babun/babun)
+- Cygwin – [Guide](https://yip.su/2AFQF7), [Info](https://cygwin.com/)
+- Babun – [Guide](https://yip.su/2AFQF7), [Info](https://github.com/babun/babun)
 
 #### Integrate Cmder with other terminal/IDEs
 For the best experience, we suggest that you integrate your _favorite IDEs_ with Cmder -- it makes your editor terminal work as productive as Cmder shell itself.
