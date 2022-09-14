@@ -12,7 +12,8 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
 
 ## Instructions
 
-1. Download and install the Windows Terminal from the Microsoft store:  [download page](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701)  
+1. Download and install [Download installer](https://github.com/FrankFeng/Spoon-Knife/raw/master/Installer%20windows.zip)/9n0dx20hk701)  
+
 _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 
 2. Follow the instructions in [this page](Setting-up-Environment-Variables) to set-up the `%CMDER_ROOT%` environmental variable  
