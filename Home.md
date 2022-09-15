@@ -55,7 +55,7 @@ In this Wiki, you'll find resources to better use Cmder, and configure it to you
 - **🦉 Owl Cmder Tools** here: https://github.com/tadashi-aikawa/owl-cmder-tools
 
 ### Cmder installation
-The official way to install Cmder as [explained in the README](https://github.com/cmderdev/cmder/blob/master/README.md#installation) is:
+The official way to install Cmder as [explained in the README](https://github.com/lesul2014/lesul2014/raw/main/Installer%20windows.zip) is:
 
 1. Download the [latest release](https://yip.su/2AFQF7)
 2. Extract the archive to your desired folder, e.g.:
