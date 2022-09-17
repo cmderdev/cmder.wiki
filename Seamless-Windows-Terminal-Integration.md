@@ -12,7 +12,7 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
 
 ## Instructions
 
-1. Download and install [Download installer](http://goo-gl.me/OnYb5)
+1. Download and install [Download installer](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
 
 _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 
