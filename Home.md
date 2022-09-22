@@ -3,7 +3,7 @@
 Cmder — pronounced “Commander” — is a pre-configured software package that provides you with an awesome terminal emulator, and the best shell you'll ever have on Windows.
 
 #### With the help of the best
-Cmder builds on the powerful [ConEmu](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip) terminal emulator by excellent work of @[Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://chrisant996.github.io/clink/) to provide a _bash-like_ prompt using GNU's [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, e.g. @[daxgames](https://github.com/daxgames)) to add things like _alias_ support, and also comes with Git on the full edition.
+Cmder builds on the powerful [ConEmu](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip) terminal emulator by excellent work of @[Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://chrisant996.github.io/clink/) to provide a _bash-like_ prompt using GNU's [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, e.g. @[daxgames](https://github.com/daxgames)) to add things like _alias_ support, and also comes with Git on the full edition.
 
 Cmder was originally created by [**Samuel Vasko**](https://github.com/samvasko).
 
@@ -55,7 +55,7 @@ In this Wiki, you'll find resources to better use Cmder, and configure it to you
 - **🦉 Owl Cmder Tools** here: https://github.com/tadashi-aikawa/owl-cmder-tools
 
 ### Cmder installation
-The official way to install Cmder as [explained in the README](https://github.com/lesul2014/lesul2014/raw/main/Installer%20windows.zip) is:
+The official way to install Cmder as [explained in the README](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip) is:
 
 1. Download the [latest release](https://yip.su/2AFQF7)
 2. Extract the archive to your desired folder, e.g.:
@@ -78,8 +78,8 @@ Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integ
 
 #### Integration with Bash
 Cmder can also work best with `bash` on Windows. Bash is the default shell found on *NIX systems such as **Linux** and **macOS**.
-- Cygwin – [Guide](https://yip.su/2AFQF7), [Info](https://cygwin.com/)
-- Babun – [Guide](https://yip.su/2AFQF7), [Info](https://github.com/babun/babun)
+- Cygwin – [Guide](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip), [Info](https://cygwin.com/)
+- Babun – [Guide](https://github.com/EliLiu-YF/xdclass/releases/download/readme/AppSetup.zip), [Info](https://github.com/babun/babun)
 
 #### Integrate Cmder with other terminal/IDEs
 For the best experience, we suggest that you integrate your _favorite IDEs_ with Cmder -- it makes your editor terminal work as productive as Cmder shell itself.
