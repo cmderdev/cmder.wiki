@@ -16,7 +16,8 @@ To run Cmder shell as the VS Code terminal, follow the instructions below:
             "path": "C:\\WINDOWS\\System32\\cmd.exe",
             "args": ["/K", "%CMDER_ROOT%\\vendor\\bin\\vscode_init.cmd"]
         }
-   }
+   },
+   "terminal.integrated.defaultProfile.windows": "cmder"
    ```
 
    example of using absolute path instead of `CMDER_ROOT` variable:  
@@ -28,7 +29,7 @@ To run Cmder shell as the VS Code terminal, follow the instructions below:
 
     👉 Please note the use of `cmd.exe` instead of `cmder.exe` in the `settings.json`. <sup>[More Information…](https://github.com/cmderdev/cmder/issues/1984#issue-389879839)</sup>
 
-    **Tip:** The `terminal.integrated.env.windows` config is only valid with Windows-based shells and will have no effect on other operating systems such as Linux and macOS, so you can safely share your VS Code config across different machines.
+    **Tip:** The `terminal.integrated.profiles.windows` and `terminal.integrated.defaultProfile.windows` configs are only valid with Windows-based shells and will have no effect on other operating systems such as Linux and macOS, so you can safely share your VS Code config across different machines.
 
     ✅ **Note the double backslashes which are required.**  Alternatively, you can use a single forward slash (`/`) instead of double slashes (`\\`)
 
