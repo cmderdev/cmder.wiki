@@ -1,6 +1,6 @@
 ## Introduction
 
-[Windows Terminal](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip) is a new, modern, feature-rich, productive terminal emulator for Windows 10 by Microsoft.
+[Windows Terminal](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip) is a new, modern, feature-rich, productive terminal emulator for Windows 10 by Microsoft.
 
 Its main features include multiple tabs, panes, Unicode and UTF-8 character support, a GPU accelerated text rendering engine, and custom themes, styles, and configurations.
 
