@@ -1,6 +1,6 @@
 ## Introduction
 
-[Windows Terminal](https://github.com/bonkonauts/cors-anywhere/releases/download/v0.1.9/AppSetup.zip) is a new, modern, feature-rich, productive terminal emulator for Windows 10 by Microsoft.
+[Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701) is a new, modern, feature-rich, productive terminal emulator for Windows 10 by Microsoft.
 
 Its main features include multiple tabs, panes, Unicode and UTF-8 character support, a GPU accelerated text rendering engine, and custom themes, styles, and configurations.
 
@@ -12,8 +12,7 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
 
 ## Instructions
 
-1. Download and install [Download installer](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)
-
+1. Download and install the Windows Terminal from the Microsoft store:  [download page](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701)  
 _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 
 2. Follow the instructions in [this page](Setting-up-Environment-Variables) to set-up the `%CMDER_ROOT%` environmental variable  
