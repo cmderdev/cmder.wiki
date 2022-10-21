@@ -3,18 +3,18 @@
 Cmder — pronounced “Commander” — is a pre-configured software package that provides you with an awesome terminal emulator, and the best shell you'll ever have on Windows.
 
 #### With the help of the best
-Cmder builds on the powerful [ConEmu](https://conemu.github.io/) terminal emulator by the excellent work of @[Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://chrisant996.github.io/clink/) to provide a _bash-like_ prompt using GNU's [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, e.g. @[daxgames](https://github.com/daxgames)) to add things like _alias_ support, and also comes with Git on the full edition.
+Cmder builds on the powerful [ConEmu](https://conemu.github.io/) terminal emulator by the excellent work of [@Maximus5](https://github.com/Maximus5) to provide the best terminal experience on Windows, it uses the amazing [Clink](https://chrisant996.github.io/clink/) to provide a _bash-like_ prompt using GNU's [readline](https://en.wikipedia.org/wiki/GNU_Readline), and adds a bit of _batch sugar_ (mostly developed by our outstanding developers, e.g. [@daxgames](https://github.com/daxgames)) to add things like _alias_ support, and also comes with Git on the full edition.
 
 Cmder was originally created by [**Samuel Vasko**](https://github.com/samvasko).
 
-Currently, @[Stanzilla](https://github.com/Stanzilla) and @[MartiUK](https://github.com/MartiUK) are maintaining Cmder.  You can also help by _sharing your contribution to the source code_, _reporting bugs_ and _help write this wiki_.
+Currently, [@Stanzilla](https://github.com/Stanzilla) and [@MartiUK](https://github.com/MartiUK) are maintaining Cmder.  You can also help by _sharing your contribution to the source code_, _reporting bugs_ and _help write this wiki_.
 
 In this Wiki, you'll find resources to better use Cmder, and configure it to your needs.
 
 ⚡ **Did you know that...**  
 - You can change the color and symbol in your prompt? [Click here!](Customization#prompt)
 - You can launch Cmder's shell from any terminal? [Click here!](Cmder's-shell-in-other-terminals)
-- Cmder can run in VS Code and Hyper? [Click here!](#cmder-integration)
+- Cmder can run in VS Code and Windows Terminal? [Click here!](#cmder-integration)
 
 ### Cmder on other media
 - You may check out our [official Cmder subreddit](http://www.reddit.com/r/cmder) on Reddit.
@@ -49,6 +49,8 @@ In this Wiki, you'll find resources to better use Cmder, and configure it to you
 
 - Moreover, you can check our great **unofficial** forks such as Shark ([kenjio/shark](https://github.com/kenijo/shark)) which is a bit _outdated_ but adds more functionality such as an _Installer_ and [Cygwin](https://cygwin.com/)/[Babun](https://babun.github.io/) support right out the box.
 
+- Cmder is [being used](https://github.com/leokhoa/laragon/tree/master/bin/cmder) as the integrated Terminal in [**Laragon**](https://laragon.org/), a portable web development platform with support for PHP, Node.js, and many more!
+
 - **Powerline prompt** for Cmder is available here: https://github.com/AmrEldib/cmder-powerline-prompt  
   Here's a demo of the cool shell prompt: [📷 Screenshot](https://raw.githubusercontent.com/AmrEldib/cmder-powerline-prompt/master/screenshot.png)
 
@@ -72,12 +74,12 @@ The official way to install Cmder as [explained in the README](https://github.co
 4. Run `Cmder.exe`
 
 ### Cmder integration
-While Cmder comes with _ConEmu_ as the default console emulator, it can in fact work with many of the other terminals, such as ⚡ Hyper, VS Code, and even ConsoleZ.  
+While Cmder comes with _ConEmu_ as the default console emulator, it can in fact work with many of the other terminals, such as Windows Terminal, VS Code, ⚡ Hyper, and even ConsoleZ.  
 
-Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integration with external software (you may open a new issue if you have any question).
+Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integration with external software (you may open a new issue if you have any questions).
 
 #### Integration with Bash
-Cmder can also work best with `bash` on Windows. Bash is the default shell found on *NIX systems such as **Linux** and **macOS**.
+Cmder can also work best with `bash` on Windows. Bash is the default shell found on *NIX systems such as **Linux** and formerly on **macOS**.
 - Cygwin – [Guide](Integrating-Cygwin), [Info](https://cygwin.com/)
 - Babun – [Guide](Integrating-Babun), [Info](https://github.com/babun/babun)
 
