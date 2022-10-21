@@ -22,14 +22,14 @@ In this Wiki, you'll find resources to better use Cmder, and configure it to you
 - […add more?](./Home/_edit)
 
 ### Cmder unofficial improvements
-- Here's an unofficial way to install [🍫 Cmder from Chocolatey](https://chocolatey.org/packages/Cmder):  
+- Here's an unofficial way to install with [🍫 Chocolatey](https://chocolatey.org/packages/Cmder):  
    ```shell
    choco install cmder
    ```
    You may ask @[dtgm](https://chocolatey.org/profiles/dtgm) over Chocolatey to provide recent updates.
 
 
-- Here's an unofficial way to install Cmder with [Scoop](https://github.com/ScoopInstaller/Scoop):  
+- Here's an unofficial way to install Cmder with [🍨 Scoop](https://github.com/ScoopInstaller/Scoop):  
    ```shell
    scoop install cmder
    ```
