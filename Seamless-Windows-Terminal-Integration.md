@@ -2,7 +2,7 @@
 
 [Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701) is a new, modern, feature-rich, productive terminal emulator for Windows 10 by Microsoft.
 
-Its main features include multiple tabs, panes, Unicode and UTF-8 character support, a GPU accelerated text rendering engine, and custom themes, styles, and configurations.
+The main features include multiple tabs, panes, Unicode and UTF-8 character support, a GPU-accelerated text rendering engine, and custom themes, styles, and configurations.
 
 **Here's a demo of Windows Terminal with Cmder:**
 
@@ -15,14 +15,14 @@ Its main features include multiple tabs, panes, Unicode and UTF-8 character supp
 1. Download and install the Windows Terminal from the Microsoft store:  [download page](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701)  
 _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 
-2. Follow the instructions in [this page](Setting-up-Environment-Variables) to set-up the `%CMDER_ROOT%` environmental variable  
+2. Follow the instructions in [this page](Setting-up-Environment-Variables) to set up the `%CMDER_ROOT%` environmental variable  
    <sup>**✍ Tip:** If you already have a working environment variable, skip this step</sup>
 
 3. Open **Windows Terminal**, then press <kbd>Ctrl + ,</kbd> (Control-Comma) to open the Settings file (`settings.json`).  
 
-   The settings file will be opened for edit with your default text editor program.
+   The settings file will be opened in your default text editor program for editing.
 
-4. Navigate to `profiles` and add the following item to the `list` attribute. You can place it at the top if you want cmder to be the first item in the dropdown selection window.
+4. Navigate to `profiles` and add the following item to the `list` attribute. You can place it at the top if you want Cmder to be the first item in the dropdown selection window.
 
     ```javascript
             {
@@ -39,7 +39,7 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
     <!-- <sup>**✍ Tip:** You may instead substitute `%cmder_root%` with the path to your Cmder installation directory, e.g. `C:\apps\cmder`.  However, this is not recommended as the optimal method.</sup> -->
 
 5. Additional configuration
-    * You can make cmder the default shell-environment/profile by changing the `defaultProfile` attribute in the settings file to the name of cmder's profile (i.e. 'cmder`) in the settings file.  For example, if the `name` of the cmder profile is `cmder`, change `defaultProfile` value to:
+    * You can make Cmder the default shell-environment/profile by changing the `defaultProfile` attribute in the settings file to the name of Cmder's profile (i.e. `cmder`) in the settings file.  For example, if the `name` of the Cmder profile is `cmder`, change `defaultProfile` value to:
 
       ```javascript
         "defaultProfile": "cmder",
@@ -47,7 +47,7 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 
     &nbsp;
 
-    * You can specify a starting directory.  The default starting directory is `C:\Users\username\`. If you can want to change it, make the following changes:
+    * You can specify a starting directory.  The default starting directory is `C:\Users\username\`, i.e. the home directory. If you can want to change it, make the following changes:
 
       ```javascript
           {     
@@ -105,7 +105,7 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
         },
       ```
 
-      #### Monokar Cmder on Windows Terminal
+      #### Monokai Cmder on Windows Terminal
       <img src="https://user-images.githubusercontent.com/4673812/92968014-8cec0480-f48f-11ea-84dc-e839d150a511.png" width="398" height="263" />
 
     &nbsp;
@@ -139,8 +139,8 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 
     For more customizations, please see [Customization](Customization).
 
-    **👉 Note:**  The default prompt colors might produce an ugly black background in your acrylic theme, such as below:  
-    This is due to use of **[SGR40](https://github.com/cmderdev/cmder/issues/2516#issuecomment-888613458)** color code instead of **SGR49** in the above provided config.  Using the values provided above will _fix_ the issue.
+    **👉 Note:**  The previous default prompt colors might produce an ugly black background in your acrylic theme, such as below:  
+    This was due to use of **[SGR40](https://github.com/cmderdev/cmder/issues/2516#issuecomment-888613458)** color code instead of **SGR49** as in the provided config above.  Using the values provided above will _fix_ the issue.
 
     <img src="https://i.redd.it/wswsqbf0gmo71.jpg" width=600 />
 
@@ -150,7 +150,7 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 
 If you're on **Windows 11**, you can set **Microsoft Terminal** as the default Terminal app on windows, so even if you type `cmd.exe` in the run menu, the new terminal app will open instead ([reference](https://devblogs.microsoft.com/commandline/windows-terminal-as-your-default-command-line-experience/)).
 
-Then, together with the **Default profile** option set to Cmder, you can get the behavior you're looking for in a more modern and safe way.
+Then, together with the **Default profile** option set to Cmder, you can get the option to launch **Cmder** instead of Command Prompt in a more modern and safe way.
 
 1. Press <kbd>Ctrl</kbd> + <kbd>,</kbd> (Control-Comma) to access **Terminal Settings**
 2. Set the **Default terminal application** to **Windows Terminal**
@@ -162,7 +162,7 @@ With this mechanism, you can take use of the <kbd>Win</kbd> + <kbd>X</kbd> keys 
 
 ***
 
-This guide was developed from issue [#2121](https://github.com/cmderdev/cmder/issues/2121)
+This guide was developed initially from issue [#2121](https://github.com/cmderdev/cmder/issues/2121)
 
 **More information:**
 - [Windows Terminal + Cmder = ❤️](https://medium.com/talpor/windows-terminal-cmder-%EF%B8%8F-573e6890d143)
