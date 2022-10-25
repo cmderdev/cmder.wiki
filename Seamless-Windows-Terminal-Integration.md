@@ -18,7 +18,8 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 2. Follow the instructions in [this page](Setting-up-Environment-Variables) to set up the `%CMDER_ROOT%` environmental variable  
    <sup>**✍ Tip:** If you already have a working environment variable, skip this step</sup>
 
-3. Open **Windows Terminal**, then press <kbd>Ctrl + ,</kbd> (Control-Comma) to open the Settings file (`settings.json`).  
+3. Open **Windows Terminal**, then press <kbd>Ctrl</kbd> + <kbd>,</kbd> (Control-Comma) to open the Settings file (`settings.json`).  
+   If you see the GUI settings page, from the left side click on the ⚙ icon at the bottom of the sidebar.
 
    The settings file will be opened in your default text editor program for editing.
 
@@ -159,6 +160,59 @@ Then, together with the **Default profile** option set to Cmder, you can get the
 With this mechanism, you can take use of the <kbd>Win</kbd> + <kbd>X</kbd> keys to open the terminal quickly.
 
 <img src="https://user-images.githubusercontent.com/4673812/189500756-887788ae-d7e9-40b4-bd8e-98ebd2d5465e.png" width=500 />
+
+#### Atom OneDark Scheme
+
+You can set the default profile values to have a better-looking color scheme, such as **[OneHalfDark](https://github.com/sonph/onehalf/tree/master/windowsterminal)** and optionally with the **[agave](https://github.com/blobject/agave)** monospace font:
+
+```json
+        "defaults":
+        {
+            "closeOnExit": "never",
+            "colorScheme": "OneHalfDark",
+            "cursorColor": "#FFFFFF",
+            "cursorShape": "vintage",
+            "font":
+            {
+                "face": "agave",
+                "size": 12
+            },
+            "historySize": 9001,
+            "opacity": 90,
+            "padding": "4, 4, 4, 4",
+            "snapOnInput": true,
+            "startingDirectory": "%USERPROFILE%",
+            "useAcrylic": true
+        },
+```
+
+- Reference: https://learn.microsoft.com/en-us/windows/terminal/customize-settings/color-schemes
+
+```json
+        {
+            "background": "#282C34",
+            "black": "#5A6374",
+            "blue": "#61AFEF",
+            "brightBlack": "#5A6374",
+            "brightBlue": "#61AFEF",
+            "brightCyan": "#56B6C2",
+            "brightGreen": "#98C379",
+            "brightPurple": "#C678DD",
+            "brightRed": "#E06C75",
+            "brightWhite": "#DCDFE4",
+            "brightYellow": "#E5C07B",
+            "cursorColor": "#FFFFFF",
+            "cyan": "#56B6C2",
+            "foreground": "#DCDFE4",
+            "green": "#98C379",
+            "name": "OneHalfDark",
+            "purple": "#C678DD",
+            "red": "#E06C75",
+            "selectionBackground": "#FFFFFF",
+            "white": "#DCDFE4",
+            "yellow": "#E5C07B"
+        },
+```
 
 ***
 
