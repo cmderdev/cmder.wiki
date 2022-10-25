@@ -80,24 +80,18 @@ By the way, You can **[✨ contribute](Customization/_edit) to this page** too!
 ## Shells
 Cmder can run a variety of different [shell](https://en.wikipedia.org/wiki/Shell_(computing)) profiles (e.g. `bash`, `cmd` and `powershell`).  
 
-**TODO:** 👉 Tip! [How to use **~** (tilde) for home directory](https://github.com/benavern/cmder_custom)
-
-When you open Cmder, the default **cmd** shell is displayed.
-
-**Update:** Cmder has more information in this issue: [Use ~ for User's Home directory](https://github.com/cmderdev/cmder/issues/2348)
-
-A solution to make `cd ~` work in Cmder: [here](https://github.com/cmderdev/cmder/issues/1051#issuecomment-702983948)
+When you open Cmder, the default **cmd** shell is displayed.  If you're using another shell, you need to also configure it to your liking.
 
 &nbsp;
 
-### Cmd/Clink
+## Cmd/Clink
 The shell for `cmd` is enhanced by [`clink`](https://github.com/mridgers/clink) and [`clink-completions`](https://github.com/vladimir-kotikov/clink-completions) _that are included in your Cmder package_.
 
-We will explain how you will be able to change properties such as the prompt text, color, and auto answer behavior.
+We will explain how you will be able to change properties such as the prompt text, color, and auto-answer to Ctrl-C behavior.
 
 **👉 Note:** Clink uses a programming language _-- called [Lua](https://www.lua.org/) --_ in order to store its configuration files.  You can [read the manual](https://www.lua.org/manual/) to learn the syntax, if you are interested.
 
-### Prompt customization
+## Prompt customization
 The default prompt text and color are defined in the the `vendor` directory [here](https://github.com/cmderdev/cmder/blob/master/vendor/cmder_prompt_config.lua.default) and should not be modified.  
 
 In order to make persistent changes across updates, you'll need to edit the clink profile file at the following path:  
@@ -114,29 +108,60 @@ For example, if you have `nano` text editor installed on your machine (included 
 
 **👉 Tip!**  If you don't have the **`nano`** editor (or are not comfortable using it to edit your files), feel free to substitute it with your editor of choice (e.g. `code` for VS Code or `notepad` for Notepad).
 
-The **full** edition of the Cmder includes **nano** editor as part of [`git`](https://gitforwindows.org/) for Windows.  You can of course also install **nano** separately, or use a different text editor (such as `notepad`) altogether.
+The **full** edition of the Cmder includes **nano** editor as part of [`git`](https://gitforwindows.org/) for Windows.  You can of course also install **nano** separately, or use a different text editor (such as `vim`) altogether.
 
 **👉 Tip!** Hit <kbd>Ctrl</kbd> + <kbd>F</kbd> (using VS Code or Notepad) or <kbd>Ctrl</kbd> + <kbd>W</kbd> (using Nano) to find each entry.
 
-#### Same-line current working directory
+### Same-line current working directory
+
+Turn this option on to show the entire prompt in one line, as opposed to different lines for displaying the current directory and the prompt.
 
 **Example:**
 ```lua
 prompt_singleLine = true
 ```
 
-#### Prompt Color
+#### Demo
+<img src="https://user-images.githubusercontent.com/4673812/197718732-aeb111cc-5d4f-47bd-9bea-4c40d9fad7f3.png" width=310 />
+
+### Prompt Color
 The color is controlled by [escape sequences](https://stackoverflow.com/a/33206814/1454514), which is written as `ESC [ <number> ; <number> ; ... m` in the documentation, or `\x1b[` nnn `m` in our `clink.lua` file.  
 
 For example, `\x1b[1;32;40m` will display a green text.  Each number can be prepended using a semicolon `;` in order to add to the text style (e.g. codes 30-37 set the foreground text color, codes 40-47 set the background color, code 1 makes the text bold.  So `31;47;1` produces a red text in white background in bold).
 
-If you change **`32`** to **`36`**, you'll get cyan path:  
+If you change **`32`** to **`36`**, you'll get a cyan path:  
 
 <img width="130" alt="cmder-cyan" src="https://user-images.githubusercontent.com/4673812/54070755-5cfbe980-4279-11e9-865d-cd5d2e41bfc1.png">
 
-If you change **`32`** to **`33`**, you'll get yellow path:  
+If you change **`32`** to **`33`**, you'll get a yellow path:  
 
 <img width="130" alt="cmder-yellow" src="https://user-images.githubusercontent.com/4673812/54070752-579e9f00-4279-11e9-920e-45d96ab1993b.png">
+
+#### List of colors
+
+|  Color      | Foreground | Background | Bright Foreground | Bright Background |
+| ----------- | ---------- | ---------- | ----------------- | ----------------- |
+| **Black**   | 30         | 40         | 90                | 100               |
+| **Red**     | 31         | 41         | 91                | 101               |
+| **Green**   | 32         | 42         | 92                | 102               |
+| **Yellow**  | 33         | 43         | 93                | 103               |
+| **Blue**    | 34         | 44         | 94                | 104               |
+| **Magenta** | 35         | 45         | 95                | 105               |
+| **Cyan**    | 36         | 46         | 96                | 106               |
+| **White**   | 37         | 47         | 97                | 107               |
+
+#### List of effects
+
+| Code | Effect                  | Description |
+| ---- | ----------------------- | ----------- |
+| 0    | Reset / Normal          | Turns off all styles and produces a normal prompt |
+| 1    | Bold                    | Display text in **bold** or increased intensity |
+| 2    | Dim                     | Terminal-dependant; shows text with lighter colors or decreased intensity |
+| 3    | Italic                  | Display text in _italic_ |
+| 4    | Underline               | <u>Display text with underline</u> |
+| 7    | Reverse                 | Swap the colors of background and foreground |
+
+**👉 Tip!** You can chain multiple colors codes using the semicolon character, e.g. `1;31;40` will produce a bold text in red on a black background.
 
 Read [this page](https://stackoverflow.com/a/33206814/1454514) for a complete list of colors.
 
@@ -159,7 +184,7 @@ unknown_color = "\x1b[37;1m" -- White = No VCS Status Branch Color
 
 
 
-#### Prompt Symbol
+### Prompt Symbol
 You can change the lambda `λ` to _any_ custom UTF-8 character by modifying the `lambda` variable in your lua script.
 
 <!--
@@ -184,12 +209,12 @@ prompt_lambSymbol = "★"
 
 **👉 Note:** Make sure both your terminal emulator (e.g. ConEmu) and your font (e.g. Consolas) can support and display your character.  
 
-I recommend using [Windows Terminal](Seamless-Windows-Terminal-Integration), [Hyper](Seamless-Hyper-integration), [Terminus](Seamless-Terminus-integration) or [FluentTerminal](Seamless-FluentTerminal-Integration) as your terminal emulator and either [Fira Code](https://github.com/tonsky/FiraCode), [Hasklig](https://github.com/i-tu/Hasklig) or [Source Code Pro](https://github.com/adobe-fonts/source-code-pro) as your font.
+We recommend using [Windows Terminal](Seamless-Windows-Terminal-Integration), [Hyper](Seamless-Hyper-integration), [Terminus](Seamless-Terminus-integration) or [FluentTerminal](Seamless-FluentTerminal-Integration) as your terminal emulator and either [Fira Code](https://github.com/tonsky/FiraCode), [Hasklig](https://github.com/i-tu/Hasklig) or [Source Code Pro](https://github.com/adobe-fonts/source-code-pro) as your font.
 
 ### Clink auto answer
 You can configure Cmder to automatically answer `Cmd.exe` messages.
 
-The settings file for the shell is located in here:  
+The settings file for the shell is located here:  
 ```
 [cmder_root]\config\clink_settings
 ```
@@ -202,7 +227,7 @@ For example, if you have `nano` text editor installed on your machine, type this
 
 **👉 Tip!** As always, you can use a different text editor (such as `notepad`) instead of `nano`.
 
-#### `Terminate batch job (Y/N)?`
+### `Terminate batch job (Y/N)?`
 
 **Method 1:** Add for the following subsection:  
 
@@ -232,19 +257,27 @@ Setting 'cmd.auto_answer' set to 'answer_yes'
 **Source:** @[edmundo096](https://github.com/edmundo096)   
 **See also:** [#108](https://github.com/cmderdev/cmder/issues/108), [#1666](https://github.com/cmderdev/cmder/issues/1666) and [this](https://superuser.com/a/577210/320611) stackoverflow post.
 
+### Using ~ as the home directory
+
+**TODO:** 👉 Tip! [How to use **~** (tilde) for home directory](https://github.com/benavern/cmder_custom)
+
+**Update:** Cmder has more information in this issue: [Use ~ for User's Home directory](https://github.com/cmderdev/cmder/issues/2348)
+
+A solution to make `cd ~` work in Cmder: [here](https://github.com/cmderdev/cmder/issues/1051#issuecomment-702983948)
+
 &nbsp;
 
-### Powershell
+## Powershell
 **TODO:** _TBA_.
 
 **TODO:** 👉 Tip! For PowerShell customization, follow [this link](https://gist.github.com/jchandra74/5b0c94385175c7a8d1cb39bc5157365e).  Also, check out [cmder-powerline-prompt](https://github.com/AmrEldib/cmder-powerline-prompt).
 
-### Bash
+## Bash
 **TODO:** _TBA_.
 
 **TODO:** 👉 Tip! [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder-lambda-on-bash) and [cygwin](https://github.com/cmderdev/cmder/issues/1195#issuecomment-266332163)
 
-#### Bash Prompt Symbol
+### Bash Prompt Symbol
 You can change the lambda `λ` symbol for the bash shell prompt by creating/editing the `~/.config/git/git-prompt.sh` file.  
 
 If it's empty (or non-existent) firstly open the default bash prompt file from [here](https://github.com/cmderdev/cmder/blob/master/vendor/git-prompt.sh), find the first line containing `PS1=` and copy all lines from that line to the last line containing `PS1=` you see (right before the `fi` statement).
