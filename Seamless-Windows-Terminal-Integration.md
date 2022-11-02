@@ -4,6 +4,8 @@
 
 The main features include multiple tabs, panes, Unicode and UTF-8 character support, a GPU-accelerated text rendering engine, and custom themes, styles, and configurations.
 
+It has support for font ligatures, colorful emojis, and a blurred-behind background.
+
 **Here's a demo of Windows Terminal with Cmder:**
 
 <img src="https://i.postimg.cc/RV8HqNp5/image.png" alt="Cmder on Windows Terminal" />
