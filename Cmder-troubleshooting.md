@@ -1,11 +1,14 @@
 # Troubleshooting
-_TBA_
 
 ## Using the latest version of Cmder
-_TBA_
+Before reporting issues such as bugs, please make sure you're using the latest version of Cmder, since the problem you might be having might already be fixed in the latest releases of the project.
+
+If the problem still persists in the latest build of Cmder, please report the reproducible steps using the latest version of Cmder, so we could investigate and resolve the issue.
+
+Unfortunately, we're unable to fix bugs or answer questions on older versions of Cmder as the changes would be incompatible.
 
 ### How do I check which version of Cmder I am using?
-Recent versions of Cmder releases has version information in the `Cmder.exe` file:
+Recent versions of Cmder releases have version information in the `Cmder.exe` file:
 
 <img height="48" src="https://user-images.githubusercontent.com/4673812/49048396-d05c7c80-f1ef-11e8-8e76-2fb6d81b6e79.png">
 
