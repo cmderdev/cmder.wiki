@@ -170,16 +170,17 @@ For further customization, have a look at [this comment](https://github.com/cmde
 Here's the default color codes:
 
 ```lua
+-- Prompt Element Colors
 uah_color = "\x1b[1;33;49m" -- Green = uah = [user]@[hostname]
 cwd_color = "\x1b[1;32;49m" -- Yellow cwd = Current Working Directory
 lamb_color = "\x1b[1;30;49m" -- Light Grey = Lambda Color
-clean_color = "\x1b[1;37;49m"
-dirty_color = "\x1b[33;3m"
-conflict_color = "\x1b[31;1m"
+clean_color = "\x1b[37;1m"
+dirty_color = "\x1b[33;3m" -- Yellow, Italic
+conflict_color = "\x1b[31;1m" -- Red, Bold
 unknown_color = "\x1b[37;1m" -- White = No VCS Status Branch Color
 ```
 
-**👉 Tip!**  The color code `40` will produce a black background, [click here for more details](https://github.com/cmderdev/cmder/issues/2516#issuecomment-888613458).  Use color code `49` for a transparent background color.
+**👉 Tip!**  The color code `40` will produce a black background, [click here for more details](https://github.com/cmderdev/cmder/issues/2516#issuecomment-888613458).  Use color code `49` for transparent background color.
 
 
 
