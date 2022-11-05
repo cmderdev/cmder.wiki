@@ -147,7 +147,7 @@ Microsoft is trying to make PowerShell the default shell for Windows 10 and 11. 
 		"args": [
 			"-ExecutionPolicy", "Bypass",
 			"-NoLogo", "-NoProfile", "-NoExit",
-			"-Command", ". '${env:cmder_root}\\vendor\\profile.ps1'"
+			"-Command", "Invoke-Expression '. ''${env:CMDER_ROOT}\\vendor\\profile.ps1'''"
 		],
 		"icon": "terminal-powershell",
 		"color": "terminal.ansiGreen"
