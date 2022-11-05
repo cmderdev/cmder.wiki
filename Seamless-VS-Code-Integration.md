@@ -21,7 +21,7 @@ _Before you continue, make sure to update **both** VS Code and Cmder to the late
 			"${env:windir}\\Sysnative\\cmd.exe",
 			"${env:windir}\\System32\\cmd.exe"
 		],
-		"args": ["/k", "${env:cmder_root}\\vendor\\bin\\vscode_init.bat"],
+		"args": ["/k", "%CMDER_ROOT%\\vendor\\bin\\vscode_init.cmd"],
 		"icon": "terminal-cmd",
 		"color": "terminal.ansiGreen"
 	},
