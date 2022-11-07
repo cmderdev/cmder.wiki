@@ -47,7 +47,7 @@ _Before you continue, make sure to update **both** VS Code and Cmder to the late
 
 4. A generic `vscode_init_args.cmd` is created in one of the paths below on the first run of `vscode_init.cmd` if it does not already exist.  (assuming a recent version of Cmder)
 
-   - Edit either the`%cmder_root%\bin\vscode_init_args.cmd` or the `%cmder_user_bin%\vscode_init_args.cmd` script to set appropriate Cmder settings for VS Code according to the scripts internal documentation.
+   - Edit either the `%cmder_root%\bin\vscode_init_args.cmd` or the `%cmder_user_bin%\vscode_init_args.cmd` script to set appropriate Cmder settings for VS Code according to the scripts internal documentation.
 
      User Configured Cmder `vscode_init_args.cmd` Example:
 
@@ -78,8 +78,11 @@ _Before you continue, make sure to update **both** VS Code and Cmder to the late
      rem Set all required Cmder VSCode terminal environment settings above this line.
      echo Applying Cmder VSCode settings is complete!
      ```
-   - close the previous VSCode Cmder terminal by typing `exit` <kbd>Enter</kbd> in the terminal.
+
+   - Close the previous VSCode Cmder terminal by typing `exit` <kbd>Enter</kbd> in the terminal.
    - Press <kbd>Ctrl</kbd> + <kbd>`</kbd> (Control-Tilde) to open VS Code's terminal.
+
+   **👉 Note:** This might cause some verbose information messages to be displayed every time you open the Cmder terminal in VS Code, [please refer to this discussion for more information](https://github.com/cmderdev/cmder/discussions/2692).  You'll need to set `verbose_output` to **`0`**, and comment out any `echo` lines in `vscode_init_args.cmd` that you don't need.
 
 You may now use Cmder with VS Code.
 
