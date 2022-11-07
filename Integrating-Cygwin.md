@@ -13,7 +13,7 @@ You _can_ install Cygwin alongside with _Cmder full_; However, to avoid duplicat
 ### Integrating Cygwin with Cmder
 1. Install Cygwin
     * https://cygwin.com/install.html
-    * **Recommended** Install `apt-cyg`: https://github.com/transcode-open/apt-cyg
+    * **Recommended** Install `apt-cyg`: https://github.com/kou1okada/apt-cyg (based on https://github.com/transcode-open/apt-cyg)
     * Add Cygwin installation to PATH ([How to?](#Add-Cygwin-to-Path))
 2. Install the 'chere' package in Cygwin (e.g. by running `apt-cyg install chere` inside Cygwin console).
 2. Create a new task by clicking the `+` button in Startup > Tasks
@@ -37,7 +37,7 @@ After the installation, you can add Cygwin binaries to `PATH` so that you can us
    select the **Path** variable and click _Edit…_
 4. Depending on what version of Windows you have:
     - **Windows 10**: Click on _New…_ button and enter the binaries path.  
-    - **Windows 7**: Append a `;` character to the end of line, then enter the  binaries path.  
+    - **Windows 7**: Append a `;` character to the end of line, then enter the binaries path.  
 
     ✅ **Note:** This should the installation directory followed by `\bin` for the binaries directory.  
 
@@ -45,7 +45,7 @@ After the installation, you can add Cygwin binaries to `PATH` so that you can us
     e.g. for 64-bit: `C:\cygwin64\bin`  
     e.g. for 32-bit: `C:\cygwin\bin`  
 
-    In case you have installed Cygwin to a custom folder, you should substitute `C:\cygwin` with your installation directory.  
+    In case you have installed Cygwin in a custom folder, you should substitute `C:\cygwin` with your installation directory.  
     
     **Tip:** Don't forget to prepend the **;** on Windows 7 and older, e.g.:  
     `[current_path]`**`;C:\Cygwin\bin`**
