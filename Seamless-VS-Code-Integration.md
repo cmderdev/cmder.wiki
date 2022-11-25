@@ -110,6 +110,10 @@ C:\Program Files\Cmder  →  "C:\\PROGRA~1\\Cmder"
 ```
 (Use `PROGRA~2` for `Program Files (x86)`)
 
+**👉 Note:** There is currently an open issue in VS Code where command arguments are not properly escaped if they contain a variable that has spaces in its value.  For example, if the `CMDER_ROOT` variable is set to a path that contains spaces, using the `${env:cmder_root}` or `%CMDER_ROOT%` variables will result in improperly escaped arguments and thus Cmder shell will not run.
+
+Please see **[vscode/#164696](https://github.com/microsoft/vscode/issues/164696)** for more details.
+
 &nbsp;
 
 ### Install VS Code in portable mode
