@@ -1,32 +1,32 @@
 ### VS Code Terminal
 To run Cmder shell as the VS Code terminal, follow the instructions below:
 
-_Before you continue, make sure to update **both** VS Code and Cmder to the latest version, as the configuration has been changed in the recent versions.
+👉 Before you continue, make sure to update **both** VS Code and Cmder to the **latest versions** respectively, as the configuration has been changed in the recent versions.
 
-1. Press <kbd>Ctrl</kbd> + <kbd>,</kbd> (Control-Comma) to access **VS Code Settings**, then search for `settings.json`, then click **Edit in settings.json**.
+1. Press <kbd>Ctrl</kbd> + <kbd>,</kbd> (Control-Comma) to access **VS Code Settings**, search for `terminal profiles windows`, then click **Edit in settings.json**.
 
     **Tip:** You can also open the `settings.json` file from **Command Pallet** (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>), type `settings.json` and then hit <kbd>Enter</kbd>.
 
-2. In the `settings.json` file, append or modify the following into your configuration file:
+2. In the `settings.json` file, append or modify the following `Cmder` terminal profile into your configuration file:
 
-   **👉 Note:** Please make sure that `CMDER_ROOT` is [configured](Setting-up-Environment-Variables) under your Windows Paths.  Alternatively, you can also substitute the `%CMDER_ROOT%` variable with the path to your Cmder installation, although not recommended.
+   **👉 Note:** Please make sure the `CMDER_ROOT` environment variable is [configured](Setting-up-Environment-Variables) to the correct installation directory.  Alternatively, you can also substitute the `%CMDER_ROOT%` variable with the path to your Cmder installation, although this is not recommended.
 
-   ```json
-   "terminal.integrated.defaultProfile.windows": "Cmder",
+    ```json
+        "terminal.integrated.defaultProfile.windows": "Cmder",
 
-   "terminal.integrated.profiles.windows": {
-	"Cmder": {
-		"name": "Cmder",
-		"path": [
-			"${env:windir}\\Sysnative\\cmd.exe",
-			"${env:windir}\\System32\\cmd.exe"
-		],
-		"args": ["/k", "%CMDER_ROOT%\\vendor\\bin\\vscode_init.cmd"],
-		"icon": "terminal-cmd",
-		"color": "terminal.ansiGreen"
-	},
-   },
-   ```
+        "terminal.integrated.profiles.windows": {
+            "Cmder": {
+                "name": "Cmder",
+                "path": [
+                    "${env:windir}\\Sysnative\\cmd.exe",
+                    "${env:windir}\\System32\\cmd.exe"
+                ],
+                "args": ["/k", "${env:cmder_root}\\vendor\\bin\\vscode_init.cmd"],
+                "icon": "terminal-cmd",
+                "color": "terminal.ansiGreen"
+            },
+        },
+    ```
 
    example of using an absolute path instead of `CMDER_ROOT` variable:  
    ```json
