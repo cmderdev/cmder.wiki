@@ -44,3 +44,47 @@ Icon file: `[cmder_root]\icons\cmder.ico,0`
 
 ### Start in a new tab instead of new window
 _TBA:_ See [#1645](/cmderdev/cmder/issues/1645) for how to modify this behavior.
+
+### Advanced Shell Extension Setup
+
+You can use the `--` command line argument to pass any supported ConEmu command line argument to the shell extension:
+
+1. Create the `CmderXtra.reg` file below.
+2. Import it.
+3. Try out the shell extension.
+
+```
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\ConEmu_Cmder]
+@="ConEmu/Cmder Here"
+"NoWorkingDirectory"=""
+"Icon"="C:\\Users\\vagrant\\cmderdev\\icons\\cmder_red.ico"
+
+[HKEY_CLASSES_ROOT\Directory\Background\shell\ConEmu_Cmder\command]
+@="\"C:\\Users\\vagrant\\cmderdev\\Cmder.exe\" -- -reuse -run {cmd::Cmder} -new_console:d:\"%V\":t:\"ConEmu - Cmder\" "
+
+[HKEY_CLASSES_ROOT\Directory\shell\ConEmu_Cmder]
+@="ConEmu/Cmder Here"
+"NoWorkingDirectory"=""
+"Icon"="C:\\Users\\vagrant\\cmderdev\\icons\\cmder_red.ico"
+
+[HKEY_CLASSES_ROOT\Directory\shell\ConEmu_Cmder\command]
+@="\"C:\\Users\\vagrant\\cmderdev\\Cmder.exe\" -- -reuse -run {cmd::Cmder} -new_console:d:\"%V\":t:\"ConEmu - Cmder\" "
+
+[HKEY_CLASSES_ROOT\Drive\Background\shell\ConEmu_Cmder]
+@="ConEmu/Cmder Here"
+"NoWorkingDirectory"=""
+"Icon"="C:\\Users\\vagrant\\cmderdev\\icons\\cmder_red.ico"
+
+[HKEY_CLASSES_ROOT\Drive\Background\shell\ConEmu_Cmder\command]
+@="\"C:\\Users\\vagrant\\cmderdev\\Cmder.exe\" -- -run {cmd::Cmder} -new_console:d:\"%V\""t:\"ConEmu - Cmde\" "
+
+[HKEY_CLASSES_ROOT\Drive\shell\ConEmu_Cmder]
+@="ConEmu/Cmder Here"
+"NoWorkingDirectory"=""
+"Icon"="C:\\Users\\vagrant\\cmderdev\\icons\\cmder_red.ico"
+
+[HKEY_CLASSES_ROOT\Drive\shell\ConEmu_Cmder\command]
+@="\"C:\\Users\\vagrant\\cmderdev\\Cmder.exe\" -- -reuse -run {cmd::Cmder} -new_console:d:\"%V\":t:\"ConEmu - Cmder\" "
+```
