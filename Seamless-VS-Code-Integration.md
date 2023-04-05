@@ -1,15 +1,15 @@
 ### VS Code Terminal
 To run Cmder shell as the VS Code terminal, follow the instructions below:
 
-👉 Before you continue, make sure to update **both** VS Code and Cmder to the **latest versions** respectively, as the configuration has been changed in the recent versions.
+**👉 Note:** Before you continue, make sure to update **both** VS Code and Cmder to the **latest versions** respectively, as the configuration has been changed in the recent versions.
 
 1. Press <kbd>Ctrl</kbd> + <kbd>,</kbd> (Control-Comma) to access **VS Code Settings**, search for `terminal profiles windows`, then click **Edit in settings.json**.
 
-    **Tip:** You can also open the `settings.json` file from **Command Pallet** (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>), type `settings.json` and then hit <kbd>Enter</kbd>.
+    **✅ Tip:** You can also open the `settings.json` file from **Command Pallet** (<kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>), type `settings.json` and then hit <kbd>Enter</kbd>.
 
-2. In the `settings.json` file, append or modify the following `Cmder` terminal profile into your configuration file:
+2. In the `settings.json` file, append or modify the following terminal profile for `Cmder` into your configuration file:
 
-   **👉 Note:** Please make sure the `CMDER_ROOT` environment variable is [configured](Setting-up-Environment-Variables) to the correct installation directory.  Alternatively, you can also substitute the `%CMDER_ROOT%` variable with the path to your Cmder installation, although this is not recommended.
+   **👉 Note:** Please make sure that the `CMDER_ROOT` environment variable is [configured](Setting-up-Environment-Variables) to the correct installation directory first.  Alternatively, you can also substitute the `%CMDER_ROOT%` variable with the path to your Cmder installation, although this is not recommended.
 
     ```json
         "terminal.integrated.defaultProfile.windows": "Cmder",
@@ -35,21 +35,21 @@ To run Cmder shell as the VS Code terminal, follow the instructions below:
 
     The configured values will produce a default Cmder terminal using `Cmd.exe` (i.e. clink) shell, as if you launched `Cmder.exe`.
 
-    👉 Please note the use of `cmd.exe` instead of `cmder.exe` in the `settings.json`. <sup>[More Information…](https://github.com/cmderdev/cmder/issues/1984#issue-389879839)</sup>
-
     **Tip:** The `terminal.integrated.profiles.windows` and `terminal.integrated.defaultProfile.windows` configs are only valid with Windows-based shells and will have no effect on other operating systems such as Linux and macOS, so you can safely share your VS Code config across different machines.
 
-    ✅ **Note the double backslashes which are required.**  Alternatively, you can use a single forward slash (`/`) instead of double slashes (`\\`)
+    **✅ Note the double backslashes which are required.**  Alternatively, you can use a single forward slash (`/`) instead of double slashes (`\\`) to specify the path.
 
-3. Press <kbd>Ctrl</kbd> + <kbd>`</kbd> (Control-Tilde) to open VS Code's terminal.
+    Also note that in the path value, `cmd.exe` must be used instead of `cmder.exe`. See [more information](https://github.com/cmderdev/cmder/issues/1984#issue-389879839) for details.
 
-   **👉 Note:** Cmder and VS Code both have a hotkey mapping for <kbd>Ctrl</kbd> + <kbd>`</kbd> (Control-Tilde).  You need to change Cmder's mapping if you want to use VS Code's mapping. <sup>[More Information…](https://github.com/cmderdev/cmder/issues/1656#issuecomment-366301511)</sup>
+3. Press <kbd>Ctrl</kbd> + <kbd>`</kbd> (Control-Tilde) to open VS Code's integrated terminal.
 
-4. A generic `vscode_init_args.cmd` is created in one of the paths below on the first run of `vscode_init.cmd` if it does not already exist.  (assuming a recent version of Cmder)
+   **👉 Note:** Cmder and VS Code both have a hotkey mapping for <kbd>Ctrl</kbd> + <kbd>`</kbd> (Control-Tilde).  You need to change Cmder's mapping if you want to use VS Code's mapping. You can read [more information](https://github.com/cmderdev/cmder/issues/1656#issuecomment-366301511) about that.
 
-   - Edit either the `%cmder_root%\bin\vscode_init_args.cmd` or the `%cmder_user_bin%\vscode_init_args.cmd` script to set appropriate Cmder settings for VS Code according to the scripts internal documentation.
+4. A generic `vscode_init_args.cmd` is created in one of the paths below on the first run of `vscode_init.cmd`, if it does not already exist.  This file is run every time you open VS Code's integrated terminal to access Cmder.
 
-     User Configured Cmder `vscode_init_args.cmd` Example:
+   - Edit either the `%cmder_root%\bin\vscode_init_args.cmd` or the `%cmder_user_bin%\vscode_init_args.cmd` script to set appropriate Cmder settings for VS Code according to the internal documentation present in the script.
+
+     User-configured Cmder `vscode_init_args.cmd` example:
 
      ```batch
      @echo off
@@ -79,40 +79,34 @@ To run Cmder shell as the VS Code terminal, follow the instructions below:
      echo Applying Cmder VSCode settings is complete!
      ```
 
-   - Close the previous VSCode Cmder terminal by typing `exit` <kbd>Enter</kbd> in the terminal.
-   - Press <kbd>Ctrl</kbd> + <kbd>`</kbd> (Control-Tilde) to open VS Code's terminal.
+   - Close the previous VS Code Cmder terminal by typing `exit` and then press <kbd>Enter</kbd> in the terminal.
+   - Press <kbd>Ctrl</kbd> + <kbd>`</kbd> (Control-Tilde) to open VS Code's terminal again.
 
-   **👉 Note:** This might cause some verbose information messages to be displayed every time you open the Cmder terminal in VS Code, [please refer to this discussion for more information](https://github.com/cmderdev/cmder/discussions/2692).  You'll need to set `verbose_output` to **`0`**, and comment out any `echo` lines in `vscode_init_args.cmd` that you don't need.
+   **👉 Note:** The default example created by Cmder might cause some verbose information messages to be displayed every time you open the Cmder terminal in VS Code, [please refer to this discussion for more information](https://github.com/cmderdev/cmder/discussions/2692).  You'll need to set `verbose_output` to **`0`**, and comment out any `echo` lines in `vscode_init_args.cmd` that you don't want to see, in order to mute these messages.
 
 You may now use Cmder with VS Code.
 
-For more information/issues, read our [guide](https://github.com/cmderdev/cmder/issues/1704). Here's a [demo](https://imgur.com/RKN3Avl).
+For more support, read our [guide](https://github.com/cmderdev/cmder/issues/1704). Here's a [demo](https://imgur.com/RKN3Avl).
 
 &nbsp;
 
 ### Spaces in the path
 
-⚠ **CAUTION:** The command line interpreter in Windows has some issues with _spaces in the path_, such as `C:\Program Files (x86)\Cmder`. We do _not recommend_ installing Cmder in a path that contains spaces.
+⚠ **CAUTION:** The command line interpreter in Windows has had some issues with _spaces in the path_, such as `C:\Program Files (x86)\Cmder`. We recommend installing Cmder in a path that doesn't contains spaces in order to avoid this.
 
-Instead, we recommend installing Cmder in a path that does not contain any spaces, such as: `C:\apps\Cmder` or `C:\tools\Cmder` to avoid any conflicts with VS Code.
+If you have installed Cmder to a path with spaces, you might need to prepend a `^` symbol before each space in the path values, such that `C:\\Example Directory with Spaces\\Cmder` will become `C:\\Example^ Directory^ with^ Spaces\\Cmder` in your `settings.json` file.
 
-If you for some reason really need to launch Cmder from a path with spaces, you might need to prepend a `^` symbol before each space, such that `C:\\Example Directory with Spaces\\Cmder` will become `C:\\Example^ Directory^ with^ Spaces\\Cmder` in your `settings.json` file.
-
-You may _also_ have to escape the parentheses `(` and `)` as well as spaces. Here's an example:
+You can _also_ escape the parentheses `(` and `)` as well as spaces.  Here's an example:
 ```
 C:\Program Files (x86)\Cmder  →  "C:\\Program^ Files^ ^(x86^)\\Cmder"
 ```
 
-💾 Alternatively you could use [8.3 filename](https://en.wikipedia.org/wiki/8.3_filename) convention:
+💾 Alternatively you could use [8.3 filename](https://en.wikipedia.org/wiki/8.3_filename) convention, as a workaround:
 
 ```
 C:\Program Files\Cmder  →  "C:\\PROGRA~1\\Cmder"
 ```
 (Use `PROGRA~2` for `Program Files (x86)`)
-
-**👉 Note:** There is currently an open issue in VS Code where command arguments are not properly escaped if they contain a variable that has spaces in its value.  For example, if the `CMDER_ROOT` variable is set to a path that contains spaces, using the `${env:cmder_root}` or `%CMDER_ROOT%` variables will result in improperly escaped arguments and thus Cmder shell will not run.
-
-Please see **[vscode/#164696](https://github.com/microsoft/vscode/issues/164696)** for more details.
 
 &nbsp;
 
@@ -142,7 +136,7 @@ VS Code is able to work in portable mode. To install it as portable, just follow
 
 ### Use PowerShell instead of cmd.exe
 
-Microsoft is trying to make PowerShell the default shell for Windows 10 and 11. To integrate Cmder with VS Code using PowerShell, use the following settings.  Everything else is the same as above.
+Microsoft has set PowerShell as the default shell for Windows 10 and 11. To integrate Cmder with VS Code using the PowerShell profile, use the following settings.  Everything else is the same as above.
 
 ```json
     "terminal.integrated.defaultProfile.windows": "Cmder PowerShell",
@@ -167,6 +161,8 @@ Microsoft is trying to make PowerShell the default shell for Windows 10 and 11. 
 Of course, you can substitute `${env:cmder_root}` with the absolute path of the location of your installation directory, but we instead recommend to [define it](Setting-up-Environment-Variables#some-additional-steps).
 
 For example, note that `C:\apps\cmder\` would be the value of `%CMDER_ROOT%` (`$env:CMDER_ROOT` in PowerShell).
+
+You can set `terminal.integrated.defaultProfile.windows` to be either `Cmder` or `Cmder PowerShell`, so that you'll have access to both profiles while the one you choose will be set as the default.
 
 &nbsp;
 
