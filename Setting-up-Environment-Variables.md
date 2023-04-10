@@ -6,12 +6,15 @@ Many tasks with Cmder will need you to set the correct `%CMDER_ROOT%` environmen
 
 Follow the instructions below to define it:  
 
-1. Press <kbd>⊞ Win</kbd> + <kbd>Pause / Break</kbd> to open the _System Preferences_, then click on _Advanced system settings_ → _Environment Variables_.
-2. If you installed cmder with an exe file, look at _System variables_. If you installed cmder in portable mode, look at _User variables_. If the variable `CMDER_ROOT` is not defined, click on `New…` and add the variable.
+1. Press <kbd>⊞ Win</kbd> + <kbd>Pause / Break</kbd> to open the _System Preferences_, then click on _Advanced system settings_ → _Environment Variables_.  (Note: you can also open Advanced system settings by typing `SystemPropertiesAdvanced.exe` into the Run Menu.)
+2. If you installed Cmder to a directory for all users, look at _System variables_.  If you installed Cmder in portable mode, look at _User variables_.
+    - If the variable `CMDER_ROOT` is not defined, click on `New…` and add the variable.
     - If the variable already exists, only check if the value is correct, replace the value if it's not.  
       There is _no need_ to create duplicate variables.
 3. Set the environment variable called `CMDER_ROOT` to point to the path of your Cmder root installation folder  
    (e.g. `C:\apps\cmder`, `C:\Program Files (x86)\Cmder`, or wherever you've installed Cmder.)
+
+_Note:_  If the Cmder installation path is something like `C:\Program Files`, it should go into the **System variables**.  If it's something like `C:\Users\YourUsername\AppData`, then it should go into the **User variables** section.
 
 <img height="200" src="https://cloud.githubusercontent.com/assets/2626677/11696189/f7fb6c5c-9f17-11e5-95f8-fe46a3639ac0.png"/>
 
@@ -100,14 +103,14 @@ When you set the system `%CMDER_ROOT%` environment variable, you assign a fixed 
 
 #### Comparison of both methods
 
-Here's a list of comparison between the two methods:
+Here's a list of comparisons between the two methods:
 
 - You can skip setting up the `%CMDER_ROOT%` variable, as long as:
     - the path isn't going to change (e.g. you won't move the directory)
     - you refer to the path by other files only once (or a few times at most)
     - or maybe you are just testing things out before setting it up properly to use alongside your configuration files.
 
-- The only situation that we advise against setting the environment variable is when you use Cmder on a temporary computer (e.g. launching Cmder from a USB stick on university lab computers).
+- The only situation in which we advise against setting the environment variable is when you use Cmder on a temporary computer (e.g. launching Cmder from a USB stick on university lab computers).
 
 It is, however, **strongly recommended** to set a properly defined **environment variable** to point to the installation directory of Cmder.
 
