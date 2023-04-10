@@ -1,29 +1,33 @@
-### Launch from `CMD.EXE`
+### Launch from `CMD.EXE` (i.e. Command Prompt)
 You can start Cmder's shell in other terminals.
 
-1. Create a `cmder_shell.bat` file with the following content:
+1. Make sure that the `cmder_shell.cmd` file exists in the following path:
+   [`[cmder_root]\vendor\bin\cmder_shell.cmd`](https://github.com/cmderdev/cmder/blob/master/vendor/bin/cmder_shell.cmd)
+
+   If you don't see this file, update Cmder to the latest version.
+
+2. Create a file named `cs.cmd` (or anything else) to call the Cmder shell in this path:  
+   `[cmder_root]\cs.cmd`  
+   <sub>__Tip:__ You can save **`cs.cmd`** in any other directory that is also present in the `%PATH%` environment variable.</sub>
+
+   The content should be:  
    ```batch
-   @echo off
-   
-   if "%cmder_init%" == "1" (
-     "%CMDER_ROOT%\vendor\clink\clink.bat" inject -q --profile "%CMDER_ROOT%\config" --scripts "%CMDER_ROOT%\vendor"
-   ) else (
-     set cmder_init=1
-   )
-   
-   pushd %CMDER_ROOT%
-   call "%CMDER_ROOT%\vendor\init.bat" /f
-   popd
+   @"%~dp0\vendor\bin\cmder_shell.cmd" %*
    ```
 
-2. Save it in your Cmder installation folder:  
-   `[cmder_root]\cmder_shell.bat`  
-   <sub>__Tip:__ You can save **`cmder_shell.bat`** in any other directory that is also present in the `%PATH%` environment variable.</sub>
+   Or, if you put `cs.cmd` in any other place beside Cmder's root directory (i.e. `[cmder_root]`):
+   ```batch
+   @"%cmder_root%\vendor\bin\cmder_shell.cmd" %*
+   ```
+
+   This is so when you type **`cs`** in any Command Prompt window, the Cmder's clink shell is launched.  
+   Alternatively, you can forgo this step, and call the `cmder_shell.cmd` directly from its path.
 
 3. **Important** Add Cmder's installation path to `%PATH%`:  
    https://github.com/cmderdev/cmder/wiki/Setting-up-Environment-Variables#3-adding-to-path
 
-4. Type `cmder_shell` from CMD to get the Cmder's shell:
+4. Type `cs` from Cmd.exe to get the Cmder's shell:  
+   (If you chose another name in step 2, enter that instead of `cs`)
 
    <img width="416" alt="cmd-cmder" src="https://user-images.githubusercontent.com/4673812/54699710-c8319f80-4b46-11e9-913e-913951bad349.png">
 
@@ -40,6 +44,12 @@ You can start Cmder's shell in other terminals.
    **Demo:**
    
    <img width="498" alt="cmder_shell_in_cmd exe" src="https://user-images.githubusercontent.com/4673812/54700720-cec11680-4b48-11e9-8077-6f76e02a40df.png">
+
+Now, whenever you type `cs` in any shell, you'll get the Cmder's clink shell.
+
+This works also when you're in remote shells, e.g. if you `ssh` to your machine, you can type `cs` in there to get Cmder's clink shell.
+
+&nbsp;
 
 #### Add to `AutoRun`
 If you add `cmder_shell.bat` to the `AutoRun` registry key, the Cmder shell will start in `CMD.EXE` each time you open a new cmd window.
