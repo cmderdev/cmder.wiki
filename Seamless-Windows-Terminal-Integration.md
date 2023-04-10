@@ -1,23 +1,32 @@
 ## Introduction
 
-[Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701) is a new, modern, feature-rich, productive terminal emulator for Windows 10 by Microsoft.
+[Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701) is the modern, feature-rich, productive terminal emulator for Windows by Microsoft.  It comes pre-installed on Windows 11, and can also be installed on Windows 10.
 
-The main features include multiple tabs, panes, Unicode and UTF-8 character support, a GPU-accelerated text rendering engine, and custom themes, styles, and configurations.
+Some of the features include multiple tabs, panes, Unicode and UTF-8 character support, a GPU-accelerated text rendering engine, and custom themes, styles, and configurations.
 
-It has support for font ligatures, colorful emojis, and a blurred-behind background.
+It has support for font ligatures, colorful emojis, and a cool blurred-behind background.
 
 **Here's a demo of Windows Terminal with Cmder:**
 
-<img src="https://i.postimg.cc/RV8HqNp5/image.png" alt="Cmder on Windows Terminal" />
+<img src="https://user-images.githubusercontent.com/4673812/231006693-157863bf-526f-44e2-bc06-fd7a2b833955.png" alt="Cmder on Windows Terminal" width="700" height="454" />
+
+**Note:**
+- If you want to replicate the above screenshot with the exact settings, you can use the `settings.json` file from here:  [**📦 TerminalSettings.zip**](https://github.com/cmderdev/cmder/files/11194371/TerminalSettings.zip).  
+
+- Also, you need to download the latest `Agave-Regular.ttf` font from here: [**📜agave.ttf**](https://github.com/blobject/agave/releases)
+
+- The default color palette in the above screenshot is **🖌️ OneHalf Dark**, which is included in the settings.json file and already set as default.  
+
+Alternatively, follow the instructions below to add Cmder as the shell profile:
 
 &nbsp;
 
 ## Instructions
 
-1. Download and install the Windows Terminal from the Microsoft store:  [download page](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701)  
-_Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
+1. If not already installed, locate the Windows Terminal from the Microsoft store and install it:  [download page](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701)  
+**Note:** Windows 11 comes with Windows Terminal already pre-installed.
 
-2. Follow the instructions in [this page](Setting-up-Environment-Variables) to set up the `%CMDER_ROOT%` environmental variable  
+2. Follow the instructions in [this page](Setting-up-Environment-Variables) to set up the `%CMDER_ROOT%` environmental variable.  
    <sup>**✍ Tip:** If you already have a working environment variable, skip this step</sup>
 
 3. Open **Windows Terminal**, then press <kbd>Ctrl</kbd> + <kbd>,</kbd> (Control-Comma) to open the Settings file (`settings.json`).  
@@ -25,7 +34,7 @@ _Note:_ Windows 11 usually comes with Windows Terminal already pre-installed.
 
    The settings file will be opened in your default text editor program for editing.
 
-4. Navigate to `profiles` and add the following item to the `list` attribute. You can place it at the top if you want Cmder to be the first item in the dropdown selection window.
+4. Navigate to `profiles` and add the following profile to the `list` attribute. You can place it at the top if you want Cmder to be the first item in the dropdown selection window.
 
     ```javascript
             {
