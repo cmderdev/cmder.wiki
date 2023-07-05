@@ -10,6 +10,14 @@ If the problem still persists in the latest build of Cmder, please report the re
 Unfortunately, we're unable to fix bugs or answer questions on older versions of Cmder as the changes would be incompatible.
 
 ### How do I check which version of Cmder I am using?
+
+It is useful to know the current version of Cmder that you are using, especially when you encounter some issues or errors, or when you want to update to a newer version. Here are some ways to identify the current version of Cmder:
+
+- Check inside the archive file of Cmder that you downloaded or extracted, such as `cmder.7z` or `cmder_mini.zip`.
+- Check the file content of the `Version` file in your Cmder root folder. It should contain the version number, such as `Version 1.3.21`.
+
+<!-- Check the output of the `version` command in your Cmder shell. It should display the version number, such as `Version v1.3.21`. Note: This command is defined as an alias in the `user-aliases.cmd` file in your Cmder config folder. -->
+
 Recent versions of Cmder releases have version information in the `Cmder.exe` file:
 
 <img height="48" src="https://user-images.githubusercontent.com/4673812/49048396-d05c7c80-f1ef-11e8-8e76-2fb6d81b6e79.png">
@@ -23,6 +31,15 @@ To access the version information, _Right-click_ on the icon and select _Propert
 If you do not see any version information here, you are probably using a really old version of Cmder and we strongly suggest that you update to the latest version of Cmder.
 
 Some older packages will also contain an empty `Version-*` file indicating the Cmder package release.
+
+It is important to use the latest version of Cmder instead of an outdated one, because the latest version may contain some improvements and fixes that can enhance your experience and resolve some problems. Here are some reasons to use the latest version of Cmder:
+
+- The latest version may support newer versions of Windows, PowerShell, Git, and other components that you use with Cmder.
+- The latest version may include updated versions of Clink, ConEmu, and other dependencies that provide more features and stability for Cmder.
+- The latest version may fix some known issues or vulnerabilities that affect Cmder or its dependencies, such as compatibility, performance, or security problems.
+- The latest version may add some new features or options that can customize or optimize Cmder to your needs and preferences.
+
+To update to the latest version of Cmder, you can download it from the releases page and extract it to your desired location. You can also use GitHub Actions or AppVeyor to download the latest unreleased builds from the master branch. See Getting Started for more information on how to install and update Cmder.
 
 ## Compatibility
 
