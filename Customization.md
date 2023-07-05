@@ -338,18 +338,95 @@ To use a font for your PowerShell session in Cmder, you need to change the font 
 You should see your prompt change to use the new font with Powerline symbols and Nerd Fonts icons.
 
 ## Bash
-**TODO:** _TBA_.
+Bash is a popular and powerful shell that can run on Windows, Linux, and macOS. Cmder can run bash as one of its shell profiles, and you can customize it to your liking.
 
 👉 Tip! [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder-lambda-on-bash) and [cygwin](https://github.com/cmderdev/cmder/issues/1195#issuecomment-266332163)
 
-### Bash Prompt Symbol
+### Bash Installation
+
+Cmder comes with a pre-installed bash, using a vendored git-for-windows installation. This means that you can use git commands and other tools that come with git-for-windows, such as curl, wget, ssh, etc. However, this also means that you may not have the latest version of bash or some other tools that you may need.
+
+If you want to use a different or updated version of bash, you can install it from other sources, such as Cygwin or Babun. Cygwin is a large collection of GNU and Open Source tools that provide functionality similar to a Linux distribution on Windows. Babun is a pre-configured Cygwin with many features and extras.
+
+To install bash from Cygwin or Babun, you need to follow these steps:
+
+1. Download and run the installer for Cygwin or Babun from their websites.
+2. Follow the instructions to install the desired packages and components, such as bash, coreutils, grep, sed, etc.
+3. Locate the folder where Cygwin or Babun is installed, such as `C:\cygwin64` or `C:\Users\yourname\.babun`.
+4. Create a new task in Cmder settings dialog (Win+Alt+P when Cmder window is active) and go to Startup > Tasks.
+5. Click the + button to add a new task, and give it a name, such as `bash::cygwin` or `bash::babun`.
+6. In the Task parameters box, enter `/icon "C:\cygwin64\Cygwin.ico"` or `/icon "C:\Users\yourname\.babun\cygwin\bin\mintty.exe"` to set the icon for the task.
+7. In the Commands box, enter `set "PATH=%ConEmuBaseDirShort%\wsl;%PATH%" & %ConEmuBaseDirShort%\conemu-cyg-64.exe -new_console:p C:\cygwin64\bin\bash.exe --login -i` or `set "PATH=%ConEmuBaseDirShort%\wsl;%PATH%" & %ConEmuBaseDirShort%\conemu-cyg-64.exe -new_console:p C:\Users\yourname\.babun\cygwin\bin\bash.exe --login -i` to launch bash from Cygwin or Babun.
+8. Click Save settings.
+
+You should now be able to use bash from Cygwin or Babun in Cmder by selecting the task from the + button in the toolbar.
+
+### Prompt Customization
+
+The default prompt for bash in Cmder is defined by the `profile.d/cmder.sh` file in your Cmder vendor folder. It shows some information such as user name, machine name, current path, and git status. You can change it to something more informative and colorful by using some bash features such as PS1 variable, ANSI escape sequences, and prompt commands.
+
+The PS1 variable is used to define the primary prompt string for bash. It can contain various special characters that are interpreted by bash to display different information. For example, `\u` displays the user name, `\h` displays the host name, `\w` displays the current working directory, etc. You can see the full list of special characters here: https://www.gnu.org/software/bash/manual/html_node/Controlling-the-Prompt.html
+
+ANSI escape sequences are used to control the color and style of the text in the terminal. They are written as ESC [ <number> ; <number> ; ... m , where ESC is \033 in octal or \e in bash notation. For example, \e[1;32;40m will display a green text on a black background. You can see the full list of ANSI escape sequences here: https://en.wikipedia.org/wiki/ANSI_escape_code
+
+Prompt commands are functions that are executed before displaying each prompt. They can be used to perform some actions or calculations that are needed for the prompt. For example, you can use a prompt command to check the git status of your current directory and display it in your prompt.
+
+#### Bash Prompt Symbol
 You can change the lambda `λ` symbol for the bash shell prompt by creating/editing the `~/.config/git/git-prompt.sh` file.  
 
 If it's empty (or non-existent) firstly open the default bash prompt file from [here](https://github.com/cmderdev/cmder/blob/master/vendor/git-prompt.sh), find the first line containing `PS1=` and copy all lines from that line to the last line containing `PS1=` you see (right before the `fi` statement).
 
 Then adjust the `PS1="$PS1"'λ '` line to your liking, and save it.
 
-More information: https://github.com/cmderdev/cmder/blob/master/vendor/git-prompt.sh 
+More information: https://github.com/cmderdev/cmder/blob/master/vendor/git-prompt.sh
+
+#### Example of prompt customization
+
+To customize the prompt for bash in Cmder, you need to add or modify some lines in your `user-profile.sh` file in your Cmder config folder:
+
+```bash
+# Define colors
+RED="\e[1;31m"
+GREEN="\e[1;32m"
+YELLOW="\e[1;33m"
+BLUE="\e[1;34m"
+MAGENTA="\e[1;35m"
+CYAN="\e[1;36m"
+WHITE="\e[1;37m"
+RESET="\e[0m"
+
+# Define prompt command
+function prompt_command {
+  # Check if the current directory is a git repository
+  if git rev-parse --git-dir > /dev/null 2>&1; then
+    # Get the current branch name
+    branch=$(git branch --show-current)
+    # Get the current status
+    status=$(git status --short | wc -l)
+    # Set the color and icon based on the status
+    if [ $status -eq 0 ]; then
+      color=$GREEN
+      icon="✔"
+    else
+      color=$RED
+      icon="✘"
+    fi
+    # Set the git part of the prompt
+    git_part="[$color$branch$RESET $color$icon$RESET]"
+  else
+    # Set the git part of the prompt to empty
+    git_part=""
+  fi
+}
+
+# Set the prompt command
+PROMPT_COMMAND=prompt_command
+
+# Set the PS1 variable
+PS1="$CYAN\u@\h$RESET $YELLOW\w$RESET $git_part $MAGENTAλ$RESET "
+```
+
+You can customize the prompt further by changing the colors, icons, or information that are displayed. You can also use some tools or frameworks that can help you create a beautiful and functional prompt, such as Starship, Powerlevel10k, or Bash-it.
 
 ## Window
 This section explains customizations related to the terminal window (e.g. icon, transparency, acrylic blur, etc)
