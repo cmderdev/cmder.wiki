@@ -87,6 +87,10 @@ When you open Cmder, the default **cmd** shell is displayed.  If you're using an
 ## Cmd/Clink
 The shell for `cmd` is enhanced by the enhanced fork of [`Clink`](https://github.com/chrisant996/clink) and [`clink-completions`](https://github.com/vladimir-kotikov/clink-completions) _that are included in your Cmder package_.
 
+Clink is a utility that enhances the native Windows shell cmd.exe with the powerful command line editing features of the GNU Readline library, which provides rich completion, history, and line-editing capabilities. Readline is best known for its use in the Unix shell Bash, the standard shell for Mac OS X and many Linux distributions.
+
+Cmder includes Clink as one of its components and integrates it with cmd.exe by default.
+
 We will explain how you will be able to change properties such as the prompt text, color, and auto-answer to Ctrl-C behavior.
 
 **👉 Note:** Clink uses a programming language _-- called [Lua](https://www.lua.org/) --_ in order to store its configuration files.  You can [read the manual](https://www.lua.org/manual/) to learn the syntax, if you are interested.
