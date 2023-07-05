@@ -70,9 +70,9 @@ By the way, You can **[✨ contribute](Customization/_edit) to this page** too!
 &nbsp;
 
 ## Attention
-- The configuration files and modification needs to be placed in the `[cmder_root]\config` directory.  
+- The configuration files and modifications need to be placed in the `[cmder_root]\config` directory.  
    Do _not_ edit the files in the `[cmder_root]\vendor` directory, as they will get _overwritten_ on each Cmder update.  
-- Make sure you [update to the latest version of Cmder](https://cmder.net/) before applying customizations to your shell.
+- Make sure you [update to the latest version of Cmder](https://github.com/cmderdev/cmder/releases) before applying customizations to your shell.
    The customization guide below only works with the recent versions of Cmder, older versions do not include the required files for configuration.
 
 &nbsp;
@@ -85,11 +85,13 @@ When you open Cmder, the default **cmd** shell is displayed.  If you're using an
 &nbsp;
 
 ## Cmd/Clink
-The shell for `cmd` is enhanced by [`clink`](https://github.com/mridgers/clink) and [`clink-completions`](https://github.com/vladimir-kotikov/clink-completions) _that are included in your Cmder package_.
+The shell for `cmd` is enhanced by the enhanced fork of [`Clink`](https://github.com/chrisant996/clink) and [`clink-completions`](https://github.com/vladimir-kotikov/clink-completions) _that are included in your Cmder package_.
 
 We will explain how you will be able to change properties such as the prompt text, color, and auto-answer to Ctrl-C behavior.
 
 **👉 Note:** Clink uses a programming language _-- called [Lua](https://www.lua.org/) --_ in order to store its configuration files.  You can [read the manual](https://www.lua.org/manual/) to learn the syntax, if you are interested.
+
+If you are a power user, you can also take a look at [Configuring Clink](https://chrisant996.github.io/clink/clink.html#configuring-clink), which goes into great detail to explain how you can customize Clink to your exact needs.  It's a pretty neat component of Cmder!
 
 ## Prompt customization
 The default prompt text and color are defined in the the `vendor` directory [here](https://github.com/cmderdev/cmder/blob/master/vendor/cmder_prompt_config.lua.default) and should not be modified.  
@@ -106,9 +108,9 @@ For example, if you have `nano` text editor installed on your machine (included 
 λ nano %cmder_root%\config\cmder_prompt_config.lua
 ```
 
-**👉 Tip!**  If you don't have the **`nano`** editor (or are not comfortable using it to edit your files), feel free to substitute it with your editor of choice (e.g. `code` for VS Code or `notepad` for Notepad).
+**👉 Tip!**  If you don't have the **`nano`** editor (or are not comfortable using it to edit your files), feel free to substitute it with your editor of choice (e.g. `code` for VS Code or `notepad` for Notepad, or even `vim`).
 
-The **full** edition of the Cmder includes **nano** editor as part of [`git`](https://gitforwindows.org/) for Windows.  You can of course also install **nano** separately, or use a different text editor (such as `vim`) altogether.
+The **full** edition of the Cmder includes **nano** editor as part of [`git`](https://gitforwindows.org/) for Windows.  You can of course also install **nano** separately, or use a different text editor altogether, such as `neovim`.
 
 **👉 Tip!** Hit <kbd>Ctrl</kbd> + <kbd>F</kbd> (using VS Code or Notepad) or <kbd>Ctrl</kbd> + <kbd>W</kbd> (using Nano) to find each entry.
 
@@ -158,16 +160,16 @@ If you change **`32`** to **`33`**, you'll get a yellow path:
 | 1    | Bold                    | Display text in **bold** or increased intensity |
 | 2    | Dim                     | Terminal-dependant; shows text with lighter colors or decreased intensity |
 | 3    | Italic                  | Display text in _italic_ |
-| 4    | Underline               | <u>Display text with underline</u> |
+| 4    | Underline               | Display text with <u>underline</u> |
 | 7    | Reverse                 | Swap the colors of background and foreground |
 
-**👉 Tip!** You can chain multiple colors codes using the semicolon character, e.g. `1;31;40` will produce a bold text in red on a black background.
+**👉 Tip!** You can chain multiple color codes using the semicolon character, e.g. `1;31;40` will produce a bold text in red on a black background.
 
 Read [this page](https://stackoverflow.com/a/33206814/1454514) for a complete list of colors.
 
 For further customization, have a look at [this comment](https://github.com/cmderdev/cmder/issues/1425#issue-239716316).
 
-Here's the default color codes:
+Here are the default color codes:
 
 ```lua
 -- Prompt Element Colors
@@ -211,6 +213,8 @@ prompt_lambSymbol = "★"
 **👉 Note:** Make sure both your terminal emulator (e.g. ConEmu) and your font (e.g. Consolas) can support and display your character.  
 
 We recommend using [Windows Terminal](Seamless-Windows-Terminal-Integration), [Hyper](Seamless-Hyper-integration), [Terminus](Seamless-Terminus-integration) or [FluentTerminal](Seamless-FluentTerminal-Integration) as your terminal emulator and either [Fira Code](https://github.com/tonsky/FiraCode), [Hasklig](https://github.com/i-tu/Hasklig) or [Source Code Pro](https://github.com/adobe-fonts/source-code-pro) as your font.
+
+Do you prefer any other font such as **Cascadia Code** or **JetBrains Mono**?  Edit this wiki and add your favorite fonts here!
 
 ### Clink auto answer
 You can configure Cmder to automatically answer `Cmd.exe` messages.
@@ -271,12 +275,12 @@ A solution to make `cd ~` work in Cmder: [here](https://github.com/cmderdev/cmde
 ## Powershell
 **TODO:** _TBA_.
 
-**TODO:** 👉 Tip! For PowerShell customization, follow [this link](https://gist.github.com/jchandra74/5b0c94385175c7a8d1cb39bc5157365e).  Also, check out [cmder-powerline-prompt](https://github.com/AmrEldib/cmder-powerline-prompt).
+👉 Tip! For PowerShell customization, follow [this link](https://gist.github.com/jchandra74/5b0c94385175c7a8d1cb39bc5157365e).  Also, check out [cmder-powerline-prompt](https://github.com/AmrEldib/cmder-powerline-prompt).
 
 ## Bash
 **TODO:** _TBA_.
 
-**TODO:** 👉 Tip! [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder-lambda-on-bash) and [cygwin](https://github.com/cmderdev/cmder/issues/1195#issuecomment-266332163)
+👉 Tip! [How to add **λ** to the bash shell](https://github.com/KebabLord/cmder-lambda-on-bash) and [cygwin](https://github.com/cmderdev/cmder/issues/1195#issuecomment-266332163)
 
 ### Bash Prompt Symbol
 You can change the lambda `λ` symbol for the bash shell prompt by creating/editing the `~/.config/git/git-prompt.sh` file.  
