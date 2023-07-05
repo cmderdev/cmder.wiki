@@ -1,5 +1,7 @@
 You may want to backup your Cmder settings and configurations in case you need to reinstall Cmder, move to a different machine, or share them with others. Here are some ways to do that:
 
+**👉 Note:** For simplicity, we are describing the process of backing up your entire Cmder directory, which is both more resource intensive, and slower.  You might want to only backup your `[cmder]\config` folder, which is really the only important part that contains your settings and configuration.
+
 ## Cloud Service
 
 You can use a cloud service such as Dropbox, Google Drive, or OneDrive to sync your Cmder folder across devices. To do that, you need to:
