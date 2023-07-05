@@ -272,10 +272,70 @@ A solution to make `cd ~` work in Cmder: [here](https://github.com/cmderdev/cmde
 
 &nbsp;
 
-## Powershell
-**TODO:** _TBA_.
+Here is the adjusted section on how to customize PowerShell in Cmder:
+
+## PowerShell
+
+PowerShell is a powerful and versatile shell that can run on Windows, Linux, and macOS. Cmder can run PowerShell as one of its shell profiles, and you can customize it to your liking. Here are some ways to do that:
 
 👉 Tip! For PowerShell customization, follow [this link](https://gist.github.com/jchandra74/5b0c94385175c7a8d1cb39bc5157365e).  Also, check out [cmder-powerline-prompt](https://github.com/AmrEldib/cmder-powerline-prompt).
+
+### Prompt Customization
+
+The default prompt for PowerShell in Cmder is defined by the `profile.ps1` file in your Cmder vendor folder. It shows some information such as user name, machine name, current path, and git status. You can change it to something more informative and colorful by using some PowerShell modules such as Posh-Git and Oh-My-Posh.
+
+Posh-Git is a module that adds Git status information to your prompt, such as branch name, changes, and conflicts. You can install it by using PowerShellGet:
+
+```powershell
+Install-Module posh-git -Scope CurrentUser
+```
+
+Oh-My-Posh is a module that adds theme capabilities to your prompt, such as colors, icons, and separators. You can install it by using PowerShellGet:
+
+```powershell
+Install-Module oh-my-posh -Scope CurrentUser
+```
+
+To enable Posh-Git and Oh-My-Posh for your PowerShell session, you need to add the following lines to your `user-profile.ps1` file in your Cmder config folder:
+
+```powershell
+Import-Module posh-git
+Import-Module oh-my-posh
+Set-Theme Paradox
+```
+
+The last line sets the theme for Oh-My-Posh. You can choose from many themes available in the module, such as Agnoster, Paradox, or Sorin. You can see the list of themes by using:
+
+```powershell
+Get-PoshThemes
+```
+
+To edit your `user-profile.ps1` file, you can use the following command:
+
+```powershell
+notepad $PROFILE.CurrentUserAllHosts
+```
+
+You can also use any other editor of your choice.
+
+### Font Customization
+
+To make your prompt look better with Oh-My-Posh, you may want to use a font that supports Powerline symbols and Nerd Fonts icons. Powerline symbols are special characters that create seamless separators and indicators for your prompt. Nerd Fonts icons are glyphs that add some flair and information to your prompt, such as OS logo, programming language logo, or cloud provider logo.
+
+You can download and install some fonts that support Powerline and Nerd Fonts from here: https://www.nerdfonts.com/font-downloads
+
+Some examples of fonts that support Powerline and Nerd Fonts are MesloLGS NF, FiraCode NF, or Hack NF.
+
+To use a font for your PowerShell session in Cmder, you need to change the font settings in Cmder. You can do that by:
+
+1. Open Cmder settings dialog (Win+Alt+P when Cmder window is active) and go to Features > Colors.
+2. Check the box for TrueMod (24bit color) support.
+3. Go to Main > Main console font and choose the font you want to use, such as MesloLGS NF.
+4. Go to Main > Alternative font and choose the same font as above.
+5. Check the box for Use alternative font (Monospace) for some pseudographics chars.
+6. Click Save settings.
+
+You should see your prompt change to use the new font with Powerline symbols and Nerd Fonts icons.
 
 ## Bash
 **TODO:** _TBA_.
