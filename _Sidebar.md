@@ -7,6 +7,7 @@
 - [Cmder vs. ConEmu](Cmder-vs.-ConEmu)
 - [Troubleshooting](Cmder-troubleshooting)
 - [Upgrading](Upgrading)
+- [Backup and Restore](Backup-and-Restore)
 
 #### SSH Configuration
 - [Enabling back DSA keys](Enabling-back-DSA-keys)
