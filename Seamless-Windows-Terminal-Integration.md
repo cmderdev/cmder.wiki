@@ -1,6 +1,6 @@
 ## Introduction
 
-[Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701) is the modern, feature-rich, productive terminal emulator for Windows by Microsoft.  It comes pre-installed on Windows 11, and can also be installed on Windows 10.
+🖥 **[Windows Terminal](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701)** is a modern, feature-rich, productive terminal emulator for Windows by Microsoft.  It comes pre-installed on Windows 11, and can also be installed on Windows 10.
 
 Some of the features include multiple tabs, panes, Unicode and UTF-8 character support, a GPU-accelerated text rendering engine, and custom themes, styles, and configurations.
 
@@ -24,17 +24,17 @@ Alternatively, follow the instructions below to add Cmder as the shell profile:
 ## Instructions
 
 1. If not already installed, locate the Windows Terminal from the Microsoft store and install it:  [download page](https://www.microsoft.com/en-us/p/windows-terminal/9n0dx20hk701)  
-**Note:** Windows 11 comes with Windows Terminal already pre-installed.
+**👉 Note:** Windows 11 comes with Windows Terminal already pre-installed.
 
 2. Follow the instructions in [this page](Setting-up-Environment-Variables) to set up the `%CMDER_ROOT%` environmental variable.  
-   <sup>**✍ Tip:** If you already have a working environment variable, skip this step</sup>
+   <sup>**✍ Tip:** If you already have a working environment variable, skip this step.</sup>
 
-3. Open **Windows Terminal**, then press <kbd>Ctrl</kbd> + <kbd>,</kbd> (Control-Comma) to open the Settings file (`settings.json`).  
+3. Open **Windows Terminal**, then press ⌨️ <kbd>Ctrl</kbd> + <kbd>,</kbd> (Control-Comma) to open the Settings file ⚙️ (`settings.json`).  
    If you see the GUI settings page, from the left side click on the ⚙ icon at the bottom of the sidebar.
 
    The settings file will be opened in your default text editor program for editing.
 
-4. Navigate to `profiles` and add the following profile to the `list` attribute. You can place it at the top if you want Cmder to be the first item in the dropdown selection window.
+4. Navigate to `profiles` section and add the following profile to the `list` attribute. You can place it at the top if you want Cmder to be the first item in the dropdown selection window.
 
     ```javascript
             {
@@ -51,7 +51,7 @@ Alternatively, follow the instructions below to add Cmder as the shell profile:
     <!-- <sup>**✍ Tip:** You may instead substitute `%cmder_root%` with the path to your Cmder installation directory, e.g. `C:\apps\cmder`.  However, this is not recommended as the optimal method.</sup> -->
 
 5. Additional configuration
-    * You can make Cmder the default shell-environment/profile by changing the `defaultProfile` attribute in the settings file to the name of Cmder's profile (i.e. `cmder`) in the settings file.  For example, if the `name` of the Cmder profile is `cmder`, change `defaultProfile` value to:
+    - You can make **Cmder** the default shell-environment/profile by changing the `defaultProfile` attribute in the settings file to the name of Cmder's profile (i.e. `cmder`) in the settings file.  For example, if the `name` of the Cmder profile is `cmder`, change `defaultProfile` value to:
 
       ```javascript
         "defaultProfile": "cmder",
@@ -59,7 +59,7 @@ Alternatively, follow the instructions below to add Cmder as the shell profile:
 
     &nbsp;
 
-    * You can specify a starting directory.  The default starting directory is `C:\Users\username\`, i.e. the home directory. If you can want to change it, make the following changes:
+    - You can specify a starting directory.  The default starting directory is `C:\Users\username\`, i.e. the home directory.  You can set it to anything you want by making the following changes:
 
       ```javascript
           {     
@@ -74,7 +74,7 @@ Alternatively, follow the instructions below to add Cmder as the shell profile:
 
     &nbsp;
 
-    * You can also add the **Monokai-Cmder** color scheme into Terminal's `"schemes": []`  
+    - You can also add the **Monokai-Cmder** color scheme into Terminal's `"schemes": []`  
       (source: https://atomcorp.github.io/themes/?theme=Monokai+Cmder)
 
       ```javascript
@@ -122,7 +122,7 @@ Alternatively, follow the instructions below to add Cmder as the shell profile:
 
     &nbsp;
 
-    * To use Powershell instead of the default clink shell, use the following values:
+    - To use Powershell instead of the default clink shell, use the following values:
 
       ```javascript
           {     
