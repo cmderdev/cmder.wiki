@@ -7,10 +7,15 @@ To run Cmder as any IntelliJ-based IDEs, you may follow these steps:
 
 2. In your IDE environment, press <kbd>Ctrl + Alt + S</kbd> and type `terminal` in the search box.
 
-3. In the **Shell path**, change _cmd.exe_ to the following:  
-  `cmd.exe /k "%CMDER_ROOT%\vendor\bin\cmder_shell.cmd"`  
+3. In the **Shell path**, change _cmd.exe_ to one of the following:  
+   `cmd.exe /k "%CMDER_ROOT%\vendor\bin\cmder_shell.cmd"`  
 
-  <img width="602" alt="Cmder_IntelliJ" src="https://github.com/cmderdev/cmder/assets/4673812/8e40f6f5-b100-48d1-b557-0231c771abb4">
+   <img width="602" alt="Cmder_IntelliJ" src="https://github.com/cmderdev/cmder/assets/4673812/8e40f6f5-b100-48d1-b557-0231c771abb4">
+
+   If you prefer to use PowerShell edition of Cmder, enter this instead:  
+   ```
+   cmd.exe /c %SystemRoot%/System32/WindowsPowerShell/v1.0/powershell.exe -ExecutionPolicy Bypass -NoLogo -NoProfile -NoExit -Command "Invoke-Expression '. ''%CMDER_ROOT%/vendor/profile.ps1'''"
+   ```
 
 4. Press <kbd>Alt + F12</kbd> to open the IDE's terminal with Cmder.
 
