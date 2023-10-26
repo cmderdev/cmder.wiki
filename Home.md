@@ -87,14 +87,14 @@ Cmder can also work best with `bash` on Windows. Bash is the default shell found
 For the best experience, we suggest that you integrate your _favorite IDEs_ with Cmder -- it makes your editor terminal work as productive as Cmder shell itself.
 - Cmd – [Manual](Cmder's-shell-in-other-terminals), [AutoRun](Cmder's-shell-in-other-terminals#add-to-autorun)
 - Hyper – [Guide](Seamless-Hyper-integration), [Info](https://github.com/zeit/hyper)
-- Terminus – [Guide](Seamless-Terminus-Integration), [Info](https://github.com/Eugeny/terminus)
+- Tabby (formerly Terminus) – [Guide](Seamless-Terminus-Integration), [Info](https://github.com/Eugeny/terminus)
 - FluentTerminal – [Guide](Seamless-FluentTerminal-Integration), [Info](https://github.com/felixse/FluentTerminal)
 - Windows Terminal – [Guide](Seamless-Windows-Terminal-Integration), [Info](https://github.com/microsoft/terminal)
 - Sublime Text – [Guide](Seamless-Sublime-Text-3-Integration), [Info](https://www.sublimetext.com/)
 - VS Code – [Guide](Seamless-VS-Code-Integration), [Info](https://github.com/Microsoft/vscode)
 - IntelliJ-based IDEs – [Guide](Seamless-IntelliJ-based-Integration), e.g. [Android Studio](https://developer.android.com/studio/) and [PHPStorm](https://www.jetbrains.com/phpstorm/)
 
-Have a look at [**Hyper Cmder**](Seamless-Hyper-integration), it's a nice alternative to Cmder with ConEmu.
+**💡 Tip!** Take a look at [**Cmder + Windows Terminal discussion**](https://github.com/orgs/cmderdev/discussions/2864), it's the best alternative to Cmder with ConEmu.
 
 ### Wiki contribution
 We're looking for active volunteers to maintain the Wiki.  If you'd like to help, please refer to the Wiki contribution guidelines.
