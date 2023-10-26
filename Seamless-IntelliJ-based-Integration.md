@@ -2,6 +2,7 @@
 To run Cmder as any IntelliJ-based IDEs, you may follow these steps:
 
 1. Make sure that [the `CMDER_ROOT` environment variable is set](Setting-up-Environment-Variables) to the correct path.  
+
    **👉Note:** Also make sure you have updated your Cmder installation to the latest version.  
    The following file should exist:  [`[cmder_root]\vendor\bin\cmder_shell.cmd`](https://github.com/cmderdev/cmder/blob/master/vendor/bin/cmder_shell.cmd)
 
