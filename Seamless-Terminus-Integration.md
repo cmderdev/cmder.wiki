@@ -1,9 +1,8 @@
 #### Terminus with Cmder
-Running Cmder in [Terminus](https://github.com/Eugeny/terminus) (now called **Tabby**) is super simple.
+Running Cmder in **[Tabby](https://github.com/Eugeny/terminus)** (formerly called **Terminus**) is super simple.
 
-1. Press <kbd>Win + Pause/Break</kbd> to open the _System Preferences_, then click on _Advanced system settings_ → _Environment Variables_.
-2. In _System variables_, click on `New...` to add a new variable as follows. (If you've installed Cmder in your user profile, use `User variables` instead.)
-3. Set the environment variable called `CMDER_ROOT` to your root Cmder installation folder (e.g. `C:\Program Files (x86)\Cmder`, or wherever you've installed Cmder.)
+You only need to have the `%CMDER_ROOT%` environment variable set up by following the instructions [here](Setting-up-Environment-Variables).  
+<sup>**✍ Tip:** If you have already set the environment variable correctly, you can skip it.</sup>
 
 <img src="https://cloud.githubusercontent.com/assets/2626677/11696189/f7fb6c5c-9f17-11e5-95f8-fe46a3639ac0.png"/>
 
