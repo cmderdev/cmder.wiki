@@ -91,6 +91,8 @@ Clink is a utility that enhances the native Windows shell cmd.exe with the power
 
 Cmder includes Clink as one of its components and integrates it with cmd.exe by default.
 
+**👉 Note:** In case **Clink** is _disabled_ for some reason, Cmder will fall back to a [similar prompt](https://github.com/cmderdev/cmder/commit/e3d9f81e25b6b6062c372e6461dbeb1d19751a03#diff-173b027f3e273198d67b4e890fbd5fb887094a6a65d8688c880795f9183a290cR209-R210) using the native [PROMPT](https://ss64.com/nt/prompt.html) command, which is not customized using the instructions below.  If loading Clink is skipped or disabled for some reason, please use the `profile` scripts for batch to customize your prompt.
+
 We will explain how you will be able to change properties such as the prompt text, color, and auto-answer to Ctrl-C behavior.
 
 **👉 Note:** Clink uses a programming language _-- called [Lua](https://www.lua.org/) --_ in order to store its configuration files.  You can [read the manual](https://www.lua.org/manual/) to learn the syntax, if you are interested.
