@@ -120,6 +120,8 @@ The **full** edition of the Cmder includes **nano** editor as part of [`git`](ht
 
 **👉 Tip!** Hit <kbd>Ctrl</kbd> + <kbd>F</kbd> (using VS Code or Notepad) or <kbd>Ctrl</kbd> + <kbd>W</kbd> (using Nano) to find each entry.
 
+**👉 Tip!** To apply the changes, simply press <kbd>Ctrl</kbd>-<kbd>X</kbd> followed by <kbd>Ctrl</kbd>-<kbd>R</kbd> after saving the file. This will trigger the **[`clink-reload`](https://chrisant996.github.io/clink/clink.html#rlcmd-clink-reload)** command.
+
 ### Same-line current working directory
 
 Turn this option on to show the entire prompt in one line, as opposed to different lines for displaying the current directory and the prompt.
