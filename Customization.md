@@ -211,7 +211,7 @@ _TBA._
 Then replace it with the default symbol, like this:
 
 ```lua
-prompt_lambSymbol = "★" -- Any character, such as ❯
+prompt_lambSymbol = "★" -- Any character, such as ❯, ›, ➜ or ▶
 ```
 
 <img width="367" alt="cmder_shell_symbol" src="https://user-images.githubusercontent.com/4673812/54070943-b8c77200-427b-11e9-86a7-45fbdbf9c25e.png">
