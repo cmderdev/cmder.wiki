@@ -185,6 +185,6 @@ You can use Powershell instead of Cmder's default cmd/clink shell:
 
 ---
 
-Guide courtesy of @DRSDavidSoft (David Refoua)
+Guide courtesy of [@DRSDavidSoft](https://github.com/DRSDavidSoft) (David Refoua)
 
-Canary instructions appended by @ClarityAM (Aiden Montoya)
+Canary instructions appended by [@ClarityAM](https://github.com/clarityam) (Aiden Montoya)
