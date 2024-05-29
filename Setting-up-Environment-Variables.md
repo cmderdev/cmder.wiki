@@ -74,13 +74,13 @@ For more information, please also read [this guide](https://www.henriksommerfeld
 
 2. Type the following:
 
-```batch
-where cmder.exe
-```
+   ```batch
+   where cmder.exe
+   ```
 
-**Tip:** You can also query any other executable name, such as `flute.exe`, `bash.exe`, etc. to find their paths.
+   **Tip:** You can also query any other executable name, such as `flute.exe`, `bash.exe`, etc. to find their paths.
 
-4. Check the results:
+3. Check the results:
 
 - If the executable is present in any of the `%PATH%` environment variable paths, you'll get the full path to the executable (multiple if found in more than one paths).
 
