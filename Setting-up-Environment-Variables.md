@@ -7,9 +7,9 @@ Many tasks with Cmder will need you to set the correct `%CMDER_ROOT%` environmen
 Follow the instructions below to define it:  
 
 1. Press <kbd>⊞ Win</kbd> + <kbd>Pause / Break</kbd> to open the _System Preferences_, then click on _Advanced system settings_.  
-    - **Note:** You can also open Advanced system settings by typing `SystemPropertiesAdvanced.exe` or `sysdm.cpl` into the Run Menu.)
+    - **Note:** You can also open Advanced system settings by typing `SystemPropertiesAdvanced.exe` or `sysdm.cpl` into the Run Menu (Win+R).
     - **Note:** From Windows 11 and onwards, the keyboard shortcut opens the **System Settings** app instead. From there, expand the _Device specificatins_ and then click on _Advanced system settings_ link.
-2. In the _Advanced system settings_ window, look for the _Environment Variables_, then:  
+2. In the _Advanced system settings_ window, click on the _Environment Variables_ button, then:  
    - If you installed Cmder to a directory for all users, look at _System variables_.  (For example, `C:\Program Files`, `C:\utils`, `C:\tools`)
    - If you installed Cmder in portable mode, look at _User variables_.  (For example, `C:\Users\Username\` and any path below it)
 3. Set the environment variable called `CMDER_ROOT` to point to the path of your Cmder root installation folder  
