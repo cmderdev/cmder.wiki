@@ -8,7 +8,7 @@ It has support for font ligatures, colorful emojis, and a cool blurred-behind ba
 
 **Here's a demo of Windows Terminal with Cmder:**
 
-<img src="https://user-images.githubusercontent.com/4673812/231006693-157863bf-526f-44e2-bc06-fd7a2b833955.png" alt="Cmder on Windows Terminal" width="700" height="454" />
+<img src="https://github.com/cmderdev/cmder/assets/4673812/b86cf6e2-52ac-406d-8f52-b44eec279f71" alt="Cmder on Windows Terminal" height="458" />
 
 **Note:**
 - If you want to replicate the above screenshot with the exact settings, you can use the `settings.json` file from here:  [**📦 TerminalSettings.zip**](https://github.com/cmderdev/cmder/files/11194371/TerminalSettings.zip).  
