@@ -90,44 +90,44 @@ Modify it to your needs before installations.
 Windows Registry Editor Version 5.00
 
 [HKEY_CURRENT_USER\Console]
-"ForceV2"=dword:00000001 ; 1 for the new improved console features
+"ForceV2"=dword:00000001 ; 1 to enable the new improved console features
 "CtrlKeyShortcutsDisabled"=dword:00000000 ; 0 to enable new key shortcuts
 "VirtualTerminalLevel"=dword:00000001 ; 1 to enable VT100 colors
 "FilterOnPaste"=dword:00000001 ; 1 to enable new paste behavior (replace some special characters such as “smart quotes”)
 "QuickEdit"=dword:00000001 ; 1 to enable selection of text via mouse for copy and paste
 "InsertMode"=dword:00000001 ; 1 to enable Insert mode, 0 for Overtype mode
-"LineSelection"=dword:00000001 ; 1 to enable use wrapped text selection
+"LineSelection"=dword:00000001 ; 1 to enable wrapped text selection
 "LineWrap"=dword:00000001 ; 1 to have the Windows Console Host break long lines into multiple rows
-"CursorSize"=dword:00000019 ; cursor height as percentage of a single character
+"CursorSize"=dword:00000019 ; cursor height as a percentage of a single character
 "ExtendedEditKey"=dword:00000000 ; 1 to allow the use of extended edit keys
 "ExtendedEditKeyCustom"=dword:00000000
 "EnableColorSelection"=dword:00000000 ; 1 to allow selection colorization
-"HistoryBufferSize"=dword:00000032 ; how many commands to store in the command history buffer
+"HistoryBufferSize"=dword:00000032 ; number of commands to store in the command history buffer
 "HistoryNoDup"=dword:00000001 ; 1 to prevent duplicate entries in the history
-"NumberOfHistoryBuffers"=dword:00000004
-"ScrollScale"=dword:00000001 ; how many lines to scroll when holding shift key
-"TerminalScrolling"=dword:00000000
-"CurrentPage"=dword:00000000
+"NumberOfHistoryBuffers"=dword:00000004 ; number of history buffers
+"ScrollScale"=dword:00000001 ; number of lines to scroll when holding the shift key
+"TerminalScrolling"=dword:00000000 ; 1 to enable terminal scrolling
+"CurrentPage"=dword:00000000 ; current page number
 "LoadConIme"=dword:00000000 ; only used for asian script input locales
 "TrimLeadingZeros"=dword:00000000 ; remove zeroes from the beginning of a selected string on copy (e.g. `00000001` becomes `1`)
 "WordDelimiters"="`;:,.[]{}()/\\|^&*-=+" ; characters that delimit words. by default, only the space character is used when selecting text word-by-word with CTRL+SHIFT+ARROW keys.
-"ScreenBufferSize"=dword:012c0050 ; 0x012c = 300 rows, 0x0050 = 80 cols
+"ScreenBufferSize"=dword:012c0050 ; 0x012c = 300 rows, 0x0050 = 80 columns
 ; Terminal window options
 "WindowAlpha"=dword:000000fc ; window opacity (0x4d = 30% to 0xff = 100%)
 "WindowSize"=dword:00190050 ; terminal columns and rows (0x0019 = 25 rows, 0x0050 = 80 cols)
 "FullScreen"=dword:00000000 ; 1 to enable full screen window
 ; Font preferences
 "FaceName"="Consolas"
-"FontFamily"=dword:00000036 ; enable true type font
-"FontWeight"=dword:00000190
-"FontSize"=dword:00100000
+"FontFamily"=dword:00000036 ; enable TrueType font
+"FontWeight"=dword:00000190 ; font weight
+"FontSize"=dword:00100000 ; font size
 ; Color preferences
-"CursorColor"=dword:ffffffff
-"DefaultBackground"=dword:ffffffff
-"DefaultForeground"=dword:ffffffff
-"PopupColors"=dword:000000f5 ; press F2 to activate
-"ScreenColors"=dword:00000007
-; OneHalf color scheme
+"CursorColor"=dword:ffffffff ; cursor color
+"DefaultBackground"=dword:ffffffff ; default background color
+"DefaultForeground"=dword:ffffffff ; default foreground color
+"PopupColors"=dword:000000f5 ; popup colors (press F2 to activate)
+"ScreenColors"=dword:00000007 ; screen colors
+; OneHalf dark color scheme
 "ColorTable00"=dword:00332c27
 "ColorTable01"=dword:00efaf61
 "ColorTable02"=dword:0079c398
