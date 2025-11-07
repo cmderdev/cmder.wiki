@@ -11,7 +11,7 @@ It has support for font ligatures, colorful emojis, and a cool blurred-behind ba
 <img src="https://github.com/cmderdev/cmder/assets/4673812/b86cf6e2-52ac-406d-8f52-b44eec279f71" alt="Cmder on Windows Terminal" height="458" />
 
 **Note:**
-- If you want to replicate the above screenshot with the exact settings, you can use the `settings.json` file from here:  [**📦 TerminalSettings.zip**](https://github.com/cmderdev/cmder/files/11194371/TerminalSettings.zip).  
+- If you want to replicate the above screenshot with the exact settings, you can use the `settings.json` file from here:  [**📦 TerminalSettings.zip**](https://github.com/user-attachments/files/23421926/TerminalSettings.zip).  
 
 - Also, you need to download the latest `Agave-Regular.ttf` font from here: [**📜agave.ttf**](https://github.com/blobject/agave/releases)
 
