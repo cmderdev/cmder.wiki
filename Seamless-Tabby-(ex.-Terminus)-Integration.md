@@ -1,4 +1,4 @@
-#### Terminus with Cmder
+#### Tabby (ex. Terminus) with Cmder
 Running Cmder in **[Tabby](https://github.com/Eugeny/terminus)** (formerly called **Terminus**) is super simple.
 
 You only need to have the `%CMDER_ROOT%` environment variable set up by following the instructions [here](Setting-up-Environment-Variables).  
