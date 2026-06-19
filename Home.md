@@ -21,22 +21,18 @@ In this Wiki, you'll find resources to better use Cmder, and configure it to you
 - Cmder is also featured on a [rant](https://devrant.com/rants/256823/) on devRant!
 - […add more?](./Home/_edit)
 
-### Cmder unofficial improvements
-- Here's an unofficial way to install with [🍫 Chocolatey](https://chocolatey.org/packages/Cmder):  
-   ```shell
-   choco install cmder
-   ```
-   You may ask @[dtgm](https://chocolatey.org/profiles/dtgm) over Chocolatey to provide recent updates.
+### Cmder package manager status
+The official way to install Cmder is still the [latest GitHub release](https://github.com/cmderdev/cmder/releases/). Package-manager support is being coordinated in [cmderdev/cmder#3094](https://github.com/cmderdev/cmder/issues/3094) and documented on [Package Manager Status](Package-Manager-Status).
 
-
-- Here's an unofficial way to install Cmder with [🍨 Scoop](https://github.com/ScoopInstaller/Scoop):  
+- WinGet: Cmder is not available in the default WinGet source yet.
+- Chocolatey: community packages exist for [`Cmder`](https://community.chocolatey.org/packages/Cmder) and [`cmdermini`](https://community.chocolatey.org/packages/cmdermini), but they are not currently owned by `cmderdev`.
+- Scoop: community manifests exist in `ScoopInstaller/Main`:
    ```shell
    scoop install cmder
-   ```
-   alternatively, you can install the Cmder full (which includes Git):
-   ```shell
    scoop install cmder-full
    ```
+
+### Cmder unofficial improvements
 
 - There is now an **Windows Installer for Cmder** created by @[mikecentola](https://github.com/mikecentola) here:  
    ```

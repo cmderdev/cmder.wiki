@@ -17,6 +17,7 @@
 - [Context menu](Context-menu-integration)
 - [Environment Variables  
   <sup>(i.e. Add Cmder to PATH)</sup>](Setting-up-Environment-Variables)
+- [Package Manager Status](Package-Manager-Status)
 - [Launch Cmder from  
   <sup>Start Menu, Run menu and Explorer</sup>](How-to-start-Cmder-from-anywhere)
 - [Cmder Aliases](Cmder-Aliases)
