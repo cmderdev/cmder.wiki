@@ -156,6 +156,40 @@ Microsoft has set PowerShell as the default shell for Windows 10 and 11. To inte
     ]
 ```
 
+### Use Bash instead of cmd.exe
+
+You may wish to use cmder's bash so that you your configuration in the same place as when using cmder independently.
+
+```json
+    "terminal.integrated.defaultProfile.windows": "Cmder Bash",
+
+    "terminal.integrated.profiles.windows": [
+        "Cmder Bash": {
+            "name": "Cmder Bash",
+            "path": "${env:cmder_root}\\vendor\\git-for-windows\\usr\\bin\\bash.exe",
+            "args": ["--login", "-i"],
+            "env": {
+                "CMDER_ROOT": "${env:cmder_root}"
+            },
+            "icon": "terminal-git-bash",
+            "color": "terminal.ansiGreen"
+        },
+    ]
+```
+
+Example of using an absolute path instead of `CMDER_ROOT` variable:  
+```json
+   "path": "C:\\Cmder\\vendor\\git-for-windows\\usr\\bin\\bash.exe",
+   "env": {
+       "CMDER_ROOT": "C:\\Cmder"
+   },
+```
+
+Also it may be useful for [custom SSL certificates](https://github.com/cmderdev/cmder/issues/938) with a path to bash without spaces in it, to avoid an error when using `update-ca-trust`:
+
+> p11-kit: 'Files/Git/mingw64/bin/trust.exe' is not a valid command. See 'Program --help'
+> p11-kit: couldn't run trust tool: No error
+
 ✅ **Note the double backslashes which are required.**
 
 Of course, you can substitute `${env:cmder_root}` with the absolute path of the location of your installation directory, but we instead recommend to [define it](Setting-up-Environment-Variables#some-additional-steps).
