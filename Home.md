@@ -22,11 +22,19 @@ In this Wiki, you'll find resources to better use Cmder, and configure it to you
 - […add more?](./Home/_edit)
 
 ### Cmder package manager status
-The official way to install Cmder is still the [latest GitHub release](https://github.com/cmderdev/cmder/releases/). Package-manager support is being coordinated in [cmderdev/cmder#3094](https://github.com/cmderdev/cmder/issues/3094) and documented on [Package Manager Status](Package-Manager-Status).
+The official release archives are available from the [latest GitHub release](https://github.com/cmderdev/cmder/releases/), and package-manager install commands are documented on [Package Manager Status](Package-Manager-Status).
 
-- WinGet: Cmder is not available in the default WinGet source yet.
-- Chocolatey: community packages exist for [`Cmder`](https://community.chocolatey.org/packages/Cmder) and [`cmdermini`](https://community.chocolatey.org/packages/cmdermini), but they are not currently owned by `cmderdev`.
-- Scoop: community manifests exist in `ScoopInstaller/Main`:
+- WinGet:
+   ```shell
+   winget install Cmder.Cmder
+   winget install Cmder.CmderMini
+   ```
+- Chocolatey:
+   ```shell
+   choco install cmder
+   choco install cmdermini
+   ```
+- Scoop:
    ```shell
    scoop install cmder
    scoop install cmder-full
