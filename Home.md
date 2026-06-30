@@ -72,7 +72,7 @@ The official way to install Cmder as [explained in the README](https://github.co
 ### Cmder integration
 While Cmder comes with _ConEmu_ as the default console emulator, it can in fact work with many of the other terminals, such as Windows Terminal, VS Code, ⚡ Hyper, and even ConsoleZ.  
 
-Currently @[DRSDavidSoft](https://github.com/DRSDavidSoft) maintains Cmder integration with external software (you may open a new issue if you have any questions).
+Cmder integration with external software is maintained by the community. Please open or update an issue if an integration needs help.
 
 #### Integration with Bash
 Cmder can also work best with `bash` on Windows. Bash is the default shell found on *NIX systems such as **Linux** and formerly on **macOS**.
